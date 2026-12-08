@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CORE de creación de cartas · Kanto</title>
+<style>
+:root{color-scheme:light;--ink:#203341;--teal:#084e53;--line:#ccd9d7;--head:#e0efec;--zebra:#f6f9f8;--accent:#6ab6a8;--mute:#4a6070}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+html{background:#fff}body{background:#fff;max-width:1200px;margin:0 auto;padding:0 5% 4rem;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+h1,h2,h3{color:var(--teal);line-height:1.25}h1{margin:1.6rem 0 .3rem}h2{margin-top:2.6em;border-bottom:2px solid var(--accent);padding-bottom:.2em}h3{margin:1.6em 0 .5em}a{color:#006459}
+.meta{margin:.2rem 0 1rem;color:var(--mute)}
+nav.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}nav.top a{text-decoration:none;font-weight:600}
+.nota{background:#fff4d6;border-left:4px solid #e0b94a;padding:.7rem 1rem;margin:1rem 0;border-radius:0 6px 6px 0}
+.ok{background:#e4f4ea;border-left-color:#3a9a5b}
+.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem;margin:1rem 0;padding:0;list-style:none}.resumen li{background:var(--zebra);border:1px solid var(--line);border-radius:8px;padding:.6rem .8rem}.resumen b{display:block;font-size:1.5rem;color:var(--teal)}
+table{width:100%;border-collapse:collapse;font-size:.93em;margin:.4rem 0 1rem}th,td{text-align:left;vertical-align:top;padding:.5em .6em;border-bottom:1px solid var(--line)}th{background:var(--head)}tbody tr:nth-child(even){background:var(--zebra)}
+table.ord th{position:sticky;top:2.9rem;z-index:2}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}td.nw{white-space:nowrap}td.nom{font-weight:600}
+button.sort{all:unset;cursor:pointer;font-weight:700;color:var(--teal);display:inline-block}button.sort:hover,button.sort:focus-visible{text-decoration:underline;outline:2px solid transparent}
+button.sort:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+th[aria-sort=ascending] button::after{content:" ▲";font-size:.75em}th[aria-sort=descending] button::after{content:" ▼";font-size:.75em}th[aria-sort=none] button::after{content:" ↕";font-size:.75em;opacity:.45}
+.dots{color:var(--teal);letter-spacing:.12em;font-size:.85em}
+.chip{display:inline-block;background:var(--head);color:var(--teal);border-radius:999px;padding:0 .55em;font-size:.78em;font-weight:600;margin:0 .25em .15em 0}.chip.nada{background:#eef1f2;color:#52646f}.chip.av{background:#ffe9c7;color:#7a4300}.chip.hab{background:#e3ecfb;color:#1e3a8a}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center;background:var(--zebra);border:1px solid var(--line);border-radius:8px;padding:.6rem .8rem;margin:.6rem 0}.tools input[type=search],.tools select{font:inherit;padding:.25rem .4rem;max-width:100%}.tools label{display:inline-flex;gap:.4rem;align-items:center}
+.tools button{font:inherit;padding:.25rem .7rem;cursor:pointer}
+.leyenda,.peq{font-size:.9em;color:var(--mute)}
+details{margin:.5rem 0}summary{cursor:pointer;font-weight:600;color:var(--teal)}
+ol.dex{columns:3;list-style:none;padding:0;margin:.5rem 0}ol.dex li{break-inside:avoid;margin:.2em 0;font-variant-numeric:tabular-nums}ol.dex li.pend{color:#7b8d96}ol.dex li.pend::after{content:" · pendiente";font-size:.8em}
+.est{display:inline-block;border-radius:6px;padding:0 .45em;font-size:.82em;font-weight:600;white-space:nowrap}.est.dec{background:#dff3e4;color:#14532d}.est.pro{background:#e3ecfb;color:#1e3a8a}.est.def{background:#ffe9c7;color:#7a4300}
+.vacio{padding:1rem;text-align:center;color:var(--mute)}
+@media(max-width:800px){ol.dex{columns:2}table.ord th{position:static}table{font-size:.86em}.scroll{overflow-x:auto}}
+@media print{nav.top,.tools{display:none}table.ord th{position:static}thead{display:table-header-group}tr{break-inside:avoid}body{margin:0;font-size:10pt;max-width:none}h2{break-after:avoid}}
+tr.grp td{background:var(--head);font-weight:700;color:var(--teal);border-top:2px solid var(--accent)}
+.est.nue{background:#ffe9c7;color:#7a4300}.est.val{background:#e3ecfb;color:#1e3a8a}.est.sop{background:#dff3e4;color:#14532d}.est.pen{background:#f3e3f6;color:#5b1d6b}
+.exc{background:#f3e3f6;color:#5b1d6b}
+ol.dex.ex li{list-style:none}
+td.ej{font-size:.88em;color:var(--mute)}
+</style></head><body>
+<header><h1>CORE de creación de cartas</h1>
+<p class="meta"><b>Campaña de Kanto · Base Set de Aymedex · 7 de diciembre de 2026</b> · regenerado desde PokeCardMaker · 93 cartas publicadas, 001–093 · 90 en el Base Set (001–089 y Gastly, 092; Shellder, 090, Cloyster, 091, y Haunter, 093, publicadas y aún sin añadir al set)</p>
+<p>Las tablas de este documento se generan <b>directamente de las cartas publicadas</b> en PokeCardMaker (lectura del 7-12-2026), que es la fuente de verdad. El catálogo de GitHub y D-20 están desactualizados y se ignoran hasta el cierre. Cuando dos cartas discrepan, se conservan ambos valores hasta que Ayme decida.</p>
+<p><a href="https://pokecardmaker.net/es/set/Aymedex/base-set-2025z3r48">Base Set publicado</a> · <a href="https://github.com/Ayme-99/TCG-Raid-Battles/blob/master/docs/D-20-modo-campana.md">D-20 de campaña</a> (desactualizado)</p>
+<ul class="resumen" id="resumen"></ul>
+<div class="nota"><b>Cómo revisar una carta con este documento.</b> Comparar la carta, una a una, con estas comprobaciones y informar de cada discrepancia sin modificar nada:<ol><li>Fase, rareza, PS y retirada frente a los baremos (§4).</li><li>Ataques ordenados de menor a mayor coste, con el coste en número y sin requisitos de color (§2).</li><li>Mismo nombre de ataque con el mismo coste, daño y efecto; si no, anotarlo como caso de §5.</li><li>Redacción: «cara» y «cruz» en minúscula, vocabulario fijo (Pokémon Defensor, Puesto Activo, chequeo Pokémon), nombre en castellano de España y de las primeras generaciones.</li><li>Efectos y condiciones coherentes con las demás cartas (§2), sin inventar reglas.</li><li>Plantilla de fase. Básico y Fase 1 pueden llevar uno o dos ataques, según su utilidad. Fase 2 lleva una habilidad y un ataque. Venusaur, Charizard y Blastoise son la excepción: llevan una habilidad y dos ataques.</li></ol>Resultado por carta: «Conforme», «No conforme» (con la discrepancia y la sección que la fija) o «Por decidir» (si cae en un caso abierto de §5). Lo que no pueda comprobarse se marca «Por comprobar».</div>
+<nav class="top" aria-label="Secciones"><a href="#s0">Pokédex</a><a href="#s1">Cartas</a><a href="#s2">Ataques</a><a href="#s3">Habilidades</a><a href="#s4">Baremos</a><a href="#s5">Incidencias</a><a href="#s6">PokeCardMaker</a><a href="#s7">Condiciones</a><a href="#s8">Sintaxis</a><a href="#s9">A programar</a><a href="#s10">Catálogo</a></nav></header>
+<noscript><div class="nota">Las tablas necesitan JavaScript para generarse y ordenarse.</div></noscript>
+<main>
+
+<h2 id="s0">Pokédex y cobertura</h2>
+<p>001–089 y 092 figuran en el Base Set (90 cartas, comprobado en PokeCardMaker el 8-12-2026). <a href="https://pokecardmaker.net/es/card/Aymedex/dewgong-2jq32r5">Dewgong (087/150)</a> está publicado, verificado y ya añadido al set. <a href="https://pokecardmaker.net/es/card/Aymedex/grimer-5ylb3gc5">Grimer (088/150)</a> está publicada y añadida al set (8-12-2026, por orden de Ayme). <a href="https://pokecardmaker.net/es/card/Aymedex/muk-p9m83gv5">Muk (089/150)</a> está publicada y añadida al set (8-12-2026, por orden de Ayme). <a href="https://pokecardmaker.net/es/card/Aymedex/shellder-84mv3gn5">Shellder (090/150)</a> está publicada (8-12-2026) y falta añadirla al set, que solo se hace cuando Ayme lo ordene. <a href="https://pokecardmaker.net/es/card/Aymedex/cloyster-jink3gpn">Cloyster (091/150)</a> está publicada en las mismas condiciones, mientras que <a href="https://pokecardmaker.net/es/card/Aymedex/gastly-e1ob3g8c">Gastly (092/150)</a> ya está añadida al set (8-12-2026, por orden de Ayme, antes que Shellder y Cloyster). <a href="https://pokecardmaker.net/es/card/Aymedex/haunter-24p13gw4">Haunter (093/150)</a> está publicada y falta añadirla al set. 094–151 están pendientes de diseño (en gris). El denominador permanece en 150, incluida la carta especial de Mew (151/150). Los ex van después, en la lista siguiente.</p>
+<ol class="dex" id="dex"></ol>
+<h3>Ex previstos (tras Mew)</h3>
+<p>Los ex siguen a la serie de 150 en <b>orden Pokédex</b>, uno por Pokémon, desde el <b>152/150</b> (decidido por Ayme, D-20 §7, #611). <span class="chip exc">excepción</span> marca a Pikachu, Eevee y Meowth, que rompen la norma de «ex de la última fase». <b>Ningún ex está impreso ni diseñado</b>: esta lista es una <b>propuesta por confirmar</b> (última fase de cada línea, más las tres excepciones) y la numeración depende de que la lista final no cambie.</p>
+<ul class="peq"><li><b>Pikachu ex</b> va antes que Raichu ex, y <b>Eevee ex</b> antes que Vaporeon, Jolteon y Flareon ex (D-20 §7). Pikachu ex y Eevee ex son ramas finales: no siguen evolucionando.</li><li><b>Meowth ex</b> es una variante propia de Meowth (052/150), además de Meowth y Persian (GitHub #615, abierta): carta, papel en campaña y obtención sin definir.</li><li><b>Legendarios</b> (Articuno, Zapdos, Moltres, Mewtwo): tienen ex (D-20, #611). <b>Mew (151/150)</b> es un encuentro oculto al completar la Pokédex; si tiene ex, se decide al llegar a su ficha y iría el último.</li></ul>
+<ol class="dex ex" id="dexex"></ol>
+
+
+<h2 id="s1">Cartas publicadas</h2>
+<p>Una fila por carta. Pulsa un encabezado para ordenar (una segunda pulsación invierte el orden). Los avisos son discrepancias frente a la plantilla y los baremos, no errores confirmados.</p>
+<div class="tools" role="search" aria-label="Filtros de cartas">
+<label>Buscar <input id="cq" type="search" placeholder="Pokémon o ataque"></label>
+<label>Fase <select id="cf"><option value="">Todas</option><option value="1">Básico</option><option value="2">Fase 1</option><option value="3">Fase 2</option></select></label>
+<label>Tipo <select id="ct"><option value="">Todos</option></select></label>
+<label><input type="checkbox" id="cav"> Solo con avisos</label>
+<button type="button" id="creset">Quitar filtros</button><span id="ccount" aria-live="polite"></span></div>
+<div class="scroll"><table class="ord" id="tcartas"><thead><tr>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="i">Nº</button></th>
+<th aria-sort="none"><button type="button" class="sort" data-k="n">Pokémon</button></th>
+<th aria-sort="none"><button type="button" class="sort" data-k="s">Fase</button></th>
+<th aria-sort="none"><button type="button" class="sort" data-k="t">Tipo</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="p">PS</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="r">Retirada</button></th>
+<th aria-sort="none"><button type="button" class="sort" data-k="w">Debilidad</button></th>
+<th>Habilidad y ataques (coste · daño)</th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="av">Avisos</button></th></tr></thead><tbody></tbody></table></div>
+
+<h2 id="s2">Ataques</h2>
+<p>El coste es un número de energías de la reserva común; el tipo del ataque es un campo aparte. Una fila por ataque distinto (nombre, coste, daño y texto iguales); si el mismo nombre aparece con valores o texto distintos, cada versión lleva el aviso ⚠. <b>Medio</b> es el daño esperado cuando hay monedas (Cuchillada 50, Golpe Kárate 40, Doblebofetón 35, Doble Golpe 30, Tajo Umbrío 80, Ataque Furia 30; Infierno 45 y Puño Dinámico 50 porque con cruz no hacen nada) y el daño base en el resto; los ataques con condición («+» sin moneda) se muestran en su base. <b>Daño/energía</b> es Medio ÷ coste. Los encabezados ordenan la tabla entera, de modo que se pueden comparar ataques de distinto coste.</p>
+<div class="tools" role="search" aria-label="Filtros de ataques">
+<label>Buscar <input id="aq" type="search" placeholder="Ataque, Pokémon o texto"></label>
+<label>Coste <select id="ac"><option value="">Todos</option></select></label>
+<label>Efecto <select id="ae"><option value="">Todos los efectos</option></select></label>
+<label>Tipo de Pokémon <select id="at"><option value="">Todos</option></select></label>
+<label>Fase <select id="af"><option value="">Todas</option><option value="1">Básico</option><option value="2">Fase 1</option><option value="3">Fase 2</option></select></label>
+<label><input type="checkbox" id="adm"> Solo con daño</label>
+<label><input type="checkbox" id="aav"> Solo con avisos ⚠</label>
+<button type="button" id="areset">Quitar filtros</button><span id="acount" aria-live="polite"></span></div>
+<div class="scroll"><table class="ord" id="tatk"><thead><tr>
+<th aria-sort="none"><button type="button" class="sort" data-k="n">Ataque</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="c">Coste</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="b">Daño</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="m">Medio</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="r">Daño/energía</button></th>
+<th aria-sort="none"><button type="button" class="sort" data-k="e">Efecto</button></th>
+<th class="num" aria-sort="none"><button type="button" class="sort" data-k="u">Nº</button></th>
+<th>Pokémon</th></tr></thead><tbody></tbody></table></div>
+
+<h2 id="s3">Habilidades</h2>
+<p>Las habilidades no tienen coste ni daño. Mismo criterio de redacción que los ataques.</p>
+<div class="scroll"><table class="ord" id="thab"><thead><tr>
+<th aria-sort="none"><button type="button" class="sort" data-k="n">Habilidad</button></th>
+<th>Efecto publicado</th><th aria-sort="none"><button type="button" class="sort" data-k="p">Pokémon</button></th></tr></thead><tbody></tbody></table></div>
+
+<h2 id="s4">Baremos observados</h2>
+<p>Calculados sobre las cartas publicadas (no son decisiones: sirven para detectar valores fuera de patrón). El icono de rareza de la plantilla es común (1) para Básicos que evolucionan, poco común (2) para Básicos sin evolución en la campaña de Kanto y para Fase 1, y raro (3) para Fase 2.</p>
+<p><b>Plantilla de fase.</b> Básico y Fase 1 pueden llevar uno o dos ataques, según su utilidad. Fase 2 lleva una habilidad y un ataque. Venusaur, Charizard y Blastoise son la excepción: llevan una habilidad y dos ataques. Criterio confirmado por Ayme el 7-12-2026.</p>
+<p><b>Coste de retirada.</b> Se priorizan las resistencias y la velocidad del Pokémon. El peso es un criterio secundario. Las retiradas se revisan de forma conjunta: presenta en una sola lista los ajustes propuestos y los avisos que conviene cerrar. Las cifras por fase son descriptivas y sirven para comparar. Ayme no ha fijado ponderaciones ni umbrales numéricos.</p>
+<h3>Por fase</h3><div class="scroll"><table id="bfase"><thead><tr><th>Fase</th><th class="num">Cartas</th><th class="num">PS mín.</th><th class="num">PS medio</th><th class="num">PS máx.</th><th>Retirada (cartas con 0 / 1 / 2 / 3)</th><th class="num">Ataques por carta</th></tr></thead><tbody></tbody></table></div>
+<p><b>Coste de ataques que solo aplican una condición.</b> Ayme fijó 2 energías cuando la condición está asegurada y 1 si depende de una moneda. Los ataques que también hacen daño se valoran por su combinación de daño y efecto. <b>Excepción fijada por Ayme el 7-12-2026:</b> los ataques que solo aplican Paralizado con una moneda cuestan 2 energías y dejan al Defensor Paralizado durante sus próximos 2 turnos (Deslumbrar, Paralizador y Onda Trueno).</p>
+<h3>Por coste de ataque</h3><div class="scroll"><table id="bcoste"><thead><tr><th class="num">Coste</th><th class="num">Ataques distintos</th><th class="num">Con daño</th><th class="num">Daño base mín.</th><th class="num">Daño medio (mediana)</th><th class="num">Daño base máx.</th><th class="num">Daño/energía medio</th></tr></thead><tbody></tbody></table></div>
+<h3>Por fase y coste (daño base medio de los ataques con daño)</h3><div class="scroll"><table id="bfc"><thead><tr><th>Fase</th><th class="num">Coste 1</th><th class="num">Coste 2</th><th class="num">Coste 3</th></tr></thead><tbody></tbody></table></div>
+
+<div id="bextra"></div>
+
+<h2 id="s5">Incidencias detectadas</h2>
+<div class="nota"><b>Se corrigen una a una, y son de los primeros puntos que hay que abordar.</b> Cada propuesta de cambio debe justificarse antes de pedir el visto bueno de Ayme. Cita las cartas publicadas y el baremo aplicable. Explica qué valores comparas, cómo influyen el coste, la fase y el efecto, y qué gana o pierde cada carta con el cambio. Señala cualquier desviación del baremo. Ninguna incidencia se ha corregido: cada una espera la decisión de Ayme. Procedimiento: (1) Ayme decide la forma correcta; (2) se corrige la carta en PokeCardMaker; (3) se vuelve a leer la carta publicada y se regenera este CORE; (4) la incidencia desaparece de la lista. Se numeran I-01, I-02… en el orden de esta tabla (por prioridad); el número puede cambiar al regenerar el documento.</div>
+<p>Generadas al comparar las 93 cartas entre sí y con las reglas fijadas (§8).</p>
+<div id="inc"></div>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación «Puesto Activo» (aprobada por Ayme): «siga activo» y «sigue Activo» pasan a «siga/sigue en el Puesto Activo» en 12 ataques y 18 cartas: Gruñido (Bulbasaur, Charmander), Drenadoras (Ivysaur), Látigo (Squirtle, Rattata, Pikachu, Psyduck), Refugio (Wartortle), Fortaleza (Metapod, Kakuna), Rizo Defensa (Sandshrew, Clefairy), Danza Pluma (Pidgeotto), Danza Aleteo (Venomoth), Acua Aro (Seel), Danza Espada (Farfetch’d) y Desarrollo (Bellsprout) y Cara Susto (Raticate). Comprobadas las 87 cartas publicadas: ninguna conserva la forma antigua. Danza Aleteo conserva «Este efecto no se acumula.» hasta decidir el punto «Efectos que duran».</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación «Pokémon Defensor» (aprobada por Ayme): Remolino (<a href="https://pokecardmaker.net/es/card/Aymedex/pidgeotto-vp2xl3rp4">Pidgeotto</a>), Infierno (<a href="https://pokecardmaker.net/es/card/Aymedex/rapidash-1p8u3bo4">Rapidash</a>), Puño Dinámico (<a href="https://pokecardmaker.net/es/card/Aymedex/machamp-7g3o3bpu">Machamp</a>) y Triataque (<a href="https://pokecardmaker.net/es/card/Aymedex/dugtrio-ah1j138pw">Dugtrio</a>, <a href="https://pokecardmaker.net/es/card/Aymedex/magneton-7cbv3bpr">Magneton</a>, <a href="https://pokecardmaker.net/es/card/Aymedex/dodrio-gt2wm3b8o">Dodrio</a>). Verificadas en las seis cartas publicadas. Púas Tóxicas y Sincronía conservan «Pokémon Activo del rival» porque ahí no se habla del Defensor.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de redacción «pasa a estar» (aprobada por Ayme): Doble Ataque (<a href="https://pokecardmaker.net/es/card/Aymedex/beedrill-ls2kz3r7l">Beedrill</a>) y Rayo Confuso (<a href="https://pokecardmaker.net/es/card/Aymedex/vulpix-nq6rh3rnt">Vulpix</a>) dejan de decir «queda». Verificadas en las cartas publicadas. El resto de familias de §8 se unifican solo tras identificar sus contextos.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme aprobó el texto de sabor de <a href="https://pokecardmaker.net/es/card/Aymedex/kakuna-822jw3rly">Kakuna (014/150)</a>: «Apenas se mueve dentro de su capullo, pero si lo molestan puede soltar un aguijonazo envenenado.» Verificado en la carta publicada (2 líneas, sin invadir el pie).</p>
+<p class="peq"><b>Decidida el 7-12-2026.</b> Ayme fijó que los ataques que solo aplican Paralizado con moneda cuestan 2 energías y paralizan 2 turnos; Triataque, que hace daño, 1 turno. Deslumbrar (Arbok 024) ya coincide. Los textos de Paralizador (Paras 046) y Onda Trueno (Raichu 026) ya dicen «durante sus próximos 2 turnos» (cambiados y verificados el 7-12-2026). Pendiente: programar la duración (§9).</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> El código <code>[D]</code> de <a href="https://pokecardmaker.net/es/card/Aymedex/nidorina-gh3yt3rmu">Púas Tóxicas</a> muestra correctamente Oscuridad. Por indicación de Ayme se usó <code>[W]</code> en <a href="https://pokecardmaker.net/es/card/Aymedex/poliwhirl-55ot32jt">Danza Lluvia de Poliwhirl (061/150)</a> y se verificó el icono de Agua.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme aprobó unificar Apresado en Repetición, Bucle Arena, Giro Fuego y Constricción. Se verificaron las siete cartas publicadas. El texto precisa que la condición bloquea «Cambiar» y que la moneda de liberación se lanza después del daño del chequeo.</p>
+<p class="peq"><b>Retirada revisada y cerrada el 7-12-2026.</b> Ayme confirmó los valores publicados de Pidgeotto, Pidgeot, Fearow, Raichu y Dugtrio (0) y de Alakazam (1). Estos seis avisos se cierran conjuntamente según el criterio del §4.</p>
+<p class="peq"><b>Retirada confirmada el 7-12-2026.</b> Beedrill conserva retirada 1. Ayme indicó que las retiradas se revisan de forma conjunta (§4).</p>
+<p class="peq"><b>Retirada revisada el 7-12-2026.</b> Ayme aprobó Arbok 0 → 1, Machop 0 → 1, Victreebel 2 → 1 y Dewgong 1 → 2. Se verificaron los cuatro cambios publicados. Butterfree conserva retirada 1. Butterfree y Victreebel quedan conformes tras la revisión individual del §4.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme confirmó que los Básicos sin evolución en Kanto son poco comunes. Farfetch’d (083/150) cumple la regla con el icono 2.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme aprobó sustituir Danza Pétalo por Clorofila en <a href="https://pokecardmaker.net/es/card/Aymedex/vileplume-9q1hh38fs">Vileplume (045/150)</a> y mantener Megaagotar (2 energías, 50 de daño, cura 20). Verificado en la carta publicada. Clorofila sigue pendiente de implementación (§9).</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme confirmó que Weedle conserva su único ataque. El mismo recuento es válido para los demás Pokémon Básicos y de Fase 1 según la regla del §4.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Tajo Aéreo mantiene 3 energías y 80 de daño al Defensor. Ayme aprobó unificar la redacción con <a href="https://pokecardmaker.net/es/card/Aymedex/pidgeot-af3tg3rt0">Pidgeot</a>. El texto se verificó en <a href="https://pokecardmaker.net/es/card/Aymedex/venomoth-5f1iq387u">Venomoth</a>.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Se verificó «cara» en minúscula en los seis textos que quedaban: Supersónico (Zubat y Magnemite), Paralizador (Paras), Constricción (Weepinbell y Tentacool) y Bostezo (Slowbro). Supersónico queda unificado con Golbat.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Hidropulso conserva 2 energías y 40 de daño. Se verificó el cambio a «cara» en <a href="https://pokecardmaker.net/es/card/Aymedex/psyduck-1i432un">Psyduck</a>, <a href="https://pokecardmaker.net/es/card/Aymedex/golduck-s2df32mx">Golduck</a> y <a href="https://pokecardmaker.net/es/card/Aymedex/slowpoke-bu4vd3r7i">Slowpoke</a>. Las cuatro cartas coinciden con la redacción de Wartortle.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme fijó Acua Aro en 10 puntos de curación por chequeo mientras Seel siga activo, sin acumular. Texto verificado en <a href="https://pokecardmaker.net/es/card/Aymedex/seel-p72wq3bzv">Seel (086/150)</a>. La implementación queda anotada en §9.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Polvo Veneno cuesta 2 energías, sin daño directo. Se corrigió el coste en <a href="https://pokecardmaker.net/es/card/Aymedex/weepinbell-4w413b5r">Weepinbell (070/150)</a> y se verificó la coincidencia con Oddish.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme fijó Confusión en 2 energías y 30 de daño. Se cambió de 50 a 30 en <a href="https://pokecardmaker.net/es/card/Aymedex/butterfree-9j2gn3r1t">Butterfree (012/150)</a> y se verificó la carta publicada. Coincide con Venonat y Kadabra.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme aprobó unificar el daño extra a «puntos de daño más». Se cambió en 6 cartas publicadas y se verificó cada una: Enjambre en <a href="https://pokecardmaker.net/es/card/Aymedex/beedrill-ls2kz3r7l">Beedrill</a>, Espesura en <a href="https://pokecardmaker.net/es/card/Aymedex/venusaur-y022v3rtt">Venusaur</a>, Mar Llamas en <a href="https://pokecardmaker.net/es/card/Aymedex/charizard-7d26b3r2b">Charizard</a>, Torrente en <a href="https://pokecardmaker.net/es/card/Aymedex/blastoise-dq2cz3r3b">Blastoise</a>, Danza Aleteo en <a href="https://pokecardmaker.net/es/card/Aymedex/venomoth-5f1iq387u">Venomoth</a> y Danza Lluvia en <a href="https://pokecardmaker.net/es/card/Aymedex/poliwhirl-55ot32jt">Poliwhirl</a>. Látigo y Desenrollar no cambian. «Recibe 10 puntos más de daño» (Remolino y similares) es otra construcción y se queda.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «No se acumula.» (aprobada por Ayme): Danza Aleteo pasa de «Este efecto no se acumula.» a «No se acumula.» en <a href="https://pokecardmaker.net/es/card/Aymedex/venomoth-5f1iq387u">Venomoth</a>. Ayme confirmó que Drenadoras y Pantallahumo no acumulan sus efectos, así que se les añadió «No se acumula.» en <a href="https://pokecardmaker.net/es/card/Aymedex/ivysaur-kc4vq3rs1">Ivysaur</a> y <a href="https://pokecardmaker.net/es/card/Aymedex/charmeleon-dl4w43rlq">Charmeleon</a>. Las tres cartas, verificadas. Púas Tóxicas (Nidorina) sigue con «Este efecto no se acumula.» y queda pendiente de decidir.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Ayme aprobó que Púas Tóxicas no acumula su efecto: pasa a «No se acumula.» en <a href="https://pokecardmaker.net/es/card/Aymedex/nidorina-gh3yt3rmu">Nidorina</a>. Con eso, todas las frases de «No se acumula.» quedan iguales.</p>
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «Dos monedas» (aprobada por Ayme): todas dicen «Si ambas salen cara» (o «cruz»). Se cambió en 10 cartas publicadas y se verificó cada una: Hidropulso en Wartortle, Psyduck, Golduck y Slowpoke; Puya Nociva en Arbok; Punto Tóxico en Nidoqueen; Triataque en Dugtrio, Magneton y Dodrio (incluida «cruz»); Bomba Lodo en Victreebel.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «Curar» (aprobada por Ayme): Luz Lunar pasa de «a este Pokémon» a «de este Pokémon» en <a href="https://pokecardmaker.net/es/card/Aymedex/clefable-2l4jn3rxc">Clefable</a>, carta verificada. Los casos con «se cura» (Drenadoras, Absorbe Agua) no cambian.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «Hacer fallar» (aprobada por Ayme, sin la parte «la energía se gasta igual»): los ataques que hacen fallar al rival terminan en «ese ataque no hace nada.». Se cambió en <a href="https://pokecardmaker.net/es/card/Aymedex/pidgey-fe2b03r16">Pidgey</a> (Ataque Arena, antes «falla»), <a href="https://pokecardmaker.net/es/card/Aymedex/diglett-wu2t13r4u">Diglett</a> (Bofetón Lodo, se quitó el paréntesis) y <a href="https://pokecardmaker.net/es/card/Aymedex/charmeleon-dl4w43rlq">Charmeleon</a> (Pantallahumo, antes «el ataque no se lleva a cabo»), y se verificaron las tres cartas. Kinético (Kadabra) ya estaba así. Infierno y Puño Dinámico no cambian.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «Fuera de Combate» (aprobada por Ayme): Doble Patada pasa a «queda Fuera de Combate» en <a href="https://pokecardmaker.net/es/card/Aymedex/nidoran-vk2ut3rp2">Nidoran [+]</a>, carta verificada. También se quitó «(la energía se gasta igual)» de la regla de la condición Confundido del §7, para que coincida con las cartas.</p>
+
+<p class="peq"><b>Resuelta el 7-12-2026.</b> Unificación de «(antes de aplicar debilidad y resistencia)» (aprobada por Ayme): todas las reducciones de daño se aplican antes de debilidad y resistencia. Se añadió la frase a Danza Pluma en <a href="https://pokecardmaker.net/es/card/Aymedex/pidgeotto-vp2xl3rp4">Pidgeotto</a> y a la parte de «recibe 10 puntos menos de daño» de Danza Aleteo en <a href="https://pokecardmaker.net/es/card/Aymedex/venomoth-5f1iq387u">Venomoth</a>, con las dos cartas verificadas. El «+10 de daño más» de Danza Aleteo queda sin la frase, como los demás efectos de «puntos de daño más». Orden de ese bonus, por decidir.</p>
+
+<p class="peq"><b>Resuelta el 8-12-2026.</b> Ayme aprobó (Opción A) que los bonus de «puntos de daño más» de un Pokémon se sumen antes de aplicar debilidad y resistencia. Se añadió «(antes de aplicar debilidad y resistencia)» a Espesura (Venusaur), Mar Llamas (Charizard), Torrente (Blastoise), Enjambre (Beedrill), Rivalidad (Nidoking), Danza Aleteo (Venomoth, «ambos antes de aplicar…»), Danza Lluvia (Poliwhirl), Agallas (Machamp), Desarrollo (Bellsprout) y Danza Espada (Farfetch’d). También se cambió «estado especial» por «condición especial» en Sincronía (Alakazam) y se acortó su texto de sabor. Cada carta editada pasó a «Sin Calificar».</p>
+<h2 id="s6">Estado de PokeCardMaker (7-12-2026)</h2>
+<table><thead><tr><th>Comprobación</th><th>Resultado</th></tr></thead><tbody>
+<tr><td>Cartas en el Base Set</td><td><span class="est dec">Conforme</span> 90 cartas. Las 001/150 a 086/150, en orden de Pokédex y sin huecos; Dewgong (087/150), Grimer (088/150), Muk (089/150) y Gastly (092/150) ya están en el set; faltan en él Shellder (090) y Cloyster (091), que se añadirán cuando Ayme lo ordene (el set muestra 87 cartas e incluye su enlace). Orden y duplicados de la 087 comprobados el 8-12-2026: sin duplicados y ataques en orden de coste.</td></tr>
+<tr><td>Duplicados</td><td><span class="est dec">Conforme</span> 93 enlaces distintos (87 comprobados el 8-12-2026 cargando todo el set; Grimer, Muk, Shellder, Cloyster, Gastly y Haunter, añadidas después, tienen su propio enlace). Los nombres de enlace solo se repiten en dos casos ya conocidos: las dos Nidoran (el enlace de ambas empieza por «nidoran») y Poliwrath, cuyo enlace se llama «poliwhirl-…». Los nombres de las cartas son 87 distintos.</td></tr>
+<tr><td>Estado y privacidad</td><td><span class="est dec">Conforme</span> públicas. Las cartas editadas el 8-12-2026 (HP→PS, «puntos de daño más», Alakazam) están «Sin Calificar» hasta que se vuelvan a aprobar.</td></tr>
+<tr><td>Texto del ilustrador</td><td><span class="est dec">Conforme</span> vacío en todas.</td></tr>
+<tr><td>Ilustración</td><td><span class="est dec">Conforme</span> las 93 tienen imagen (las de Grimer, Muk y Gastly, subidas por Ayme el 8-12-2026; las de Shellder, Cloyster y Haunter son provisionales, las de Seel, Dewgong y Gastly).</td></tr>
+<tr><td>Evoluciones</td><td><span class="est dec">Conforme</span> las 50 evoluciones tienen preevolución indicada y su imagen.</td></tr>
+<tr><td>Debilidad y resistencia</td><td><span class="est dec">Conforme</span> debilidad ×2 en todas; sin resistencias.</td></tr>
+<tr><td>Orden de ataques por coste</td><td><span class="est dec">Conforme</span> ningún ataque fuera de orden en las 93 (comprobado el 8-12-2026 sobre los datos del CORE, con Grimer, Muk, Shellder, Cloyster, Gastly y Haunter incluidas).</td></tr>
+<tr><td>Nombres de Nidoran</td><td><span class="est dec">Conforme</span> las cartas 029 y 032 llevan «Nidoran [+]» y «Nidoran [>]» en el nombre (la plantilla los muestra como ♀ y ♂). Nidorina (030) y Nidorino (033) usan ahora el mismo código en la preevolución, con espacio (corregido el 7-12-2026 y verificado en la imagen de las cartas publicadas).</td></tr>
+<tr><td>Texto fijo de la plantilla</td><td><span class="est dec">Hecho</span> el 8-12-2026. Ayme pidió pasar a español todo lo que se pueda. El texto «HP» de la carta se cambió a «PS» con el campo «Texto de PS» (Traducciones del editor) en todas las cartas publicadas que lo tenían en inglés. «BASIC», «STAGE 1», «weakness», «resistance», «retreat» y el pie «©2023 Pokémon / Nintendo / Creatures / GAME FREAK» van dentro de la imagen de la plantilla y no se pueden cambiar desde el editor: se quedan así.</td></tr>
+<tr><td>Esquina inferior izquierda</td><td><span class="est dec">Conforme</span> en las 87 cartas (revisión a ojo del 7-12-2026): icono de expansión, número /150 y símbolo de rareza coherente con la fase (● Básico que evoluciona, ◆ Fase 1 y Básico sin evolución, ★ Fase 2).</td></tr>
+<tr><td>Dewgong 087/150</td><td><span class="est dec">Conforme</span> <a href="https://pokecardmaker.net/es/card/Aymedex/dewgong-2jq32r5">Publicación pública verificada</a>. Evoluciona de Seel y usa la miniatura predefinida de Seel de la Biblioteca. Ilustración principal de Dewgong añadida por Ayme y verificada en la vista detallada de la carta publicada. El campo de ilustrador está vacío. El texto editable de PS y el de evolución están en español. PokeCardMaker muestra «Sin calificar». Ya incorporada al Base Set (comprobado el 7-12-2026).</td></tr>
+<tr><td>Grimer 088/150</td><td><span class="est dec">Conforme</span> añadida al Base Set el 8-12-2026 por orden de Ayme (el set muestra 88 cartas). <a href="https://pokecardmaker.net/es/card/Aymedex/grimer-5ylb3gc5">Carta pública</a> creada el 8-12-2026 duplicando Diglett y verificada releyéndola: Básico, [D] Oscuridad, 80 PS, retirada 1, debilidad Lucha ×2; Lodo Tóxico (2 · sin daño · «El Pokémon Defensor pasa a estar Envenenado.», variante A aprobada por Ayme) y Bofetón Lodo (2 · 30, igual que Diglett); texto de sabor y datos de Pokédex (N.º 0088 · Pokémon Lodo · 0,9 m · 30,0 kg). Ilustración de Grimer subida por Ayme y verificada en la carta publicada. El campo de ilustrador está vacío. Rareza Común en el set. Queda «Sin Calificar» hasta que se apruebe.</td></tr>
+<tr><td>Haunter 093/150</td><td><span class="est pro">Publicada, sin añadir al set</span> <a href="https://pokecardmaker.net/es/card/Aymedex/haunter-24p13gw4">Carta pública</a> creada el 8-12-2026 duplicando Gastly y verificada releyéndola: Fase 1 (evoluciona de Gastly, con su miniatura de la Biblioteca y «Evoluciona de Gastly» en el texto), [D] Oscuridad, 80 PS, retirada 0, debilidad Lucha ×2, rareza ◆; Rencor (1 Oscuridad · —, efecto nuevo «B» elegido por Ayme: el último ataque que usó el Defensor no puede usarse en su próximo turno; sin efecto si no usó ninguno) y Puño Sombra (2 Oscuridad · 50, sin texto; «nunca falla» y las excepciones de Bote, Buceo o Vuelo no existen en carta); texto de sabor y datos de Pokédex (N.º 0093 · Pokémon Gas · 1,6 m · 0,1 kg). Decisión de Ayme: Rencor con la opción B y Puño Sombra a 50. La ilustración es provisional (la de Gastly) hasta que Ayme suba la de Haunter. El campo de ilustrador está vacío. Queda «Sin Calificar». Se añadirá al Base Set solo cuando Ayme lo ordene.</td></tr>
+<tr><td>Gastly 092/150</td><td><span class="est dec">Conforme</span> añadida al Base Set el 8-12-2026 por orden de Ayme (el set muestra 90 cartas), con rareza Común (●). <a href="https://pokecardmaker.net/es/card/Aymedex/gastly-e1ob3g8c">Carta pública</a> creada el 8-12-2026 duplicando Grimer y verificada releyéndola: Básico, [D] Oscuridad (decisión de Ayme: Fantasma/Veneno se trata como Oscuridad), 50 PS, retirada 0, debilidad Lucha ×2, rareza ●; un solo ataque, Lenguetazo (2 Oscuridad · 20, igual que Shellder; «Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.»); texto de sabor y datos de Pokédex (N.º 0092 · Pokémon Gas · 1,3 m · 0,1 kg). Decisión de Ayme: solo Lenguetazo, sin segundo ataque. Ilustración de Gastly subida por Ayme y verificada en la carta publicada. El campo de ilustrador está vacío. Queda «Sin Calificar».</td></tr>
+<tr><td>Cloyster 091/150</td><td><span class="est pro">Publicada, sin añadir al set</span> <a href="https://pokecardmaker.net/es/card/Aymedex/cloyster-jink3gpn">Carta pública</a> creada el 8-12-2026 duplicando Dewgong y verificada releyéndola: Fase 1 (evoluciona de Shellder, con su miniatura de la Biblioteca y «Evoluciona de Shellder» en el texto), Agua, 120 PS, retirada 2, debilidad Rayo ×2, rareza ◆; Rompecoraza (1 · —, +20 de daño propio y +10 de daño recibido) y Carámbano (3 · tabla de 3 monedas: 1 cara 20, 2 caras 30, 0 caras 40, 3 caras 50, es decir 2 a 5 golpes de 10 con 37,5 / 37,5 / 12,5 / 12,5 %); texto de sabor y datos de Pokédex (N.º 0091 · Pokémon Bivalvo · 1,5 m · 132,5 kg). Decisión de Ayme: se cae Lenguetazo (una Fase 1 solo lleva 2 ataques). La Velocidad de Rompecoraza no tiene equivalente en carta. La ilustración es provisional (la de Dewgong) hasta que Ayme suba la de Cloyster. Queda «Sin Calificar». Se añadirá al Base Set solo cuando Ayme lo ordene.</td></tr>
+<tr><td>Shellder 090/150</td><td><span class="est pro">Publicada, sin añadir al set</span> <a href="https://pokecardmaker.net/es/card/Aymedex/shellder-84mv3gn5">Carta pública</a> creada el 8-12-2026 duplicando Seel y verificada releyéndola: Básico, Agua, 60 PS, retirada 1, debilidad Rayo ×2, rareza ●; Refugio (1 · —, igual que Wartortle) y Lenguetazo (2 Agua · 20, nombre nuevo; «Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.»); texto de sabor y datos de Pokédex (N.º 0090 · Pokémon Bivalvo · 0,3 m · 4,0 kg). Decisión de Ayme: Lenguetazo lleva daño, así que la parálisis dura 1 turno (regla del §7). La ilustración es provisional (la de Seel) hasta que Ayme suba la de Shellder. El campo de ilustrador está vacío. Queda «Sin Calificar». Se añadirá al Base Set solo cuando Ayme lo ordene.</td></tr>
+<tr><td>Muk 089/150</td><td><span class="est dec">Conforme</span> añadida al Base Set el 8-12-2026 por orden de Ayme (el set muestra 89 cartas), con rareza Poco común (◆). <a href="https://pokecardmaker.net/es/card/Aymedex/muk-p9m83gv5">Carta pública</a> creada el 8-12-2026 duplicando Grimer y verificada releyéndola: Fase 1 (evoluciona de Grimer, con su miniatura predefinida de la Biblioteca), [D] Oscuridad, 130 PS, retirada 2, debilidad Lucha ×2, rareza ◆; Bofetón Lodo (2 · 30, igual que Diglett y Grimer) y Bomba Lodo (3 · 90, igual que Victreebel); texto de sabor y datos de Pokédex (N.º 0089 · Pokémon Lodo · 1,2 m · 30,0 kg). Ilustración de Muk subida por Ayme y verificada en la carta publicada. El campo de ilustrador está vacío. Queda «Sin Calificar» hasta que se apruebe.</td></tr>
+</tbody></table>
+<p class="peq"><b>Revisión a ojo hecha el 7-12-2026 en las 87 cartas</b> (mitad inferior de la imagen publicada: textos de ataques y habilidades, barra de debilidad y retirada, texto de sabor y esquina inferior izquierda): el texto cabe en todas sin invadir la barra. Aviso menor: el texto de sabor de Alakazam (065) ocupa 4 líneas y se reduce de tamaño. Sin revisar a ojo: cabecera e ilustración. Detalle: la URL de Poliwrath (062) se llama «poliwhirl-ogpg32us»; es solo el nombre del enlace.</p>
+
+<h2 id="s7">Efectos de estado</h2>
+<p>Qué condiciones existen en la campaña, qué regla tienen y qué cartas los aplican. Las <b>reglas</b> salen de D-20 (§3.6 y §10.2, decididas por Ayme en las fechas que se indican); D-20 puede estar desactualizado, así que ante cualquier diferencia manda lo que Ayme decida. Las <b>cartas</b> se leen de PokeCardMaker.</p>
+<div class="nota"><b>Ojo con los nombres.</b> En campaña, <b>Confundido no es la condición del TCG</b>: es una moneda de fallo al atacar en su próximo turno (sin golpe a uno mismo). <b>Paralizado</b> tampoco dura hasta el chequeo: solo el próximo turno del Defensor, o sus próximos 2 turnos si el ataque solo aplica la parálisis.</div>
+<h3>Reglas de cada estado</h3>
+<div class="scroll"><table><thead><tr><th>Estado</th><th>Regla en la campaña</th><th>Fuente</th><th>Estado de la regla</th></tr></thead><tbody>
+<tr><td class="nom">Envenenado</td><td>En cada chequeo Pokémon pierde 10 PS (20 por ronda). Dura mientras siga activo; se quita al caer o al pasar a la banca. No se acumula.</td><td>D-20 §3.6 (2026-11-21)</td><td><span class="est dec">Decidida</span> motor hecho</td></tr>
+<tr><td class="nom">Dormido</td><td>No puede atacar ni cambiar con «Cambiar»; sí cargar, usar Poción y salir con la Cuerda Huida. En cada chequeo lanza una moneda y con cara se despierta.</td><td>D-20 §3.6 y §10.2 (2026-11-26)</td><td><span class="est dec">Decidida</span> motor hecho</td></tr>
+<tr><td class="nom">Apresado</td><td>No puede cambiar con «Cambiar»; sí atacar, cargar, Poción y Cuerda Huida. En cada chequeo pierde 10 PS y lanza una moneda: con cara se libera. Muro Mágico bloquea los 10 PS, pero sigue apresado.</td><td>D-20 §3.6 (2026-11-26)</td><td><span class="est dec">Decidida</span> motor hecho</td></tr>
+<tr><td class="nom">Paralizado</td><td>No puede atacar ni cambiar de Pokémon durante su próximo turno; se quita al acabarlo. Si el ataque solo aplica la parálisis (sin daño ni otro efecto), dura sus próximos 2 turnos. No se acumula.</td><td>D-20 §3.6 (2026-11-23); Ayme, 7-12-2026 (duración)</td><td><span class="est dec">Decidida</span> clase en el motor; <span class="est nue">duración de 2 turnos</span> por programar</td></tr>
+<tr><td class="nom">Confundido</td><td>En su próximo turno, si el Defensor ataca, lanza una moneda: con cruz el ataque no hace nada. Solo ese turno; no se acumula; sin daño a sí mismo.</td><td>D-20 §3.6 (2026-11-23 y 2026-11-26)</td><td><span class="est dec">Decidida</span> motor hecho</td></tr>
+<tr><td class="nom">Quemado</td><td>En cada chequeo Pokémon pierde 20 PS y lanza una moneda: con cara se cura. Mientras siga Quemado, sus ataques hacen 10 puntos de daño menos. No se acumula. Lo aplican Infierno y Triataque, y lo nombran Infortunio, Agallas y Sincronía.</td><td>Ayme, 7-12-2026</td><td><span class="est dec">Decidida</span> <span class="est nue">motor</span> por programar (incluido su lugar en el orden del chequeo)</td></tr>
+</tbody></table></div>
+<p class="peq"><b>Reglas comunes (D-20 §10.2):</b> todas las condiciones se curan al pasar a la banca, al caer y cuando sale otro Pokémon. <b>Orden del chequeo Pokémon</b> (cada cambio de turno, de cualquiera de los dos bandos; primero el bando que acaba de jugar): veneno → apresado (10 PS y moneda) → dormido (moneda). Si un chequeo derriba al activo, su dueño elige relevo; con el último Pokémon, el combate termina.</p>
+<h3>Cómo aparecen en las cartas publicadas</h3>
+<p class="leyenda">«Aplican» son los ataques que ponen el estado; «Lo nombran» son habilidades y ataques que lo leen o lo copian. Probabilidad = la de poner el estado con una sola tirada.</p>
+<div class="scroll"><table id="tstate"><thead><tr><th>Estado</th><th>Ataques que lo aplican (coste · probabilidad)</th><th>Redacciones</th><th>Lo nombran</th></tr></thead><tbody></tbody></table></div>
+
+<h2 id="s8">Sintaxis y redacción</h2>
+<p>Cómo se escriben los textos de las cartas. La primera tabla recoge las <b>reglas fijadas</b>; la segunda <b>mide las variantes</b> que hay hoy entre las 89 cartas (una fila por decisión de redacción pendiente); la tercera lista <b>todas las redacciones</b> por efecto, para copiar la forma correcta al crear una carta nueva.</p>
+<h3>Reglas fijadas</h3>
+<div class="scroll"><table><thead><tr><th>Regla</th><th>Fuente</th></tr></thead><tbody>
+<tr><td>Castellano de España en todos los textos editables. En «Traducciones», escribe «PS» y, para las evoluciones, «Evoluciona de [Pokémon]» (al duplicar una evolución hay que cambiar también ese «Texto de la preevolución», que arrastra el nombre de la carta original; detectado en Cloyster el 8-12-2026). Comprueba los rótulos del marco al revisar la carta (§6).</td><td>Ayme, 7-12-2026</td></tr>
+<tr><td>Un mismo nombre de ataque lleva siempre el mismo coste, daño y efecto, en todas las cartas.</td><td>Prompt de PokeCardMaker (Ayme)</td></tr>
+<tr><td>El coste es un <b>número de energías</b>; el tipo es un campo aparte y no hay requisitos de color. Los iconos de energía salen en el tipo de la carta.</td><td>Prompt de PokeCardMaker (Ayme)</td></tr>
+<tr><td>Para mostrar un tipo dentro del texto de un efecto, usa el código de icono de PokeCardMaker y comprueba la carta renderizada. Códigos confirmados: <code>[D]</code> Oscuridad y <code>[W]</code> Agua. La ficha web puede mostrar la letra.</td><td>Ayme, 7-12-2026</td></tr>
+<tr><td>Los ataques se ordenan de menor a mayor coste.</td><td>Revisión del 7-12-2026 (se cumple en las 87)</td></tr>
+<tr><td>Ayme pone la ilustración principal de todas las cartas. Deja libre ese espacio hasta que Ayme añada la imagen. Para la miniatura de evolución, usa el predefinido del Pokémon de la fase anterior en la Biblioteca de PokeCardMaker. Deja vacío el campo de ilustrador.</td><td>Ayme, 7-12-2026</td></tr>
+<tr><td>Retirada revisada siempre dando prioridad a las resistencias y a la velocidad. El peso es secundario (§4). Metapod y Kakuna tienen 1. Resistencias solo en casos muy concretos; debilidad siempre ×2.</td><td>Prompt de PokeCardMaker (Ayme) y D-20 §3.5</td></tr>
+<tr><td>Los efectos que duran se redactan «Mientras … siga en el Puesto Activo» y cierran con «No se acumula.»; las reducciones o subidas de daño añaden «(antes de aplicar debilidad y resistencia)».</td><td>D-20 §3.6 (textos de Gruñido y Látigo)</td></tr>
+<tr><td>En todos los textos de lanzamientos de moneda, escribe siempre «cara» y «cruz» en minúscula.</td><td>Confirmado por Ayme el 7-12-2026 (incidencias §5)</td></tr>
+<tr><td>Nombres: Nidoran se escribe con los códigos «[+]» (♀) y «[>]» (♂), nunca con el símbolo Unicode, tanto en el nombre como en la preevolución («Nidoran [+]» y «Nidoran [>]», con espacio). Farfetch’d con apóstrofo tipográfico.</td><td>Cartas 029, 032 y 083 (ver §6)</td></tr>
+</tbody></table></div>
+<h3>Variantes medidas en las cartas</h3>
+<p class="leyenda">Se cuenta cada ataque o habilidad distinto una vez. «Por unificar» = hay más de una forma en uso; la decisión de cuál queda es de Ayme.</p>
+<div class="scroll"><table id="tvoc"><thead><tr><th>Concepto</th><th>Formas en uso (nº de ataques o habilidades) y ejemplos</th><th>Estado</th></tr></thead><tbody></tbody></table></div>
+<details><summary>Todas las redacciones por efecto</summary><div class="scroll"><table id="tred"><thead><tr><th>Efecto</th><th>Redacción</th><th>Coste</th><th>Ataques</th></tr></thead><tbody></tbody></table></div></details>
+
+<h2 id="s9">Apartados a programar</h2>
+<p>Qué efectos de las cartas publicadas existen ya en el motor y cuáles faltan. El motor es <code>engine/lib/src/campana/pokemon.dart</code> (rama <code>master</code>, 7-12-2026): <b>17 efectos de ataque</b> (<code>EfectoAtaque</code>), <b>2 habilidades</b> (<code>MonedaDanoExtraAlAtacar</code> y <code>SinDanoIndirecto</code>) y el indicador <code>ignoraFallo</code> del ataque; el README y los comentarios del código hablan de 10 u 11, y están desactualizados. <b>No he revisado</b> la IA, el simulador, el esquema JSON ni los tests: lo que figura como «Soportado» significa solo «hay clase equivalente en el motor».</p>
+<ul class="resumen" id="rprog"></ul>
+<div class="tools" role="group" aria-label="Filtros de programación">
+<label>Estado <select id="pe"><option value="x">Pendientes de programar</option><option value="">Todos</option><option value="S">Soportado</option><option value="V">Soportado con otro valor</option><option value="N">Nuevo</option><option value="P">Decidido, pendiente de hacer</option></select></label>
+<label>Buscar <input id="pq" type="search" placeholder="Ataque, habilidad o Pokémon"></label>
+<span id="pcount" aria-live="polite"></span></div>
+<div class="scroll"><table id="tprog"><thead><tr><th>Ataque o habilidad</th><th>Pokémon</th><th>Equivalente en el motor</th><th>Estado</th><th>Qué falta o qué hay que decidir</th></tr></thead><tbody></tbody></table></div>
+<h3>Trabajo agrupado (propuesta de Dirección)</h3>
+<p class="leyenda">Agrupación orientativa para repartir tareas; Programación la valida y la ajusta. Cada grupo necesita antes la <b>regla decidida por Ayme</b>.</p>
+<div class="scroll"><table><thead><tr><th>Grupo</th><th>Contenido</th><th>Decisión previa</th></tr></thead><tbody>
+<tr><td class="nom">1. Condiciones nuevas</td><td>Quemado (motor; la regla está decidida); Paralizado de 2 turnos (Deslumbrar, Paralizador y Onda Trueno); Dormido sin moneda (Espora); Confundido con moneda de fallo propia (Puño Dinámico) y Quemado con moneda de fallo propia (Infierno); Triataque (parálisis o quemadura según dos monedas).</td><td>Regla de Quemado decidida el 7-12-2026 (falta programarla). Duración de Paralizado decidida: parálisis pura = 2 turnos.</td></tr>
+<tr><td class="nom">2. Monedas con parámetros</td><td>Veneno con 2 monedas (Bomba Lodo, Doble Ataque, Puya Nociva); daño extra con 2 monedas (Cuchillada); «no puede atacar» con 2 monedas (Hipercolmillo); quitar energía con 3 monedas (Rayo Burbuja).</td><td>Ninguna: son parámetros nuevos de efectos ya existentes.</td></tr>
+<tr><td class="nom">3. Daño condicional</td><td>Cargatóxica (Defensor Envenenado), Infortunio (cualquier condición), Persecución (el rival se retiró), Bomba Sónica (daño fijo).</td><td>Cómo se anota «el rival se retiró en su último turno».</td></tr>
+<tr><td class="nom">4. Daño a la Banca</td><td>Onda Ígnea y Tajo Aéreo.</td><td>Para Tajo Aéreo, el atacante elige 1 Pokémon de la Banca rival si la hay y le hace 20 de daño sin aplicar debilidad ni resistencia. Pendiente de implementar. Para Onda Ígnea, confirmar la selección.</td></tr>
+<tr><td class="nom">5. Efectos de campo</td><td>Danza Lluvia (5 turnos), Trampa Rocas (resto del combate), Púas Tóxicas.</td><td>Si existe estado de campo en el combate y cuánto dura.</td></tr>
+<tr><td class="nom">6. Subida de daño propia</td><td>Danza Espada, Desarrollo y Danza Aleteo (que además reduce el daño recibido: dos efectos en un ataque).</td><td>Si un ataque puede llevar dos efectos.</td></tr>
+<tr><td class="nom">7. Cambio de Activo</td><td>Remolino (al azar), Rugido (elige el rival), Teletransporte (propio, coste 0).</td><td>Interacción con Apresado, Dormido y Paralizado.</td></tr>
+<tr><td class="nom">8. Carga, auto-daño y otros</td><td>Rayo Solar (ataque con carga); Sumisión (daño propio); Autodestrucción y Explosión; Día de Pago (dinero); Cara Susto (1 energía menos al rival); Protección (ya decidida, tarea 30 de D-20 §9); Luz Lunar (cura 50 sin daño).</td><td>Ninguna salvo Protección (detalles por confirmar, D-20 §3.6).</td></tr>
+<tr><td class="nom">9. Habilidades</td><td>Pendiente de hacer: <code>danoExtraPocaVida</code> (Espesura, Mar Llamas, Torrente y también Enjambre). Nuevas: Absorbe Agua, Agallas, Clorofila, Ojocompuesto, Punto Tóxico, Rivalidad, Robustez, Sacapecho y Sincronía.</td><td>Una decisión por habilidad.</td></tr>
+</tbody></table></div>
+
+<h2 id="s10">Catálogo</h2>
+<p>Estado del catálogo de la campaña de Kanto: qué hay publicado en PokeCardMaker, qué hay volcado en el repositorio y qué falta. Recordatorio: PokeCardMaker es la fuente de verdad y el catálogo JSON de GitHub se pone al día <b>al cierre</b>, no antes.</p>
+<h3>Cobertura</h3>
+<div class="scroll"><table id="tcob"><thead><tr><th>Concepto</th><th class="num">Cartas</th><th>Detalle</th></tr></thead><tbody></tbody></table></div>
+<h3>Jefes de la lista A (D-20 §4, decidida el 2026-11-25)</h3>
+<p class="leyenda">D-20 puede estar desactualizado: la lista se muestra tal como estaba y solo se contrasta con lo publicado.</p>
+<div class="scroll"><table id="tjefes"><thead><tr><th>Jefe</th><th class="num">Nº</th><th>En PokeCardMaker</th></tr></thead><tbody></tbody></table></div>
+<h3>Reglas de los ex (D-20, por confirmar si siguen vigentes)</h3>
+<div class="scroll"><table><thead><tr><th>Tema</th><th>Regla</th><th>Fuente</th></tr></thead><tbody>
+<tr><td class="nom">Cómo se consigue</td><td>El ex es un paso más tras la última fase normal: hace falta la carta normal <b>y</b> la ex. Se obtiene con la <b>piedra ex</b> (2.000 de dinero, desde la 2.ª medalla); el intercambio es gratis. Una piedra ex de premio por medalla (8) y el resto se compra. Una carta ex no lleva <code>evoluciones</code>.</td><td>D-20 §2.1, §10.9 y §10.11 (2026-11-24)</td></tr>
+<tr><td class="nom">Medallas mínimas</td><td>Básico ex <b>2</b>, Fase 1 ex <b>3</b>, Fase 2 ex <b>4</b>; la del ex no baja de la de su última fase normal.</td><td>D-20 §10.11 (2026-11-24; la nota de Diseño es propuesta)</td></tr>
+<tr><td class="nom">PS y daño (baremo)</td><td>Básico ex y Fase 1 ex: 200–260 PS; ataques 30–60 (coste 1), 80–110 (2), 130–160 (3), 180–200 (4). Fase 2 ex: 270–340 PS; 40–60, 90–120, 150–190, 220–300. Heredan tipo, debilidad y resistencia de su base.</td><td>D-20 §3.5</td></tr>
+<tr><td class="nom">Objetivo de campaña</td><td>12 ex o más entre equipo y PC, con cartas de más de 200 PS.</td><td>D-20 (2026-11-24)</td></tr>
+<tr><td class="nom">Numeración</td><td>152/150 en adelante, en orden Pokédex y sin priorizar (Venusaur ex 152, Charizard ex 153…).</td><td>D-20 §7 (2026-11-28, #611)</td></tr>
+<tr><td class="nom">Por completar</td><td>PS, ataques, habilidad y rareza de <b>cada</b> ex; la carta de Meowth ex (#615); si Mew tiene ex; la carta de cada ex en PokeCardMaker.</td><td>—</td></tr>
+</tbody></table></div>
+<h3>Pasos hasta el cierre (propuesta de Dirección)</h3>
+<ol>
+<li>Corregir las incidencias del §5, una a una.</li>
+<li>Diseñar las cartas 090–151 con las reglas de este CORE.</li>
+<li>Diseñar los ex (lista de §0) y la carta de Meowth ex.</li>
+<li>Añadir cada carta nueva al Base Set (paso aparte, tras pasar la comprobación).</li>
+<li>Programar los efectos del §9 que falten.</li>
+<li>Volcar las cartas al catálogo JSON y poner al día D-20 y el README.</li>
+</ol>
+
+<div class="nota"><b>Secciones reconstruidas.</b> El CORE original que se adjuntó llegó cortado y Ayme no conserva el texto completo. Las secciones <b>Efectos de condición, Sintaxis, Apartados a programar y Catálogo</b> se han rehecho desde las cartas publicadas, D-20 y el motor, no recuperado del original: si aparece alguna versión antigua conviene cotejarla. Siguen <b>sin recuperar</b> el resto de apartados del original que no se hayan nombrado aquí (cierre, listas de tareas y cualquier tabla que no se pueda derivar de las cartas).</div>
+
+</main>
+<script>
+"use strict";
+const T=["",
+"Mientras el Pokémon Defensor siga en el Puesto Activo, sus ataques hacen 10 puntos menos de daño (antes de aplicar debilidad y resistencia). No se acumula.",
+"Mientras el Pokémon Defensor siga en el Puesto Activo, en cada chequeo Pokémon se coloca 1 contador de daño sobre él y, si se ha colocado, tu Pokémon Activo se cura 10 puntos de daño. No se acumula.",
+"Mientras este Pokémon esté en el Puesto Activo y tenga 50 PS o menos, sus ataques hacen 20 puntos de daño más (antes de aplicar debilidad y resistencia).",
+"Cura 20 puntos de daño de este Pokémon.",
+"Paga el coste y dedica este turno a cargar. En tu siguiente turno, puedes lanzar este ataque sin volver a pagar. Si este Pokémon deja el Puesto Activo o no lanza el ataque en ese turno, pierde la carga.",
+"Mientras el Pokémon Defensor siga en el Puesto Activo, cada vez que use un ataque, lanza una moneda; si sale cruz, ese ataque no hace nada. No se acumula.",
+"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 20 puntos de daño. No apliques Debilidad ni Resistencia a ese Pokémon.",
+"Lanza 2 monedas. Si ambas salen cara, este ataque hace 40 puntos de daño más.",
+"Mientras el Pokémon Defensor siga en el Puesto Activo, recibe 10 puntos más de daño de los ataques (antes de aplicar debilidad y resistencia). No se acumula.",
+"Mientras este Pokémon siga en el Puesto Activo, recibe 10 puntos menos de daño de los ataques (antes de aplicar debilidad y resistencia). No se acumula.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",
+"Durante el próximo turno del rival, evita todo el daño y los efectos de los ataques de los Pokémon rivales sobre este Pokémon. Este Pokémon no puede usar Protección durante su próximo turno.",
+"El rival pierde 1 de energía (si le queda alguna). No se acumula con nada: se aplica una vez, al usar el ataque.",
+"Los ataques de este Pokémon no se ven afectados por los efectos que hacen fallar sus ataques.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",
+"El Pokémon Defensor pasa a estar Envenenado.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Envenenado.",
+"Durante el próximo turno de tu rival, si el Pokémon Defensor ataca, lanza una moneda. Si sale cruz, ese ataque no hace nada.",
+"Si el Pokémon Defensor sigue en pie después de recibir el daño, cámbialo por un Pokémon al azar de la Banca rival que pueda combatir.",
+"Mientras el Pokémon Defensor siga en el Puesto Activo, sus ataques hacen 20 puntos menos de daño (antes de aplicar debilidad y resistencia). No se acumula.",
+"Los efectos de los ataques del rival no aumentan el daño que este Pokémon recibe de los ataques.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",
+"Durante el próximo turno de tu rival, si el Pokémon Defensor sigue en el Puesto Activo, tu rival dispone de 1 energía menos para atacar con él.",
+"Si tu rival retiró a su Pokémon Activo durante su último turno, este ataque hace 20 puntos de daño más.",
+"Lanza 3 monedas. Con 1 cara, hace 20 puntos de daño; con 2 caras, 30; con 3 caras, 40; con 0 caras, 50.",
+"El Pokémon Defensor pasa a estar Apresado. Mientras siga Apresado, no puede usar «Cambiar». En cada chequeo Pokémon recibe 10 puntos de daño. Después de recibir ese daño, lanza una moneda. Si sale cara, se libera.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado durante sus próximos 2 turnos.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Envenenado.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado durante sus próximos 2 turnos.",
+"Este ataque empieza haciendo 20 puntos de daño y hace 20 más por cada vez consecutiva que se use.",
+"Si el Pokémon Defensor queda Fuera de Combate por el daño de este ataque, el nuevo Pokémon Defensor recibe de nuevo ese daño.",
+"Si el Pokémon Defensor está Envenenado, este ataque hace 30 puntos de daño más.",
+"Cada vez que el Pokémon Activo del rival se retire, su sustituto pasa a estar Envenenado. Si un Pokémon [D] del rival pasa al Puesto Activo, retira las púas sin quedar Envenenado por ellas. No se acumula.",
+"Mientras este Pokémon esté en el Puesto Activo, cada vez que reciba daño de un ataque de un Pokémon rival, lanza 2 monedas. Si ambas salen cara, el Pokémon atacante pasa a estar Envenenado.",
+"Mientras este Pokémon esté en el Puesto Activo, sus ataques hacen 20 puntos de daño más a los Pokémon de Fase 2 (antes de aplicar debilidad y resistencia).",
+"Lanza 3 monedas. Este ataque hace 10 puntos de daño más por cada cara.",
+"Cura 50 puntos de daño de este Pokémon.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",
+"Cura 10 puntos de daño de este Pokémon.",
+"Después de hacer daño, este Pokémon pasa a estar Confundido.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado durante sus próximos 2 turnos.",
+"El Pokémon Defensor pasa a estar Dormido.",
+"Mientras este Pokémon siga en el Puesto Activo, sus ataques hacen 10 puntos de daño más y recibe 10 puntos menos de daño de los ataques, ambos antes de aplicar debilidad y resistencia. No se acumula.",
+"Este ataque también hace 20 puntos de daño a 1 Pokémon de la Banca rival que elijas.",
+"En su próximo turno, si el Pokémon Defensor ataca, lanza una moneda. Si sale cruz, ese ataque no hace nada.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado. Si ambas salen cruz, pasa a estar Quemado.",
+"Si ganas este combate, recibes 10 de dinero extra. Este efecto solo se aplica una vez por combate.",
+"Lanza una moneda. Si sale cara, este ataque hace 20 puntos de daño más.",
+"El rival cambia a su Pokémon Activo por un Pokémon de su Banca que él elija. Si no tiene Pokémon en la Banca, este ataque no tiene efecto.",
+"Durante 5 turnos, contando este, los ataques [W] de ambos bandos hacen 20 puntos de daño más (antes de aplicar debilidad y resistencia).",
+"Lanza 3 monedas. Si las tres salen cara, el rival pierde 1 de energía, si le queda alguna.",
+"Los ataques de tipo Agua no hacen daño a este Pokémon. En su lugar, se cura 30 puntos de daño.",
+"Este Pokémon también se hace 30 puntos de daño a sí mismo.",
+"Cambia a Abra por uno de tus Pokémon en Banca.",
+"Durante el próximo turno de tu rival, si el Pokémon Defensor intenta atacar, tu rival lanza una moneda. Si sale cruz, ese ataque no hace nada.",
+"Si el Pokémon Activo del rival provoca a Alakazam una condición especial (Envenenado, Quemado, Paralizado, Dormido o Confundido), ese Pokémon también lo sufre.",
+"Este ataque no se ve afectado por los efectos que hacen fallar a tus ataques.",
+"Mientras este Pokémon esté Envenenado, Quemado, Paralizado, Dormido o Confundido, sus ataques hacen 30 puntos de daño más (antes de aplicar debilidad y resistencia).",
+"Lanza una moneda. Si sale cruz, este ataque no hace nada. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",
+"Mientras este Pokémon siga en el Puesto Activo, sus ataques hacen 10 puntos de daño más (antes de aplicar debilidad y resistencia). No se acumula.",
+"El Pokémon Defensor pasa a estar Apresado. Mientras siga Apresado, no puede usar «Cambiar». En cada chequeo Pokémon recibe 10 puntos de daño. Después de recibir ese daño, lanza una moneda. Si sale cara, se libera.",
+"Mientras este Pokémon esté en el Puesto Activo, al final de tu turno recuperas 2 de energía en lugar de 1.",
+"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Envenenado.",
+"Si el Pokémon Defensor está Envenenado, Quemado, Paralizado, Dormido o Confundido, este ataque hace 50 puntos de daño más.",
+"Tu bando recupera 2 de energía (hasta el máximo de 10).",
+"Durante el resto del combate, cada vez que un Pokémon del rival pase a ser el Activo, recibe 20 puntos de daño. No se acumula.",
+"Este Pokémon queda Fuera de Combate.",
+"Si este Pokémon tiene todos sus PS y fuera a quedar Fuera de Combate, se queda con 10 PS.",
+"Lanza una moneda. Si sale cruz, este ataque no hace nada. Si sale cara, el Pokémon Defensor pasa a estar Quemado.",
+"Este ataque siempre hace 20 puntos de daño: no le afectan la Debilidad, la Resistencia ni otros efectos que aumenten o reduzcan el daño.",
+"Mientras este Pokémon siga en el Puesto Activo, sus ataques hacen 20 puntos de daño más (antes de aplicar debilidad y resistencia). No se acumula.",
+"Lanza una moneda. Si sale cara, este ataque hace 20 puntos de daño más.",
+"Lanza 2 monedas. Este ataque hace 10 puntos de daño más por cada cara.",
+"Mientras este Pokémon siga en el Puesto Activo, cura 10 puntos de daño de este Pokémon en cada chequeo Pokémon. No se acumula.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.",
+"Mientras este Pokémon siga en el Puesto Activo, sus ataques hacen 20 puntos de daño más y recibe 10 puntos más de daño de los ataques, ambos antes de aplicar debilidad y resistencia. No se acumula.",
+"Lanza 3 monedas. Con 1 cara, este ataque hace 20 puntos de daño; con 2 caras, 30; con 0 caras, 40; con 3 caras, 50.",
+"Si el Pokémon Defensor usó un ataque en el último turno de tu rival, ese ataque no puede usarse durante el próximo turno de tu rival. Si no usó ninguno, este ataque no tiene efecto."];
+// [nº, nombre, fase, tipo, PS, retirada, debilidad, icono rareza, preevolución, tiene texto de sabor, [ [ataque, coste, daño, habilidad, texto] ]]
+const C0=[
+[1,"Bulbasaur",1,1,90,0,2,1,"",1,[["Gruñido",1,"",0,1],["Látigo Cepa",2,"20",0,0]]],
+[2,"Ivysaur",2,1,110,1,2,2,"Bulbasaur",1,[["Drenadoras",2,"",0,2],["Hoja Afilada",2,"50",0,0]]],
+[3,"Venusaur",3,1,150,2,2,3,"Ivysaur",1,[["Espesura",0,"",1,3],["Gigadrenado",2,"60",0,4],["Rayo Solar",3,"140",0,5]]],
+[4,"Charmander",1,2,70,0,3,1,"",1,[["Gruñido",1,"",0,1],["Ascuas",2,"30",0,0]]],
+[5,"Charmeleon",2,2,100,1,3,2,"Charmander",1,[["Pantallahumo",2,"",0,6],["Lanzallamas",3,"80",0,0]]],
+[6,"Charizard",3,2,130,2,3,3,"Charmeleon",1,[["Mar Llamas",0,"",1,3],["Cuchillada",2,"40+",0,8],["Onda Ígnea",3,"100",0,7]]],
+[7,"Squirtle",1,3,80,0,4,1,"",1,[["Látigo",1,"",0,9],["Burbuja",2,"20",0,0]]],
+[8,"Wartortle",2,3,110,1,4,2,"Squirtle",1,[["Refugio",1,"",0,10],["Hidropulso",2,"40",0,11]]],
+[9,"Blastoise",3,3,140,2,4,3,"Wartortle",1,[["Torrente",0,"",1,3],["Protección",2,"",0,13],["Hidrobomba",3,"110",0,0]]],
+[10,"Caterpie",1,1,50,0,2,1,"",1,[["Disparo Demora",1,"",0,14],["Placaje",1,"20",0,0]]],
+[11,"Metapod",2,1,80,1,2,2,"Caterpie",1,[["Fortaleza",1,"",0,10],["Placaje",1,"20",0,0]]],
+[12,"Butterfree",3,1,100,1,2,3,"Metapod",1,[["Ojocompuesto",0,"",1,15],["Confusión",2,"30",0,16]]],
+[13,"Weedle",1,1,50,0,2,1,"",1,[["Picotazo Veneno",2,"10",0,17]]],
+[14,"Kakuna",2,1,70,1,2,2,"Weedle",1,[["Fortaleza",1,"",0,10],["Picotazo Veneno",2,"10",0,17]]],
+[15,"Beedrill",3,1,110,1,2,3,"Kakuna",1,[["Enjambre",0,"",1,3],["Doble Ataque",2,"50",0,18]]],
+[16,"Pidgey",1,11,60,0,4,1,"",1,[["Ataque Arena",1,"",0,19],["Tornado",2,"30",0,0]]],
+[17,"Pidgeotto",2,11,90,0,4,2,"Pidgey",1,[["Remolino",1,"20",0,20],["Danza Pluma",2,"",0,21]]],
+[18,"Pidgeot",3,11,130,0,4,3,"Pidgeotto",1,[["Sacapecho",0,"",1,22],["Tajo Aéreo",3,"80",0,7]]],
+[19,"Rattata",1,11,60,0,6,1,"",1,[["Látigo",1,"",0,9],["Hipercolmillo",2,"20",0,23]]],
+[20,"Raticate",2,11,100,1,6,2,"Rattata",1,[["Cara Susto",1,"",0,24],["Persecución",2,"40+",0,25]]],
+[21,"Spearow",1,11,60,0,4,1,"",1,[["Picotazo",1,"10",0,0],["Ataque Furia",2,"",0,26]]],
+[22,"Fearow",2,11,110,0,4,2,"Spearow",1,[["Ataque Furia",2,"",0,26],["Pico Taladro",3,"90",0,0]]],
+[23,"Ekans",1,7,60,0,6,1,"",1,[["Repetición",2,"10",0,27],["Mordisco",2,"30",0,0]]],
+[24,"Arbok",2,7,110,1,6,2,"Ekans",1,[["Deslumbrar",2,"",0,28],["Puya Nociva",3,"70",0,29]]],
+[25,"Pikachu",1,4,60,0,6,1,"",1,[["Látigo",1,"",0,9],["Impactrueno",2,"30",0,0]]],
+[26,"Raichu",2,4,100,0,6,2,"Pikachu",1,[["Onda Trueno",2,"",0,30],["Rayo",3,"90",0,0]]],
+[27,"Sandshrew",1,6,70,0,1,1,"",1,[["Rizo Defensa",1,"",0,10],["Desenrollar",2,"20×",0,31]]],
+[28,"Sandslash",2,6,120,1,1,2,"Sandshrew",1,[["Bucle Arena",2,"20",0,27],["Cuchillada",2,"40+",0,8]]],
+[29,"Nidoran ♀",1,7,60,0,6,1,"",1,[["Arañazo",1,"20",0,0],["Doble Patada",3,"30",0,32]]],
+[30,"Nidorina",2,7,110,1,6,2,"Nidoran♀",1,[["Cargatóxica",2,"30+",0,33],["Púas Tóxicas",3,"",0,34]]],
+[31,"Nidoqueen",3,7,150,2,6,3,"Nidorina",1,[["Punto Tóxico",0,"",1,35],["Cargatóxica",2,"30+",0,33]]],
+[32,"Nidoran ♂",1,7,60,0,6,1,"",1,[["Picotazo Veneno",2,"10",0,17],["Ataque Furia",2,"",0,26]]],
+[33,"Nidorino",2,7,100,1,6,2,"Nidoran♂",1,[["Picotazo Veneno",2,"10",0,17],["Cornada",2,"50",0,0]]],
+[34,"Nidoking",3,7,130,2,6,3,"Nidorino",1,[["Rivalidad",0,"",1,36],["Megacuerno",3,"110",0,0]]],
+[35,"Clefairy",1,5,60,0,7,1,"",1,[["Rizo Defensa",1,"",0,10],["Doblebofetón",2,"20+",0,37]]],
+[36,"Clefable",2,5,130,2,7,2,"Clefairy",1,[["Luz Lunar",2,"",0,38],["Brillo Mágico",3,"80",0,0]]],
+[37,"Vulpix",1,2,60,0,3,1,"",1,[["Rayo Confuso",1,"",0,39],["Ascuas",2,"30",0,0]]],
+[38,"Ninetales",2,2,100,1,3,2,"Vulpix",1,[["Giro Fuego",2,"10",0,27],["Lanzallamas",3,"80",0,0]]],
+[39,"Jigglypuff",1,11,70,0,6,1,"",1,[["Canto",1,"",0,40],["Doblebofetón",2,"20+",0,37]]],
+[40,"Wigglytuff",2,11,120,1,6,2,"Jigglypuff",1,[["Doblebofetón",2,"20+",0,37],["Hipervoz",3,"90",0,0]]],
+[41,"Zubat",1,7,60,0,4,1,"",1,[["Supersónico",1,"",0,41],["Mordisco",2,"30",0,0]]],
+[42,"Golbat",2,7,100,1,4,2,"Zubat",1,[["Supersónico",1,"",0,42],["Chupavidas",2,"50",0,4]]],
+[43,"Oddish",1,1,60,1,2,1,"",1,[["Absorber",1,"20",0,43],["Polvo Veneno",2,"",0,17]]],
+[44,"Gloom",2,1,90,1,2,2,"Oddish",1,[["Somnífero",1,"",0,40],["Ácido",2,"50",0,0]]],
+[45,"Vileplume",3,1,130,2,2,3,"Gloom",1,[["Clorofila",0,"",1,66],["Megaagotar",2,"50",0,4]]],
+[46,"Paras",1,1,50,0,2,1,"",1,[["Absorber",1,"20",0,43],["Paralizador",2,"",0,45]]],
+[47,"Parasect",2,1,100,1,2,2,"Paras",1,[["Espora",2,"",0,46],["Chupavidas",2,"50",0,4]]],
+[48,"Venonat",1,1,70,1,2,1,"",1,[["Placaje",1,"20",0,0],["Confusión",2,"30",0,16]]],
+[49,"Venomoth",2,1,100,1,2,2,"Venonat",1,[["Danza Aleteo",2,"",0,47],["Tajo Aéreo",3,"80",0,7]]],
+[50,"Diglett",1,6,50,0,1,1,"",1,[["Arañazo",1,"20",0,0],["Bofetón Lodo",2,"30",0,49]]],
+[51,"Dugtrio",2,6,80,0,1,2,"Diglett",1,[["Bucle Arena",2,"20",0,27],["Triataque",3,"80",0,50]]],
+[52,"Meowth",1,11,60,0,6,1,"",1,[["Arañazo",1,"20",0,0],["Día de Pago",2,"30",0,51]]],
+[53,"Persian",2,11,90,1,6,2,"Meowth",1,[["Día de Pago",2,"30",0,51],["Cuchillada",2,"40+",0,8]]],
+[54,"Psyduck",1,3,80,1,4,1,"",1,[["Látigo",1,"",0,9],["Hidropulso",2,"40",0,11]]],
+[55,"Golduck",2,3,110,1,4,2,"Psyduck",1,[["Hidropulso",2,"40",0,11],["Acua Cola",3,"90",0,0]]],
+[56,"Mankey",1,6,70,0,5,1,"",1,[["Golpe Kárate",2,"30+",0,52]]],
+[57,"Primeape",2,6,110,1,5,2,"Mankey",1,[["Golpe Kárate",2,"30+",0,52],["Tajo Cruzado",3,"90",0,0]]],
+[58,"Growlithe",1,2,70,1,3,1,"",1,[["Rugido",1,"",0,53],["Mordisco",2,"30",0,0]]],
+[59,"Arcanine",2,2,120,2,3,2,"Growlithe",1,[["Velocidad Extrema",2,"50",0,0],["Lanzallamas",3,"80",0,0]]],
+[60,"Poliwag",1,3,60,0,4,1,"",1,[["Hipnosis",1,"",0,40],["Burbuja",2,"20",0,0]]],
+[61,"Poliwhirl",2,3,100,1,4,2,"Poliwag",1,[["Danza Lluvia",1,"",0,54],["Rayo Burbuja",2,"50",0,55]]],
+[62,"Poliwrath",3,3,140,2,4,3,"Poliwhirl",1,[["Absorbe Agua",0,"",1,56],["Sumisión",3,"120",0,57]]],
+[63,"Abra",1,5,50,1,7,1,"",1,[["Teletransporte",0,"",0,58]]],
+[64,"Kadabra",2,5,90,1,7,2,"Abra",1,[["Kinético",1,"",0,59],["Confusión",2,"30",0,16]]],
+[65,"Alakazam",3,5,120,1,7,3,"Kadabra",1,[["Sincronía",0,"",1,60],["Psíquico",2,"80",0,0]]],
+[66,"Machop",1,6,70,1,5,1,"",1,[["Golpe Kárate",2,"30+",0,52]]],
+[67,"Machoke",2,6,120,2,5,2,"Machop",1,[["Golpe Kárate",2,"30+",0,52],["Tiro Vital",3,"80",0,61]]],
+[68,"Machamp",3,6,150,2,5,3,"Machoke",1,[["Agallas",0,"",1,62],["Puño Dinámico",3,"100",0,63]]],
+[69,"Bellsprout",1,1,50,0,2,1,"",1,[["Desarrollo",1,"",0,64],["Látigo Cepa",2,"20",0,0]]],
+[70,"Weepinbell",2,1,100,1,2,2,"Bellsprout",1,[["Polvo Veneno",2,"",0,17],["Constricción",2,"10",0,65]]],
+[71,"Victreebel",3,1,130,1,2,3,"Weepinbell",1,[["Clorofila",0,"",1,66],["Bomba Lodo",3,"90",0,67]]],
+[72,"Tentacool",1,3,50,0,4,1,"",1,[["Picotazo Veneno",2,"10",0,17],["Constricción",2,"10",0,65]]],
+[73,"Tentacruel",2,3,110,1,4,2,"Tentacool",1,[["Picotazo Veneno",2,"10",0,17],["Infortunio",3,"50+",0,68]]],
+[74,"Geodude",1,6,80,1,1,1,"",1,[["Pulimento",0,"",0,69],["Lanzarrocas",3,"50",0,0]]],
+[75,"Graveler",2,6,120,2,1,2,"Geodude",1,[["Trampa Rocas",2,"",0,70],["Autodestrucción",3,"130",0,71]]],
+[76,"Golem",3,6,150,3,1,3,"Graveler",1,[["Robustez",0,"",1,72],["Explosión",3,"160",0,71]]],
+[77,"Ponyta",1,2,60,0,3,1,"",1,[["Ascuas",2,"30",0,0],["Giro Fuego",2,"10",0,27]]],
+[78,"Rapidash",2,2,110,1,3,2,"Ponyta",1,[["Rueda Fuego",2,"50",0,0],["Infierno",3,"90",0,73]]],
+[79,"Slowpoke",1,3,80,1,4,1,"",1,[["Hidropulso",2,"40",0,11]]],
+[80,"Slowbro",2,3,120,2,4,2,"Slowpoke",1,[["Bostezo",1,"",0,79],["Cabezazo Zen",3,"80",0,0]]],
+[81,"Magnemite",1,4,60,1,6,1,"",1,[["Supersónico",1,"",0,41],["Bomba Sónica",2,"20",0,74]]],
+[82,"Magneton",2,4,100,1,6,2,"Magnemite",1,[["Chispa",2,"50",0,0],["Triataque",3,"80",0,50]]],
+[83,"Farfetch’d",1,11,90,0,4,2,"",1,[["Danza Espada",1,"",0,75],["Tajo Umbrío",3,"70+",0,76]]],
+[84,"Doduo",1,11,60,0,4,1,"",1,[["Picotazo",1,"10",0,0],["Doble Golpe",2,"20+",0,77]]],
+[85,"Dodrio",2,11,110,1,4,2,"Doduo",1,[["Agilidad",0,"",0,69],["Triataque",3,"80",0,50]]],
+[86,"Seel",1,3,80,1,4,1,"",1,[["Acua Aro",1,"",0,78],["Canto Helado",1,"20",0,0]]],
+[87,"Dewgong",2,3,120,2,4,2,"Seel",1,[["Canto Helado",1,"20",0,0],["Acua Cola",3,"90",0,0]]],
+[88,"Grimer",1,7,80,1,6,1,"",1,[["Lodo Tóxico",2,"",0,17],["Bofetón Lodo",2,"30",0,49]]],
+[89,"Muk",2,7,130,2,6,2,"Grimer",1,[["Bofetón Lodo",2,"30",0,49],["Bomba Lodo",3,"90",0,67]]],
+[90,"Shellder",1,3,60,1,4,1,"",1,[["Refugio",1,"",0,10],["Lenguetazo",2,"20",0,80]]],
+[91,"Cloyster",2,3,120,2,4,2,"Shellder",1,[["Rompecoraza",1,"",0,81],["Carámbano",3,"",0,82]]],
+[92,"Gastly",1,7,50,0,6,1,"",1,[["Lenguetazo",2,"20",0,80]]],
+[93,"Haunter",2,7,80,0,6,2,"Gastly",1,[["Rencor",1,"",0,83],["Puño Sombra",2,"50",0,0]]]];
+const PEND="Gengar,Onix,Drowzee,Hypno,Krabby,Kingler,Voltorb,Electrode,Exeggcute,Exeggutor,Cubone,Marowak,Hitmonlee,Hitmonchan,Lickitung,Koffing,Weezing,Rhyhorn,Rhydon,Chansey,Tangela,Kangaskhan,Horsea,Seadra,Goldeen,Seaking,Staryu,Starmie,Mr. Mime,Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
+const PRIMERA_PENDIENTE=94;
+const TIPO={1:"Planta",2:"Fuego",3:"Agua",4:"Rayo",5:"Psíquico",6:"Lucha",7:"Oscuridad",11:"Incoloro"};
+const FASE={1:"Básico",2:"Fase 1",3:"Fase 2"};
+const EXP={"Cuchillada":50,"Golpe Kárate":40,"Doblebofetón":35,"Doble Golpe":30,"Tajo Umbrío":80,"Ataque Furia":30,"Infierno":45,"Puño Dinámico":50};
+const EFOV={"Cargatóxica":["Daño extra"],"Infortunio":["Daño extra"],"Persecución":["Daño extra"],"Danza Pétalo":["Confundir"],"Sumisión":["Daño propio"],"Doble Patada":["Repite daño"],"Tiro Vital":["Ignora fallo"],"Bomba Sónica":["Daño fijo"],"Desenrollar":["Racha"]};
+const EFECTOS=["Apresar","Cambiar Activo","Campo","Carga","Confundir","Curar","Daño a la Banca","Daño extra","Daño fijo","Daño propio","Dinero","Dormir","Energía","Envenenar","Fallo","Fuera de Combate","Ignora fallo","Moneda","Paralizar","Protección","Quemar","Racha","Repite daño","Reduce daño","Solo daño"];
+const $=s=>document.querySelector(s);
+const norm=s=>String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cmpStr=(a,b)=>String(a).localeCompare(String(b),"es",{sensitivity:"base"});
+const mediana=a=>{const s=[...a].sort((x,y)=>x-y);const m=s.length>>1;return s.length?(s.length%2?s[m]:(s[m-1]+s[m])/2):null};
+const media=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+const f1=x=>x==null?"—":(Math.round(x*10)/10).toString().replace(".",",");
+
+// Modelo
+const cards=C0.map(r=>({i:r[0],n:r[1],s:r[2],t:r[3],p:r[4],r:r[5],w:r[6],v:r[7],e:r[8],f:r[9],
+ m:r[10].map(m=>({n:m[0],c:m[1],d:m[2],a:m[3],t:T[m[4]]}))}));
+function efectos(g){
+ const t=g.t,out=new Set();
+ if(EFOV[g.n]) EFOV[g.n].forEach(x=>out.add(x));
+ else{
+  if(/Apresado/.test(t))out.add("Apresar");
+  if(/Dormido/.test(t))out.add("Dormir");
+  if(/Confundid/.test(t)&&!/Después de hacer daño/.test(t))out.add("Confundir");
+  if(/Paralizad/.test(t))out.add("Paralizar");
+  if(/Quemad/.test(t))out.add("Quemar");
+  if(/Envenenad/.test(t))out.add("Envenenar");
+  if(/(cura \d+|se cura)/i.test(t))out.add("Curar");
+  if(/(cámbialo|Cambia a Abra|cambia a su Pokémon Activo)/.test(t))out.add("Cambiar Activo");
+  if(/Banca/.test(t)&&/puntos de daño/.test(t))out.add("Daño a la Banca");
+  if(/(energía)/.test(t))out.add("Energía");
+  if(/(ese ataque (falla|no hace nada)|el ataque no se lleva|no puede atacar)/.test(t))out.add("Fallo");
+  if(/(menos de daño|1 energía menos)/.test(t))out.add("Reduce daño");
+  if(/(puntos más de daño|puntos de daño más|más por cada|hace 20 más)/.test(t))out.add("Daño extra");
+  if(/(Durante 5 turnos|Durante el resto del combate|se retire, su sustituto)/.test(t))out.add("Campo");
+  if(/dinero/.test(t))out.add("Dinero");
+  if(/evita todo el daño/.test(t))out.add("Protección");
+  if(/a sí mismo/.test(t))out.add("Daño propio");
+  if(/queda Fuera de Combate\./.test(t))out.add("Fuera de Combate");
+  if(/dedica este turno a cargar/.test(t))out.add("Carga");
+ }
+ if(/moneda/.test(t))out.add("Moneda");
+ if(!out.size||(out.size===1&&out.has("Moneda")&&!t))out.add("Solo daño");
+ if(!t)out.add("Solo daño");
+ return EFECTOS.filter(x=>out.has(x));
+}
+// Agrupación de ataques
+const atk=new Map(),hab=new Map();
+cards.forEach(c=>c.m.forEach(m=>{
+ const M=m.a?hab:atk,k=m.n+"|"+m.c+"|"+m.d+"|"+m.t;
+ if(!M.has(k))M.set(k,{n:m.n,c:m.c,d:m.d,t:m.t,mons:[]});
+ M.get(k).mons.push(c);
+}));
+const porNombre={};
+[...atk.values()].forEach(g=>(porNombre[g.n]=porNombre[g.n]||[]).push(g));
+const A=[...atk.values()].map(g=>{
+ const b=parseInt(g.d)||0, m=EXP[g.n]!=null?EXP[g.n]:(b||null);
+ const ef=efectos(g);
+ return Object.assign(g,{b:b,m:m,r:(m!=null&&g.c>0)?m/g.c:null,ef:ef,e:ef[0]||"",u:g.mons.length,
+  av:porNombre[g.n].length>1,tipos:new Set(g.mons.map(x=>x.t)),fases:new Set(g.mons.map(x=>x.s)),
+  bus:norm([g.n,g.t,g.mons.map(x=>x.n).join(" ")].join(" "))});
+});
+const H=[...hab.values()].sort((a,b)=>cmpStr(a.n,b.n));
+
+// Avisos por carta
+// Añadir los Básicos sin evolución en Kanto a medida que se incorporen al CORE.
+const basicosSinEvolucion=new Set([83]);
+const rarezaEsperada=c=>c.s===1&&basicosSinEvolucion.has(c.i)?2:c.s;
+const inicialesFase2=new Set([3,6,9]);
+const ataquesFase2=c=>inicialesFase2.has(c.i)?2:1;
+const nombresVar=new Set(Object.entries(porNombre).filter(([k,v])=>v.length>1).map(([k])=>k));
+cards.forEach(c=>{
+ const av=[],at=c.m.filter(m=>!m.a),hb=c.m.filter(m=>m.a);
+ if(c.s===3){
+  if(hb.length!==1)av.push("Fase 2 con "+hb.length+" habilidades (plantilla: 1)");
+  const esperados=ataquesFase2(c);
+  if(at.length!==esperados)av.push("Fase 2 con "+at.length+" ataques (plantilla: "+esperados+")");
+ }
+ else if(at.length<1||at.length>2)av.push(at.length+" ataques (plantilla: 1 o 2)");
+ if(c.v!==rarezaEsperada(c))av.push("Rareza "+c.v+" en carta de "+FASE[c.s]+" (esperada: "+rarezaEsperada(c)+")");
+ if(!c.f)av.push("Sin texto de sabor");
+ at.forEach(m=>{ if(nombresVar.has(m.n))av.push("«"+m.n+"» con versiones distintas"); if(/[ ,](Cara|Cruz)\b/.test(m.t))av.push("«"+m.n+"»: Cara/Cruz con mayúscula"); if(/se cura\s+puntos/.test(m.t))av.push("«"+m.n+"»: falta la cantidad de curación"); });
+ c.avs=[...new Set(av)];c.av=c.avs.length;
+});
+
+// ---------- Ordenación genérica ----------
+function ordenable(tabla,datos,clave,render,estado){
+ const ths=[...tabla.querySelectorAll("th[aria-sort]")];
+ ths.forEach(th=>th.querySelector("button").addEventListener("click",()=>{
+  const k=th.querySelector("button").dataset.k;
+  if(estado.k===k)estado.dir=-estado.dir;else{estado.k=k;estado.dir=1;}
+  render();
+ }));
+ return function marcar(){ths.forEach(th=>{const k=th.querySelector("button").dataset.k;th.setAttribute("aria-sort",estado.k===k?(estado.dir>0?"ascending":"descending"):"none");});};
+}
+function ordenar(arr,est,keyf,tie){
+ const dir=est.dir,k=est.k;
+ return arr.slice().sort((a,b)=>{
+  const x=keyf(a,k),y=keyf(b,k);
+  const nx=x==null||x==="",ny=y==null||y==="";
+  if(nx||ny){ if(nx&&ny)return tie(a,b); return nx?1:-1; }
+  let r=(typeof x==="number"&&typeof y==="number")?x-y:cmpStr(x,y);
+  if(r===0)return tie(a,b);
+  return r*dir;
+ });
+}
+
+// ---------- Resumen ----------
+(function(){
+ const nAt=[...atk.values()].reduce((s,g)=>s+g.mons.length,0);
+ const nHab=[...hab.values()].reduce((s,g)=>s+g.mons.length,0);
+ const dif=Object.values(porNombre).filter(v=>v.length>1).length;
+ $("#resumen").innerHTML=
+ `<li><b>${cards.length}</b>cartas publicadas (001–093)</li><li><b>${PEND.length}</b>cartas pendientes de diseño (094–151)</li><li><b>${A.length}</b>ataques distintos (${nAt} usos)</li><li><b>${H.length}</b>habilidades distintas (${nHab} usos)</li><li><b>${dif}</b>nombres de ataque con versiones distintas</li><li><b>${cards.filter(c=>c.av).length}</b>cartas con avisos</li>`;
+})();
+
+// ---------- Pokédex ----------
+$("#dex").innerHTML=cards.map(c=>`<li>${String(c.i).padStart(3,"0")}/150 · ${esc(c.n)}</li>`).join("")+PEND.map((n,i)=>`<li class="pend">${String(PRIMERA_PENDIENTE+i).padStart(3,"0")}/150 · ${esc(n)}</li>`).join("");
+
+// ---------- Cartas ----------
+(function(){
+ const t=$("#tcartas"),tb=t.querySelector("tbody"),est={k:"i",dir:1};
+ Object.entries(TIPO).forEach(([k,v])=>$("#ct").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`));
+ const resumenAt=c=>c.m.map(m=>m.a?`<span class="chip hab">Hab.</span>${esc(m.n)}`:`${esc(m.n)} <span class="dots" aria-hidden="true">${"●".repeat(m.c)||"○"}</span> ${m.c}${m.d?" · "+esc(m.d):""}`).join("<br>");
+ const key=(c,k)=>k==="s"?c.s:k==="t"?TIPO[c.t]:k==="w"?TIPO[c.w]:c[k];
+ const marcar=ordenable(t,cards,key,()=>pintar(),est);
+ function pintar(){
+  const q=norm($("#cq").value.trim()),f=$("#cf").value,ty=$("#ct").value,av=$("#cav").checked;
+  const L=cards.filter(c=>(!f||c.s==f)&&(!ty||c.t==ty)&&(!av||c.av)&&(!q||norm(c.n+" "+c.m.map(m=>m.n).join(" ")).includes(q)));
+  const S=ordenar(L,est,key,(a,b)=>a.i-b.i);
+  tb.innerHTML=S.map(c=>`<tr><td class="num">${String(c.i).padStart(3,"0")}</td><td class="nom">${esc(c.n)}</td><td class="nw">${FASE[c.s]}</td><td class="nw">${TIPO[c.t]}</td><td class="num">${c.p}</td><td class="num">${c.r}</td><td class="nw">${TIPO[c.w]} ×2</td><td>${resumenAt(c)}</td><td>${c.av?c.avs.map(a=>`<span class="chip av">${esc(a)}</span>`).join(""):'<span class="peq">—</span>'}</td></tr>`).join("")||`<tr><td colspan="9" class="vacio">Ninguna carta cumple los filtros.</td></tr>`;
+  $("#ccount").textContent=S.length+" de "+cards.length+" cartas";
+  marcar();
+ }
+ ["#cq","#cf","#ct","#cav"].forEach(s=>$(s).addEventListener("input",pintar));
+ $("#creset").addEventListener("click",()=>{$("#cq").value="";$("#cf").value="";$("#ct").value="";$("#cav").checked=false;est.k="i";est.dir=1;pintar();});
+ pintar();
+})();
+
+// ---------- Ataques ----------
+(function(){
+ const t=$("#tatk"),tb=t.querySelector("tbody"),est={k:"c",dir:1};
+ [...new Set(A.map(g=>g.c))].sort((a,b)=>a-b).forEach(c=>$("#ac").insertAdjacentHTML("beforeend",`<option value="${c}">${c} energía${c===1?"":"s"}</option>`));
+ EFECTOS.forEach(e=>$("#ae").insertAdjacentHTML("beforeend",`<option>${e}</option>`));
+ Object.entries(TIPO).forEach(([k,v])=>$("#at").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`));
+ const key=(g,k)=>k==="n"?g.n:k==="c"?g.c:k==="b"?(g.b||null):k==="m"?g.m:k==="r"?g.r:k==="e"?g.e:k==="u"?g.u:null;
+ const marcar=ordenable(t,A,key,()=>pintar(),est);
+ const tie=(a,b)=>a.c-b.c||cmpStr(a.n,b.n)||b.u-a.u;
+ const grp=(S,i)=>{const g=S[i];if(est.k!=="c"||(i>0&&S[i-1].c===g.c))return "";const k=S.filter(x=>x.c===g.c).length;return `<tr class="grp"><td colspan="8">Coste ${g.c} · ${k} ataque${k===1?"":"s"}</td></tr>`;};
+ function pintar(){
+  const q=norm($("#aq").value.trim()),c=$("#ac").value,e=$("#ae").value,ty=$("#at").value,f=$("#af").value,dm=$("#adm").checked,av=$("#aav").checked;
+  const L=A.filter(g=>(c===""||g.c==c)&&(!e||g.ef.includes(e))&&(!ty||g.tipos.has(+ty))&&(!f||g.fases.has(+f))&&(!dm||g.m!=null)&&(!av||g.av)&&(!q||g.bus.includes(q)));
+  const S=ordenar(L,est,key,tie);
+  tb.innerHTML=S.map((g,i)=>grp(S,i)+`<tr><td class="nom">${esc(g.n)}${g.av?' <span title="Hay otra versión con este nombre y valores o texto distintos" class="chip av">⚠ versión</span>':""}</td><td class="num nw"><span class="dots" aria-hidden="true">${"●".repeat(g.c)||"○"}</span> ${g.c}</td><td class="num">${g.d?esc(g.d):"—"}</td><td class="num">${g.m!=null&&EXP[g.n]!=null?'<span title="Daño esperado con monedas">≈'+f1(g.m)+"</span>":(g.m!=null?f1(g.m):"—")}</td><td class="num">${g.r!=null?f1(g.r):"—"}</td><td>${g.ef.map(x=>`<span class="chip${x==="Solo daño"?" nada":""}">${x}</span>`).join("")}${g.t?"<br>"+esc(g.t):""}</td><td class="num">${g.u}</td><td>${g.mons.map(m=>esc(m.n)).join(", ")}</td></tr>`).join("")||`<tr><td colspan="8" class="vacio">Ningún ataque cumple los filtros.</td></tr>`;
+  $("#acount").textContent=S.length+" de "+A.length+" ataques";
+  marcar();
+ }
+ ["#aq","#ac","#ae","#at","#af","#adm","#aav"].forEach(s=>$(s).addEventListener("input",pintar));
+ $("#areset").addEventListener("click",()=>{["#aq"].forEach(s=>$(s).value="");["#ac","#ae","#at","#af"].forEach(s=>$(s).value="");$("#adm").checked=false;$("#aav").checked=false;est.k="c";est.dir=1;pintar();});
+ pintar();
+})();
+
+// ---------- Habilidades ----------
+(function(){
+ const t=$("#thab"),tb=t.querySelector("tbody"),est={k:"n",dir:1};
+ const key=(g,k)=>k==="n"?g.n:g.mons[0].n;
+ const marcar=ordenable(t,H,key,()=>pintar(),est);
+ function pintar(){
+  const S=ordenar(H,est,key,(a,b)=>cmpStr(a.n,b.n));
+  tb.innerHTML=S.map(g=>`<tr><td class="nom">${esc(g.n)}</td><td>${esc(g.t)}</td><td>${g.mons.map(m=>esc(m.n)).join(", ")}</td></tr>`).join("");
+  marcar();
+ }
+ pintar();
+})();
+
+// ---------- Baremos ----------
+(function(){
+ $("#bfase tbody").innerHTML=[1,2,3].map(s=>{
+  const L=cards.filter(c=>c.s===s),ps=L.map(c=>c.p),at=L.map(c=>c.m.filter(m=>!m.a).length);
+  const rt=[0,1,2,3].map(r=>L.filter(c=>c.r===r).length).join(" / ");
+  return `<tr><td class="nom">${FASE[s]}</td><td class="num">${L.length}</td><td class="num">${Math.min(...ps)}</td><td class="num">${f1(media(ps))}</td><td class="num">${Math.max(...ps)}</td><td>${rt}</td><td class="num">${f1(media(at))}</td></tr>`;}).join("");
+ const costes=[...new Set(A.map(g=>g.c))].sort((a,b)=>a-b);
+ $("#bcoste tbody").innerHTML=costes.map(c=>{
+  const L=A.filter(g=>g.c===c),D=L.filter(g=>g.m!=null),b=D.map(g=>g.b).filter(x=>x>0),m=D.map(g=>g.m),r=D.map(g=>g.r).filter(x=>x!=null);
+  return `<tr><td class="num">${c}</td><td class="num">${L.length}</td><td class="num">${D.length}</td><td class="num">${b.length?Math.min(...b):"—"}</td><td class="num">${f1(mediana(m))}</td><td class="num">${b.length?Math.max(...b):"—"}</td><td class="num">${f1(media(r))}</td></tr>`;}).join("");
+ $("#bfc tbody").innerHTML=[1,2,3].map(s=>{
+  const cel=c=>{const v=[];cards.filter(x=>x.s===s).forEach(x=>x.m.filter(m=>!m.a&&m.c===c&&m.d).forEach(m=>v.push(parseInt(m.d))));return v.length?f1(media(v))+" ("+v.length+")":"—";};
+  return `<tr><td class="nom">${FASE[s]}</td><td class="num">${cel(1)}</td><td class="num">${cel(2)}</td><td class="num">${cel(3)}</td></tr>`;}).join("");
+})();
+
+// ---------- Incidencias ----------
+(function(){
+ const pal=t=>t.split(/\s+/).filter(Boolean);
+ const unicas=(g,v)=>{const otros=new Set();v.forEach(o=>{if(o!==g)pal(o.t).forEach(w=>otros.add(w));});return pal(g.t).filter(w=>!otros.has(w));};
+ const nom=n=>{const v=porNombre[n],d=dist(n);return v.map(g=>{
+  let s=g.mons.map(x=>x.n).join(", ")+": coste "+g.c+(g.d?", daño "+g.d:"");
+  if(d.t){const u=unicas(g,v);s+=u.length&&u.length<=3?" · «"+u.join(" ")+"»":" · «"+g.t.slice(0,90)+(g.t.length>90?"…":"")+"»";}
+  return s;}).join(" — ");};
+ const dist=n=>{const v=porNombre[n];const cs=new Set(v.map(g=>g.c)),ds=new Set(v.map(g=>g.d)),ts=new Set(v.map(g=>g.t));return {c:cs.size>1,d:ds.size>1,t:ts.size>1};};
+ const filas=[];
+ Object.keys(porNombre).filter(n=>porNombre[n].length>1).sort(cmpStr).forEach(n=>{
+  const d=dist(n);const que=[d.c?"coste":"",d.d?"daño":"",d.t?"texto":""].filter(Boolean).join(", ");
+  let sev=(d.c||d.d)?"def":"pro";
+  filas.push([n,"Mismo nombre, distinto "+que,nom(n),sev==="def"?"Por decidir":"Por unificar"]);
+ });
+ const cartasCon=f=>cards.filter(f);
+ const f2s=cartasCon(c=>c.s===3&&c.m.filter(m=>m.a).length!==1).map(c=>c.n);
+ if(f2s.length)filas.push(["Plantilla de fase","Fase 2 con un número de habilidades distinto de 1",f2s.join(", "),"Por decidir"]);
+ const f2a=cartasCon(c=>c.s===3&&c.m.filter(m=>!m.a).length!==ataquesFase2(c)).map(c=>c.n);
+ if(f2a.length)filas.push(["Plantilla de fase","Fase 2 con un número de ataques distinto del previsto para su plantilla",f2a.join(", "),"Por decidir"]);
+ const otros=cartasCon(c=>c.s!==3&&c.avs.some(a=>a.endsWith("(plantilla: 1 o 2)"))).map(c=>c.n);
+ if(otros.length)filas.push(["Plantilla de fase","Básico o Fase 1 fuera del rango de 1–2 ataques",otros.join(", "),"Por decidir"]);
+ const rar=cartasCon(c=>c.v!==rarezaEsperada(c)).map(c=>c.n+" (icono "+c.v+", "+FASE[c.s]+")");
+ if(rar.length)filas.push(["Rareza","Icono distinto del esperado según la fase y la línea evolutiva (§4)",rar.join(", "),"Por comprobar"]);
+ const retiradaConfirmada=new Map([[12,1],[15,1],[17,0],[18,0],[22,0],[26,0],[51,0],[65,1],[71,1]]);
+ const f2r=cartasCon(c=>c.s===3&&c.r<2&&retiradaConfirmada.get(c.i)!==c.r).map(c=>c.n+" R"+c.r);
+ if(f2r.length)filas.push(["Retirada","Revisar con velocidad, resistencias y peso: Fase 2 con retirada menor que 2 ("+cards.filter(c=>c.s===3&&c.r===2).length+" de las "+cards.filter(c=>c.s===3).length+" tienen 2)",f2r.join(", "),"Por decidir"]);
+ const f1r=cartasCon(c=>c.s===2&&c.r===0&&retiradaConfirmada.get(c.i)!==c.r).map(c=>c.n);
+ if(f1r.length)filas.push(["Retirada","Revisar con velocidad, resistencias y peso: Fase 1 con retirada 0 ("+cards.filter(c=>c.s===2&&c.r===1).length+" de las "+cards.filter(c=>c.s===2).length+" tienen 1)",f1r.join(", "),"Por decidir"]);
+ const mayus=[];cards.forEach(c=>c.m.filter(m=>!m.a).forEach(m=>{if(/[ ,](Cara|Cruz)\b/.test(m.t))mayus.push(c.n+" · "+m.n);}));
+ if(mayus.length)filas.push(["Redacción","«Cara»/«Cruz» con mayúscula (la norma es minúscula)",mayus.join("; "),"Por unificar"]);
+ const sin=[];cards.forEach(c=>c.m.filter(m=>!m.a).forEach(m=>{if(/se cura\s+puntos/.test(m.t))sin.push(c.n+" · "+m.n);}));
+ if(sin.length)filas.push(["Redacción","El texto no dice cuánto cura (falta la cifra y sobra un espacio)",sin.join("; "),"No conforme"]);
+ const sf=cartasCon(c=>!c.f).map(c=>c.n);
+ if(sf.length)filas.push(["Plantilla","Sin texto de sabor",sf.join(", "),"Por completar"]);
+ const apr=[...atk.values()].filter(g=>/Apresado/.test(g.t)).map(g=>({n:g.n,t:g.t}));
+ const aprT=new Set(apr.map(x=>x.t));
+ if(aprT.size>1)filas.push(["Apresado","Dos redacciones del mismo estado",apr.filter(x=>x.t===[...aprT][0]).map(x=>x.n).join(", ")+" frente a "+apr.filter(x=>x.t!==[...aprT][0]).map(x=>x.n).join(", "),"Por unificar"]);
+ // Incidencias nuevas (efectos y marcadores)
+ const iconosVerificados=new Map([["Púas Tóxicas","[D]"],["Danza Lluvia","[W]"]]);
+ const dmark=[...atk.values()].filter(g=>(g.t.match(/\[[A-Z+>]\]/g)||[]).some(icono=>icono!==iconosVerificados.get(g.n))).map(g=>g.n+" ("+g.mons.map(m=>m.n).join(", ")+")");
+ if(dmark.length)filas.push(["Plantilla","El texto lleva un código de icono pendiente de comprobar en la carta renderizada",dmark.join("; "),"Por comprobar"]);
+ const qm=[...atk.values()].filter(g=>/Quemad/.test(g.t)&&!/^Si el Pokémon Defensor está/.test(g.t)).map(g=>g.n);
+ 
+ const prio=f=>f[3]==="No conforme"||(f[0]!==""&&/Mismo nombre, distinto (coste|daño)/.test(f[1]))?0:f[3]==="Por completar"?2:1;
+ const PR=["Alta","Media","Baja"];
+ filas.sort((a,b)=>prio(a)-prio(b));
+ const pill={"Por decidir":"def","Por unificar":"pro","Por comprobar":"def","No conforme":"def","Por completar":"pro"};
+ $("#inc").innerHTML=`<div class="scroll"><table><thead><tr><th>Nº</th><th>Prioridad (propuesta)</th><th>Tema</th><th>Qué pasa</th><th>Dónde</th><th>Estado</th></tr></thead><tbody>${filas.map((f,i)=>`<tr><td class="nw"><b>I-${String(i+1).padStart(2,"0")}</b></td><td class="nw">${PR[prio(f)]}</td><td class="nom">${esc(f[0])}</td><td>${esc(f[1])}</td><td>${esc(f[2])}</td><td><span class="est ${pill[f[3]]||"def"}">${f[3]}</span></td></tr>`).join("")}</tbody></table></div><p class="peq">Los casos de «mismo nombre» con distinto coste o daño incumplen la regla de que un ataque fija sus valores; los que solo difieren en el texto son de redacción. La prioridad es una propuesta de Dirección: <b>Alta</b> = rompe una regla fijada, <b>Media</b> = hay que elegir una forma, <b>Baja</b> = falta un dato.</p>`;
+})();
+
+// ---------- Ex previstos ----------
+const EXN=["Venusaur","Charizard","Blastoise","Butterfree","Beedrill","Pidgeot","Raticate","Fearow","Arbok","Pikachu","Raichu","Sandslash","Nidoqueen","Nidoking","Clefable","Ninetales","Wigglytuff","Golbat","Vileplume","Parasect","Venomoth","Dugtrio","Meowth","Persian","Golduck","Primeape","Arcanine","Poliwrath","Alakazam","Machamp","Victreebel","Tentacruel","Golem","Rapidash","Slowbro","Magneton","Farfetch’d","Dodrio","Dewgong","Muk","Cloyster","Gengar","Onix","Hypno","Kingler","Electrode","Exeggutor","Marowak","Hitmonlee","Hitmonchan","Lickitung","Weezing","Rhydon","Chansey","Tangela","Kangaskhan","Seadra","Seaking","Starmie","Mr. Mime","Scyther","Jynx","Electabuzz","Magmar","Pinsir","Tauros","Gyarados","Lapras","Ditto","Eevee","Vaporeon","Jolteon","Flareon","Porygon","Omastar","Kabutops","Aerodactyl","Snorlax","Articuno","Zapdos","Moltres","Dragonite","Mewtwo"];
+const EXC=new Set(["Pikachu","Eevee","Meowth"]);
+const nNom=s=>norm(s).replace(/[^a-z0-9]/g,"");
+const dexNo=n=>{const c=cards.find(x=>nNom(x.n)===nNom(n));if(c)return c.i;const k=PEND.findIndex(x=>nNom(x)===nNom(n));return k<0?null:PRIMERA_PENDIENTE+k;};
+$("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span class="peq">(${String(dexNo(n)).padStart(3,"0")})</span>${EXC.has(n)?' <span class="chip exc">excepción</span>':""}</li>`).join("");
+(function(){const li=document.createElement("li");li.innerHTML=`<b>${EXN.length}</b>ex previstos (propuesta)`;$("#resumen").appendChild(li);})();
+
+// ---------- Baremos: desgloses ----------
+(function(){
+ const box=$("#bextra");
+ const tabla=(tit,head,filas,nota)=>`<h3>${tit}</h3>${nota?`<p class="leyenda">${nota}</p>`:""}<div class="scroll"><table><thead><tr>${head.map((h,i)=>`<th${i?' class="num"':""}>${h}</th>`).join("")}</tr></thead><tbody>${filas.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?"num":"nom"}">${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+ const tipos=Object.keys(TIPO).map(Number).filter(t=>cards.some(c=>c.t===t));
+ let h="";
+ // 1. PS por tipo y fase
+ h+=tabla("PS por tipo y fase",["Tipo","Básico","Fase 1","Fase 2"],tipos.map(t=>[TIPO[t],...[1,2,3].map(s=>{const L=cards.filter(c=>c.t===t&&c.s===s).map(c=>c.p);return L.length?`${f1(media(L))} <span class="peq">(${L.length} · ${Math.min(...L)}–${Math.max(...L)})</span>`:"—";})]),"Media de PS, con el número de cartas y el rango entre paréntesis.");
+ // 2. Retirada por tipo
+ h+=tabla("Retirada por tipo",["Tipo","Cartas","Retirada 0","Retirada 1","Retirada 2","Retirada 3"],tipos.map(t=>{const L=cards.filter(c=>c.t===t);return [TIPO[t],L.length,...[0,1,2,3].map(r=>L.filter(c=>c.r===r).length)];}),"Número de cartas de cada tipo con cada coste de retirada.");
+ // 3. Retirada por fase y PS
+ h+=tabla("Retirada por fase",["Fase","Retirada 0","Retirada 1","Retirada 2","Retirada 3","Retirada media"],[1,2,3].map(s=>{const L=cards.filter(c=>c.s===s);return [FASE[s],...[0,1,2,3].map(r=>L.filter(c=>c.r===r).length),f1(media(L.map(c=>c.r)))];}));
+ // 4. Daño por coste y tipo
+ const dm=(t,c)=>{const v=[];cards.filter(x=>x.t===t).forEach(x=>x.m.filter(m=>!m.a&&m.c===c&&m.d).forEach(m=>v.push(parseInt(m.d))));return v.length?`${f1(media(v))} <span class="peq">(${v.length})</span>`:"—";};
+ h+=tabla("Daño base por coste y tipo del Pokémon",["Tipo","Coste 1","Coste 2","Coste 3"],tipos.map(t=>[TIPO[t],dm(t,1),dm(t,2),dm(t,3)]),"Media del daño base de los ataques con daño; entre paréntesis, cuántos ataques (uno por cada carta que lo lleva).");
+ // 5. Ataques por coste y fase
+ const costesU=[...new Set(cards.flatMap(c=>c.m.filter(m=>!m.a).map(m=>m.c)))].sort((a,b)=>a-b);
+ h+=tabla("Ataques por coste y fase",["Fase",...costesU.map(c=>"Coste "+c),"Total"],[1,2,3].map(s=>{const L=cards.filter(c=>c.s===s).flatMap(c=>c.m.filter(m=>!m.a));return [FASE[s],...costesU.map(c=>L.filter(m=>m.c===c).length),L.length];}),"Número de ataques de las cartas publicadas (se cuenta una vez por carta).");
+ // 6. Efectos por coste
+ const ef=EFECTOS.filter(e=>A.some(g=>g.ef.includes(e)));
+ h+=tabla("Efectos por coste de ataque",["Efecto",...costesU.map(c=>"Coste "+c),"Total"],ef.map(e=>[e,...costesU.map(c=>A.filter(g=>g.c===c&&g.ef.includes(e)).length),A.filter(g=>g.ef.includes(e)).length]),"Ataques distintos con ese efecto (un ataque con dos efectos cuenta en ambas filas).");
+ // 7. Debilidades
+ h+=tabla("Debilidad por tipo",["Tipo","Cartas","Debilidades (tipo × cartas)"],tipos.map(t=>{const L=cards.filter(c=>c.t===t),m={};L.forEach(c=>m[TIPO[c.w]]=(m[TIPO[c.w]]||0)+1);return [TIPO[t],L.length,Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k} ×${v}`).join(", ")];}));
+ // 8. PS ganados al evolucionar
+ const por={};cards.forEach(c=>por[nNom(c.n)]=c);
+ const evs=cards.filter(c=>c.e&&por[nNom(c.e)]).map(c=>({pre:por[nNom(c.e)],evo:c,d:c.p-por[nNom(c.e)].p}));
+ const grp=s=>evs.filter(x=>x.evo.s===s);
+ h+=tabla("PS que se ganan al evolucionar",["Paso","Evoluciones","Mín.","Media","Máx."],[[2,"Básico → Fase 1"],[3,"Fase 1 → Fase 2"]].map(([s,tx])=>{const d=grp(s).map(x=>x.d);return [tx,d.length,d.length?Math.min(...d):"—",f1(media(d)),d.length?Math.max(...d):"—"];}),"Diferencia entre los PS de la evolución y los de su preevolución, ambas publicadas.");
+ h+=`<details><summary>Cada evolución, con sus PS</summary><div class="scroll"><table><thead><tr><th>Evolución</th><th>Preevolución</th><th class="num">PS antes</th><th class="num">PS después</th><th class="num">Diferencia</th></tr></thead><tbody>${evs.map(x=>`<tr><td class="nom">${esc(x.evo.n)} <span class="peq">(${FASE[x.evo.s]})</span></td><td>${esc(x.pre.n)}</td><td class="num">${x.pre.p}</td><td class="num">${x.evo.p}</td><td class="num">${x.d>0?"+":""}${x.d}</td></tr>`).join("")}</tbody></table></div></details>`;
+ box.innerHTML=h;
+})();
+
+// ---------- Efectos de estado ----------
+(function(){
+ const EST=[["Envenenado",/Envenenad/],["Dormido",/Dormid/],["Apresado",/Apresad/],["Paralizado",/Paralizad/],["Confundido",/Confundid/],["Quemado",/Quemad/]];
+ const LEE=new Set(["Infortunio","Cargatóxica"]);
+ const PROB={"Infierno":"50 % (con cruz, el ataque no hace nada)","Puño Dinámico":"50 % (con cruz, el ataque no hace nada)","Triataque":"25 % Paralizado y 25 % Quemado","Danza Pétalo":"100 % (sobre sí mismo)","Púas Tóxicas":"100 % cuando el rival se retira","Deslumbrar":"50 % (2 turnos)","Paralizador":"50 % (2 turnos)","Onda Trueno":"50 % (2 turnos)"};
+ const prob=g=>{const t=g.t;if(PROB[g.n])return PROB[g.n];if(/Lanza una moneda/.test(t))return "50 %";if(/Lanza 2 monedas/.test(t)&&/(ambas|las 2|en ambas)/.test(t))return "25 %";return "100 %";};
+ $("#tstate tbody").innerHTML=EST.map(([e,re])=>{
+  const ap=A.filter(g=>re.test(g.t)&&!LEE.has(g.n));
+  const txt=[...new Set(ap.map(g=>g.t))];
+  const ls=ap.map(g=>`${esc(g.n)} · ${g.c} · ${prob(g)}${g.u>1?` <span class="peq">(${g.u} cartas)</span>`:""}`);
+  const nm=[...H.filter(h=>re.test(h.t)).map(h=>`${esc(h.n)} <span class="peq">(habilidad, ${h.mons.map(m=>esc(m.n)).join(", ")})</span>`),...A.filter(g=>re.test(g.t)&&LEE.has(g.n)).map(g=>`${esc(g.n)} <span class="peq">(ataque)</span>`)];
+  const det=txt.length?`<details><summary>${txt.length} redaccion${txt.length===1?"":"es"}</summary><ul>${txt.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:"—";
+  return `<tr><td class="nom">${e}</td><td>${ls.length?ls.join("<br>"):"Ningún ataque"}</td><td>${det}</td><td>${nm.length?nm.join("<br>"):"—"}</td></tr>`;}).join("");
+})();
+
+// ---------- Sintaxis ----------
+(function(){
+ const items=[...A.map(g=>({n:g.n,t:g.t,x:"ataque"})),...H.map(g=>({n:g.n,t:g.t,x:"habilidad"}))].filter(g=>g.t);
+ const test=(v,t,g)=>typeof v==="function"?v(t,g):v.test(t);
+ const VOC=[
+ ["Cómo se nombra al objetivo",[["Pokémon Defensor",/Pokémon Defensor/],["Defensor sin «Pokémon»",/(?<!Pokémon )Defensor/],["Pokémon Activo del rival",/Pokémon Activo del rival/]]],
+ ["Zona de combate",[["Puesto Activo",/Puesto Activo/],["«activo» como adjetivo (siga activo, esté Activo)",/(siga|esté|sigue) [Aa]ctivo/]]],
+ ["Chequeo Pokémon",[["chequeo Pokémon",/chequeo Pokémon/],["Chequeo Pokémon",/Chequeo Pokémon/]]],
+ ["Cara",[["cara",/ cara\b/],["Cara",/ Cara\b/]]],
+ ["Cruz",[["cruz",/ cruz\b/],["Cruz",/ Cruz\b/]]],
+ ["Una moneda",[["Lanza una moneda",/Lanza una moneda/],["Lanza 1 moneda",/Lanza 1 moneda/]]],
+ ["Dos monedas, ambas cara",[["Si ambas salen cara",/Si ambas salen/],["Si en ambas sale cara",/en ambas sale/],["Si las 2 salen cara",/las 2 salen/]]],
+ ["Poner un estado",[["pasa a estar …",/pasa a estar (Envenenado|Confundido|Dormido|Paralizado|Quemado|Apresado)/],["queda …",/queda (Envenenado|Confundido|Dormido|Paralizado|Quemado|Apresado)/]]],
+ ["Curar",[["Cura N puntos de daño de este Pokémon",/Cura \d+ puntos de daño de este Pokémon/],["Cura N puntos de daño a este Pokémon",/Cura \d+ puntos de daño a este Pokémon/],["se cura N puntos",/se cura/]]],
+ ["Daño extra",[["N puntos de daño más",/puntos de daño más/],["N puntos más de daño",/puntos más de daño/],["hace N más",/hace \d+ más/]]],
+ ["Hacer fallar",[["ese ataque falla",/ese ataque falla/],["ese ataque no hace nada",/no hace nada/],["el ataque no se lleva a cabo",/no se lleva a cabo/]]],
+ ["Efectos que duran",[["ataque que acaba con «No se acumula.»",(t,g)=>g.x==="ataque"&&/^Mientras/.test(t)&&/No se acumula/.test(t)],["ataque que empieza por «Mientras» y no lo dice",(t,g)=>g.x==="ataque"&&/^Mientras/.test(t)&&!/No se acumula/.test(t)]]],
+ ["Reducciones y subidas de daño",[["con «(antes de aplicar debilidad y resistencia)»",/antes de aplicar debilidad/],["ataque sin ese paréntesis",(t,g)=>g.x==="ataque"&&/^Mientras/.test(t)&&/(menos|más) (puntos )?de daño|puntos (menos|más)/.test(t)&&!/antes de aplicar/.test(t)]]],
+ ["Fuera de Combate",[["Fuera de Combate",/Fuera de Combate/],["fuera de combate",/fuera de combate/]]],
+ ["Códigos de icono en el texto",[["códigos como «[D]» o «[W]»",/\[[A-Z+>]\]/]]]
+ ];
+ $("#tvoc tbody").innerHTML=VOC.map(([c,vs])=>{
+  const r=vs.map(([l,f])=>{const L=items.filter(g=>test(f,g.t,g));return {l,L};});
+  const en=r.filter(x=>x.L.length).length;
+  const cel=r.map(x=>`<b>${esc(x.l)}</b>: ${x.L.length}${x.L.length&&x.L.length<=5?` <span class="peq">(${x.L.map(g=>esc(g.n)).join(", ")})</span>`:x.L.length?` <span class="peq">(${x.L.slice(0,4).map(g=>esc(g.n)).join(", ")}…)</span>`:""}`).join("<br>");
+  return `<tr><td class="nom">${c}</td><td>${cel}</td><td>${c==="Cómo se nombra al objetivo"?'<span class="est dec">Decidida</span> <span class="peq">«Pokémon Activo del rival» es correcto en Púas Tóxicas y Sincronía: esas habilidades no reciben el ataque, sino el efecto en un turno indeterminado (propio o del rival). Decidido por Ayme el 7-12-2026.</span>':en>1?'<span class="est pro">Por unificar</span>':en===1?'<span class="est dec">Uniforme</span>':'<span class="est def">Sin casos</span>'}</td></tr>`;}).join("");
+ const ord=A.slice().sort((a,b)=>EFECTOS.indexOf(a.e)-EFECTOS.indexOf(b.e)||cmpStr(a.t,b.t)||cmpStr(a.n,b.n)).filter(g=>g.t);
+ const gr=new Map();ord.forEach(g=>{const k=g.e+"|"+g.t;if(!gr.has(k))gr.set(k,{e:g.e,t:g.t,L:[]});gr.get(k).L.push(g);});
+ $("#tred tbody").innerHTML=[...gr.values()].map(x=>`<tr><td class="nw">${esc(x.e)}</td><td>${esc(x.t)}</td><td class="num">${[...new Set(x.L.map(g=>g.c))].join(", ")}</td><td>${x.L.map(g=>esc(g.n)+(g.u>1?` <span class="peq">(${g.u})</span>`:"")).join(", ")}</td></tr>`).join("");
+})();
+
+// ---------- Apartados a programar ----------
+const MOT={
+"Gruñido":["S","reduceDanoRival","valor 10"],
+"Danza Pluma":["V","reduceDanoRival","valor 20 (hasta ahora solo 10); comprobar que el esquema lo admite"],
+"Látigo":["S","aumentaDanoRecibido","valor 10"],
+"Fortaleza":["S","reduceDanoPropio","valor 10"],
+"Rizo Defensa":["S","reduceDanoPropio","valor 10"],
+"Refugio":["S","reduceDanoPropio","valor 10"],
+"Disparo Demora":["S","quitaEnergiaRival","valor 1"],
+"Pulimento":["S","ganaEnergia","valor 2"],
+"Agilidad":["S","ganaEnergia","valor 2"],
+"Absorber":["S","curaAlAtacar","valor 10"],
+"Chupavidas":["V","curaAlAtacar","valor 20"],
+"Megaagotar":["V","curaAlAtacar","valor 20"],
+"Gigadrenado":["V","curaAlAtacar","valor 20 en la carta; D-20 (#611) decía 30"],
+"Luz Lunar":["V","curaAlAtacar","valor 50 con 0 de daño; comprobar que el esquema lo admite"],
+"Acua Aro":["N","—","Cura 10 en cada chequeo Pokémon mientras siga activo, sin acumular. Pendiente de implementar y de decidir su orden respecto a Envenenado y Apresado."],
+"Drenadoras":["S","drenaDefensor","clase en el motor"],
+"Picotazo Veneno":["S","envenenaDefensor","valor 10"],
+"Polvo Veneno":["S","envenenaDefensor","valor 10; coste 2 en Oddish y Weepinbell"],
+"Bomba Lodo":["N","envenenaDefensor + monedas","la clase no tiene monedas: veneno con 2 monedas"],
+"Doble Ataque":["N","envenenaDefensor + monedas","veneno con 2 monedas"],
+"Puya Nociva":["N","envenenaDefensor + monedas","veneno con 2 monedas"],
+"Supersónico":["S","confundeDefensor","1 moneda"],
+"Rayo Confuso":["S","confundeDefensor","1 moneda"],
+"Hidropulso":["S","confundeDefensor","2 monedas"],
+"Confusión":["S","confundeDefensor","2 monedas"],
+"Puño Dinámico":["N","—","moneda de fallo del propio ataque y, con cara, Confundido"],
+"Danza Pétalo":["N","—","el atacante queda Confundido tras el daño; sin regla para la autoconfusión"],
+"Canto":["S","duermeDefensor","1 moneda"],
+"Hipnosis":["S","duermeDefensor","1 moneda"],
+"Bostezo":["S","duermeDefensor","1 moneda"],
+"Somnífero":["S","duermeDefensor","1 moneda"],
+"Espora":["N","duermeDefensor sin moneda","la clase exige al menos 1 moneda"],
+"Constricción":["S","apresaDefensor","el texto de la carta coincide con la regla"],
+"Bucle Arena":["S","apresaDefensor","ídem"],
+"Giro Fuego":["S","apresaDefensor","ídem"],
+"Repetición":["S","apresaDefensor","ídem"],
+"Rompecoraza":["N","sube y baja daño propio (+20 dado, +10 recibido)","combina dos efectos continuos ya existentes; por programar"],
+"Carámbano":["N","tabla de 3 monedas (20/30/40/50)","como Ataque Furia: 1 cara 20, 2 caras 30, 0 caras 40, 3 caras 50"],
+"Rencor":["N","bloqueaAtaqueUsado","el último ataque del Defensor no se puede usar en su próximo turno; sin efecto si no atacó; por programar"],
+"Lenguetazo":["P","paralizaDefensor + monedas","un turno (lleva daño); texto sin duración"],
+"Paralizador":["P","paralizaDefensor + duración","Texto de la carta ya con «2 turnos» (7-12-2026); falta programar la duración"],
+"Onda Trueno":["P","paralizaDefensor + duración","Texto de la carta ya con «2 turnos» (7-12-2026); falta programar la duración"],
+"Deslumbrar":["P","paralizaDefensor + duración","Paralizado durante 2 turnos (decidido el 7-12-2026: parálisis pura = 2 turnos)"],
+"Triataque":["N","—","parálisis con 2 caras o Quemado con 2 cruces; Quemado por programar"],
+"Infierno":["N","—","moneda de fallo del propio ataque y, con cara, Quemado; Quemado por programar"],
+"Pantallahumo":["S","monedaFalloRival (mientrasActivo)","mientras siga activo"],
+"Ataque Arena":["S","monedaFalloRival","un turno"],
+"Kinético":["S","monedaFalloRival","un turno; el texto dice «intenta atacar»"],
+"Bofetón Lodo":["S","monedaFalloRival","un turno"],
+"Hipercolmillo":["N","—","2 monedas: el Defensor no puede atacar el próximo turno (no es el Hiper Colmillo de D-20)"],
+"Ataque Furia":["S","monedasDano","3 monedas con tabla de daños"],
+"Doble Golpe":["S","monedasDano","2 monedas con tabla 20/30/40"],
+"Doblebofetón":["S","monedasDano","3 monedas con tabla 20/30/40/50"],
+"Golpe Kárate":["S","monedaDanoExtra","valor 20"],
+"Tajo Umbrío":["S","monedaDanoExtra","valor 20"],
+"Cuchillada":["N","monedaDanoExtra + monedas","2 monedas y +40 si ambas salen cara; la clase lanza una sola moneda"],
+"Desenrollar":["S","danoPorRacha","antes se llamaba Rodar"],
+"Doble Patada":["S","repiteDanoAlDerribar","—"],
+"Tiro Vital":["S","ignoraFallo (indicador del ataque)","—"],
+"Danza Espada":["N","—","espejo de reduceDanoRival: sube el daño propio mientras siga activo, sin acumular"],
+"Desarrollo":["N","—","ídem, +10"],
+"Danza Aleteo":["N","—","dos efectos en un ataque (+10 de daño propio y −10 recibido); el motor admite un solo efecto"],
+"Cargatóxica":["N","—","daño extra si el Defensor está Envenenado"],
+"Infortunio":["N","—","daño extra si el Defensor tiene cualquiera de cinco estados"],
+"Persecución":["N","—","daño extra si el rival se retiró en su último turno"],
+"Danza Lluvia":["N","—","efecto de campo de 5 turnos para ambos bandos; el motor no tiene estado de campo"],
+"Trampa Rocas":["N","—","efecto de campo durante el resto del combate"],
+"Púas Tóxicas":["N","—","efecto de campo: el relevo del rival queda Envenenado"],
+"Rayo Solar":["N","—","ataque con carga (paga, carga un turno y lanza sin pagar); hoy «Cargar» es otra acción"],
+"Remolino":["N","—","cambio forzado, al azar, del Activo rival"],
+"Rugido":["N","—","el rival elige su relevo"],
+"Teletransporte":["N","—","cambio propio de Abra con un Pokémon de la Banca, coste 0"],
+"Onda Ígnea":["N","—","daño a un Pokémon de la Banca rival; falta decidir cómo se elige"],
+"Tajo Aéreo":["N","—","pendiente de implementar: el atacante elige un objetivo si hay Banca rival y le hace 20 de daño sin aplicar debilidad ni resistencia (confirmado por Ayme)"],
+"Día de Pago":["N","—","dinero extra al ganar el combate, una vez por combate"],
+"Sumisión":["N","—","el atacante recibe 30 de daño"],
+"Autodestrucción":["N","—","el atacante queda Fuera de Combate"],
+"Explosión":["N","—","el atacante queda Fuera de Combate"],
+"Rayo Burbuja":["N","quitaEnergiaRival + moneda","3 monedas; la clase no lleva moneda"],
+"Cara Susto":["N","—","el rival dispone de 1 energía menos en su próximo turno"],
+"Bomba Sónica":["N","—","daño fijo: no le afectan debilidad, resistencia ni otros efectos"],
+"Protección":["P","proteccion","decidida por Ayme (#611); es la tarea 30 de D-20 §9; detalles de condiciones y banca por confirmar"]
+};
+const MOH={
+"Espesura":["P","danoExtraPocaVida","decidida en #611 (tarea 30 de D-20 §9)"],
+"Mar Llamas":["P","danoExtraPocaVida","ídem"],
+"Torrente":["P","danoExtraPocaVida","ídem"],
+"Enjambre":["P","danoExtraPocaVida","mismo texto; no figura en D-20"],
+"Ojocompuesto":["N","ignoraFallo como habilidad","hoy es un indicador del ataque, no una habilidad"],
+"Absorbe Agua":["N","—","inmunidad a los ataques de Agua con cura de 30"],
+"Agallas":["N","—","daño extra mientras tenga un estado; Quemado por programar"],
+"Clorofila":["N","—","+2 de energía al final de tu turno (en vez de 1)"],
+"Punto Tóxico":["N","—","reacción al recibir daño, con 2 monedas: veneno al atacante"],
+"Rivalidad":["N","—","daño extra contra Pokémon de Fase 2"],
+"Robustez":["N","—","con todos sus PS, sobrevive con 10 PS al golpe que lo derribaría"],
+"Sacapecho":["N","—","los efectos del rival no aumentan el daño recibido (anula aumentaDanoRecibido)"],
+"Sincronía":["N","—","copia al rival el estado que este le provoca; Quemado por programar"]
+};
+(function(){
+ const EF={S:["sop","Soportado"],V:["val","Soportado, otro valor"],N:["nue","Nuevo"],P:["pen","Decidido, por hacer"],D:["nue","Sin clasificar"]};
+ const PL={S:"soportados",V:"soportados con otro valor",N:"nuevos",P:"decididos, por hacer"};
+ const filas=[];
+ A.forEach(g=>{let m=MOT[g.n];if(!m)m=(g.ef.length===1&&g.ef[0]==="Solo daño"&&!g.t)?["S","daño base","—"]:["D","—","Sin clasificar: revisar con Programación"];
+  filas.push({n:g.n,x:"Ataque",mons:g.mons.map(c=>c.n),m:m,bus:norm(g.n+" "+g.mons.map(c=>c.n).join(" ")+" "+m[1]+" "+m[2])});});
+ H.forEach(g=>{const m=MOH[g.n]||["D","—","Sin clasificar: revisar con Programación"];
+  filas.push({n:g.n,x:"Habilidad",mons:g.mons.map(c=>c.n),m:m,bus:norm(g.n+" "+g.mons.map(c=>c.n).join(" ")+" "+m[1]+" "+m[2])});});
+ // un nombre de ataque con varias entradas se funde en una fila
+ const mapa=new Map();filas.forEach(f=>{const k=f.x+"|"+f.n;if(!mapa.has(k))mapa.set(k,f);else{const o=mapa.get(k);o.mons=[...new Set(o.mons.concat(f.mons))];}});
+ const F=[...mapa.values()];
+ const cnt=(x,e)=>F.filter(f=>f.x===x&&f.m[0]===e).length;
+ $("#rprog").innerHTML=["S","V","P","N"].map(e=>`<li><b>${cnt("Ataque",e)}</b>ataques ${PL[e]}</li>`).join("")+["S","V","P","N"].map(e=>{const n=cnt("Habilidad",e);return n?`<li><b>${n}</b>habilidades ${PL[e]}</li>`:"";}).join("")+(F.some(f=>f.m[0]==="D")?`<li><b>${F.filter(f=>f.m[0]==="D").length}</b>sin clasificar</li>`:"");
+ const orden={N:0,P:1,V:2,S:3,D:0};
+ function pintar(){
+  const e=$("#pe").value,q=norm($("#pq").value.trim());
+  const L=F.filter(f=>(e===""||(e==="x"?f.m[0]!=="S":f.m[0]===e))&&(!q||f.bus.includes(q))).sort((a,b)=>orden[a.m[0]]-orden[b.m[0]]||cmpStr(a.x,b.x)||cmpStr(a.n,b.n));
+  $("#tprog tbody").innerHTML=L.map(f=>`<tr><td class="nom">${esc(f.n)} <span class="chip ${f.x==="Habilidad"?"hab":"nada"}">${f.x}</span></td><td>${f.mons.map(esc).join(", ")}</td><td>${f.m[1]==="—"?"—":"<code>"+esc(f.m[1])+"</code>"}</td><td><span class="est ${EF[f.m[0]][0]}">${EF[f.m[0]][1]}</span></td><td>${esc(f.m[2])}</td></tr>`).join("")||'<tr><td colspan="5" class="vacio">Ningún resultado.</td></tr>';
+  $("#pcount").textContent=L.length+" de "+F.length;
+ }
+ ["#pe","#pq"].forEach(s=>$(s).addEventListener("input",pintar));
+ pintar();
+})();
+
+// ---------- Catálogo ----------
+(function(){
+ const JS=["bulbasaur","caterpie","charmander","charmeleon","clefairy","cubone","diglett","ekans","geodude","horsea","ivysaur","jigglypuff","kakuna","machop","mankey","metapod","nidoran-f","nidoran-m","onix","paras","pidgey","pikachu","rattata","sandshrew","shellder","slowpoke","spearow","squirtle","starmie","staryu","wartortle","weedle","zubat"];
+ const nj=s=>nNom(s.replace("nidoran-f","nidoranhembra").replace("nidoran-m","nidoranmacho"));
+ const nc=n=>{const t=nNom(n);return t.startsWith("nidoran")?(n.includes("♀")?"nidoranhembra":"nidoranmacho"):t;};
+ const jsonSet=new Set(JS.map(nj));
+ const pubCon=cards.filter(c=>jsonSet.has(nc(c.n))),pubSin=cards.filter(c=>!jsonSet.has(nc(c.n)));
+ const pubSet=new Set(cards.map(c=>nc(c.n)));
+ const jsonSolo=JS.filter(j=>!pubSet.has(nj(j))).map(j=>j.replace("-f"," ♀").replace("-m"," ♂").replace(/^./,x=>x.toUpperCase()));
+ const impr=["Venusaur","Charizard","Blastoise","Butterfree"].filter(n=>pubSin.some(c=>c.n===n));
+ const fila=(a,n,d)=>`<tr><td class="nom">${a}</td><td class="num">${n}</td><td>${d}</td></tr>`;
+ $("#tcob tbody").innerHTML=
+  fila("En el Base Set (001–089 y 092)",90,"En orden de Pokédex (la 092, Gastly, añadida el 8-12-2026 por orden de Ayme, antes de Shellder y Cloyster); revisadas en el §6.")+
+  fila("Pendientes de diseño (094–151)",PEND.length,"Gengar … Mew. Mew es un encuentro oculto.")+
+  fila("Ex previstos (propuesta)",EXN.length,"152/150 en adelante; ninguno diseñado (§0 y reglas más abajo).")+
+  fila("Con JSON en el repositorio",jsonSet.size,"Archivos de <code>catalog/campana/pokemon</code> (más 2 de jefes: Clefairy y Pikachu). Es el catálogo «desactualizado»: no se toca hasta el cierre.")+
+  fila("Publicadas sin JSON",pubSin.length,`Las ${pubSin.length} cartas publicadas que aún no están volcadas al catálogo (entre ellas ${impr.join(", ")}, que D-20 ya recoge como «impresas sin JSON»).`)+
+  fila("JSON sin carta publicada",jsonSolo.length,`${jsonSolo.join(", ")}: están en el repositorio pero sus posiciones (088–151) aún no figuran en el set.`);
+ const J=[["Clefairy"],["Dugtrio"],["Marowak"],["Snorlax"],["Lapras"],["Muk"],["Gyarados"],["Electrode"],["Kangaskhan"],["Scyther"],["Hitmonlee"],["Dodrio"],["Aerodactyl"],["Golem"],["Dragonite"],["Pikachu"]];
+ $("#tjefes tbody").innerHTML=J.map(([n])=>{const d=dexNo(n),pub=d&&d<=89;return `<tr><td class="nom">${n}${n==="Pikachu"?' <span class="peq">(jefe aparte)</span>':""}</td><td class="num">${d?String(d).padStart(3,"0"):"—"}</td><td>${pub?'<span class="est dec">Publicada</span> carta normal; la carta de jefe va aparte':'<span class="est def">Pendiente</span>'}</td></tr>`;}).join("");
+})();
+</script>
+</body></html>
