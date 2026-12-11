@@ -1,187 +1,197 @@
-# Balance de Kanto: PS y daño según estadísticas base (PROVISIONAL)
+# Balance de Kanto (PS y daño) · PROVISIONAL
 
-> Documento paralelo a `CORE-Kanto.html`, en la misma rama. **Nada de esto está aplicado en el CORE ni en las cartas.** Son propuestas de trabajo que decide Ayme. Fecha: 11-12-2026.
+Documento paralelo al `CORE-Kanto.html` (misma rama, `core/kanto-creacion-cartas`). Aquí se trabaja el balance de vida y de daño a partir de las estadísticas base. **Nada de esto está decidido ni se ha volcado al CORE**; las cartas publicadas no se tocan salvo orden de Ayme. Fecha: 11-12-2026.
 
-## 1. Idea
+Datos: estadísticas base actuales de [pokemondb](https://pokemondb.net/pokedex/all) (no son las de la 1.ª generación), 151 especies.
 
-Los PS y el daño de cada carta deben reflejar las estadísticas base del Pokémon en los juegos, con la misma interpolación lineal entre el valor mínimo y el máximo de las 151 especies. Estadísticas actuales de pokemondb (no las de la 1.ª generación).
+## 1. Vida (PS de carta)
 
-## 2. PS (vida)
+Fórmula propuesta por Ayme (interpolación lineal):
 
-- **Suma de vida** = PS + Defensa + Defensa Esp. base.
-- Mínimo: Diglett, suma 80 → 30 PS. Máximo: Chansey, suma 360 → 160 PS.
-- **PS = 30 + (suma − 80) / 280 × 130**, redondeado a decenas. (280 = 360 − 80, recorrido de las estadísticas; 130 = 160 − 30, recorrido de los PS de carta.)
+- `suma = PS + Defensa + Defensa Esp.` (base del Pokémon).
+- El valor más alto de las 151 especies se refleja en **160 PS** de carta y el más bajo en **30 PS**.
+- `PS = 30 + (suma − 80) / (360 − 80) × 130`, redondeado a decenas.
+- Mínimo: Diglett (80). Máximo: Chansey (360). Siguientes: Snorlax 335, Articuno 315, Lapras 305.
 
-## 3. Daño (ofensiva)
+## 2. Daño de referencia
 
-- **Suma ofensiva** = Ataque + Ataque Esp. base. La Velocidad no cuenta.
-- Mínimo: Magikarp, suma 25 → 10 de daño. Máximo: Mewtwo, suma 264 → 160 de daño.
-- **Daño de referencia = 10 + (suma − 25) / 239 × 150**, redondeado a decenas. (239 = 264 − 25; 150 = 160 − 10.)
-- Es un daño máximo de referencia para la carta. Los efectos, los ataques de autoderrota (Autodestrucción, Explosión) y el coste en energías lo ajustan.
+Ayme fija el rango de daño en **10–200**. Sin Velocidad.
 
-## 4. Observaciones (sobre 27 cartas comparadas)
+- `ofensiva = Ataque + Ataque Esp.` (base).
+- `daño ref. = 10 + (ofensiva − 25) / (264 − 25) × 190`, redondeado a decenas.
+- Mínimo: Magikarp (25). Máximo: Mewtwo (264). Siguientes: Dragonite 234, Moltres 225.
+- Es un daño máximo de referencia por carta. Los efectos, el coste y los ataques de sacrificio (Autodestrucción, Explosión) lo ajustan.
 
-- Con la fórmula de PS las Fase 2 finales bajan 20–40 PS (Venusaur 150 → 110, Nidoqueen 150 → 110) y quedan casi al nivel de Fase 1 finales como Arcanine; se pierde el escalón entre etapas. Las Fase 1 intermedias son las más castigadas (media 97 → 70).
-- Chansey fija el máximo de la escala y la comprime para el resto.
-- El orden por etapas se mantiene en la ofensiva (F2 66–69 %, F1 54–62 %, Básico 24–54 %), salvo que los Básicos sin evolución son más flojos.
-- Falta decidir si se añade un tramo por etapa a los PS y cómo se compensa el daño de las cartas ya hechas.
+## 3. Lo observado (cartas 001–123)
 
-## 5. Tabla de referencia (151 especies)
+- Media de PS de las cartas actuales: 92. Con la fórmula: 81.
+- Las Fase 2 finales bajan 20–40 PS (Venusaur 150 → 110, Nidoqueen 150 → 110) y se acercan a las Fase 1 finales. Se pierde el escalón entre etapas.
+- Las Fase 1 intermedias son las más castigadas (media 97 → 70). Kadabra y Haunter quedarían en 60.
+- Chansey fija el máximo y comprime al resto; los Básicos sin evolución (Chansey, Kangaskhan) acabarían por encima de las Fase 2.
+- Con la fórmula, ninguna línea evolutiva pierde PS al evolucionar (revisar empates tras redondear).
+- La ofensiva (sin Velocidad) conserva el orden por etapas (Fase 2 ≈ 60–70 %, Fase 1 ≈ 44–62 %, Básicos ≈ 24–54 %), pero el daño actual de las cartas no sigue el índice (Venusaur 140 frente a Charizard 100 con índices parecidos).
 
-«PS carta» vale «—» donde aún no hay carta con datos (124–151). La carta actual es la del CORE.
+## 4. Pendiente de decidir
 
-| N.º | Pokémon | Etapa | PS | Def | DefEsp | Suma vida | PS fórmula | PS carta | Atq+AtE | Daño ref. |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 001 | Bulbasaur | Bás. | 45 | 49 | 65 | 159 | 70 | 90 | 114 | 70 |
-| 002 | Ivysaur | F1 | 60 | 63 | 80 | 203 | 90 | 110 | 142 | 80 |
-| 003 | Venusaur | F2 | 80 | 83 | 100 | 263 | 110 | 150 | 182 | 110 |
-| 004 | Charmander | Bás. | 39 | 43 | 50 | 132 | 50 | 70 | 112 | 60 |
-| 005 | Charmeleon | F1 | 58 | 58 | 65 | 181 | 80 | 100 | 144 | 80 |
-| 006 | Charizard | F2 | 78 | 78 | 85 | 241 | 100 | 130 | 193 | 120 |
-| 007 | Squirtle | Bás. | 44 | 65 | 64 | 173 | 70 | 80 | 98 | 60 |
-| 008 | Wartortle | F1 | 59 | 80 | 80 | 219 | 90 | 110 | 128 | 70 |
-| 009 | Blastoise | F2 | 79 | 100 | 105 | 284 | 120 | 140 | 168 | 100 |
-| 010 | Caterpie | Bás. | 45 | 35 | 20 | 100 | 40 | 50 | 50 | 30 |
-| 011 | Metapod | F1 | 50 | 55 | 25 | 130 | 50 | 80 | 45 | 20 |
-| 012 | Butterfree | F2 | 60 | 50 | 80 | 190 | 80 | 100 | 135 | 80 |
-| 013 | Weedle | Bás. | 40 | 30 | 20 | 90 | 30 | 50 | 55 | 30 |
-| 014 | Kakuna | F1 | 45 | 50 | 25 | 120 | 50 | 70 | 50 | 30 |
-| 015 | Beedrill | F2 | 65 | 40 | 80 | 185 | 80 | 110 | 135 | 80 |
-| 016 | Pidgey | Bás. | 40 | 40 | 35 | 115 | 50 | 60 | 80 | 40 |
-| 017 | Pidgeotto | F1 | 63 | 55 | 50 | 168 | 70 | 90 | 110 | 60 |
-| 018 | Pidgeot | F2 | 83 | 75 | 70 | 228 | 100 | 130 | 150 | 90 |
-| 019 | Rattata | Bás. | 30 | 35 | 35 | 100 | 40 | 60 | 81 | 50 |
-| 020 | Raticate | F1 | 55 | 60 | 70 | 185 | 80 | 100 | 131 | 80 |
-| 021 | Spearow | Bás. | 40 | 30 | 31 | 101 | 40 | 60 | 91 | 50 |
-| 022 | Fearow | F1 | 65 | 65 | 61 | 191 | 80 | 110 | 151 | 90 |
-| 023 | Ekans | Bás. | 35 | 44 | 54 | 133 | 50 | 60 | 100 | 60 |
-| 024 | Arbok | F1 | 60 | 69 | 79 | 208 | 90 | 110 | 160 | 90 |
-| 025 | Pikachu | Bás. | 35 | 40 | 50 | 125 | 50 | 60 | 105 | 60 |
-| 026 | Raichu | F1 | 60 | 55 | 80 | 195 | 80 | 100 | 180 | 110 |
-| 027 | Sandshrew | Bás. | 50 | 85 | 30 | 165 | 70 | 70 | 95 | 50 |
-| 028 | Sandslash | F1 | 75 | 110 | 55 | 240 | 100 | 120 | 145 | 90 |
-| 029 | Nidoran ♀ | Bás. | 55 | 52 | 40 | 147 | 60 | 60 | 87 | 50 |
-| 030 | Nidorina | F1 | 70 | 67 | 55 | 192 | 80 | 110 | 117 | 70 |
-| 031 | Nidoqueen | F2 | 90 | 87 | 85 | 262 | 110 | 150 | 167 | 100 |
-| 032 | Nidoran ♂ | Bás. | 46 | 40 | 40 | 126 | 50 | 60 | 97 | 60 |
-| 033 | Nidorino | F1 | 61 | 57 | 55 | 173 | 70 | 100 | 127 | 70 |
-| 034 | Nidoking | F2 | 81 | 77 | 75 | 233 | 100 | 130 | 187 | 110 |
-| 035 | Clefairy | Bás. | 70 | 48 | 65 | 183 | 80 | 60 | 105 | 60 |
-| 036 | Clefable | F1 | 95 | 73 | 90 | 258 | 110 | 130 | 165 | 100 |
-| 037 | Vulpix | Bás. | 38 | 40 | 65 | 143 | 60 | 60 | 91 | 50 |
-| 038 | Ninetales | F1 | 73 | 75 | 100 | 248 | 110 | 100 | 157 | 90 |
-| 039 | Jigglypuff | Bás. | 115 | 20 | 25 | 160 | 70 | 70 | 90 | 50 |
-| 040 | Wigglytuff | F1 | 140 | 45 | 50 | 235 | 100 | 120 | 155 | 90 |
-| 041 | Zubat | Bás. | 40 | 35 | 40 | 115 | 50 | 60 | 75 | 40 |
-| 042 | Golbat | F1 | 75 | 70 | 75 | 220 | 100 | 100 | 145 | 90 |
-| 043 | Oddish | Bás. | 45 | 55 | 65 | 165 | 70 | 60 | 125 | 70 |
-| 044 | Gloom | F1 | 60 | 70 | 75 | 205 | 90 | 90 | 150 | 90 |
-| 045 | Vileplume | F2 | 75 | 85 | 90 | 250 | 110 | 130 | 190 | 110 |
-| 046 | Paras | Bás. | 35 | 55 | 55 | 145 | 60 | 50 | 115 | 70 |
-| 047 | Parasect | F1 | 60 | 80 | 80 | 220 | 100 | 100 | 155 | 90 |
-| 048 | Venonat | Bás. | 60 | 50 | 55 | 165 | 70 | 70 | 95 | 50 |
-| 049 | Venomoth | F1 | 70 | 60 | 75 | 205 | 90 | 100 | 155 | 90 |
-| 050 | Diglett | Bás. | 10 | 25 | 45 | 80 | 30 | 50 | 90 | 50 |
-| 051 | Dugtrio | F1 | 35 | 50 | 70 | 155 | 60 | 80 | 150 | 90 |
-| 052 | Meowth | Bás. | 40 | 35 | 40 | 115 | 50 | 60 | 85 | 50 |
-| 053 | Persian | F1 | 65 | 60 | 65 | 190 | 80 | 90 | 135 | 80 |
-| 054 | Psyduck | Bás. | 50 | 48 | 50 | 148 | 60 | 80 | 117 | 70 |
-| 055 | Golduck | F1 | 80 | 78 | 80 | 238 | 100 | 110 | 177 | 110 |
-| 056 | Mankey | Bás. | 40 | 35 | 45 | 120 | 50 | 70 | 115 | 70 |
-| 057 | Primeape | F1 | 65 | 60 | 70 | 195 | 80 | 110 | 165 | 100 |
-| 058 | Growlithe | Bás. | 55 | 45 | 50 | 150 | 60 | 70 | 140 | 80 |
-| 059 | Arcanine | F1 | 90 | 80 | 80 | 250 | 110 | 120 | 210 | 130 |
-| 060 | Poliwag | Bás. | 40 | 40 | 40 | 120 | 50 | 60 | 90 | 50 |
-| 061 | Poliwhirl | F1 | 65 | 65 | 50 | 180 | 80 | 100 | 115 | 70 |
-| 062 | Poliwrath | F2 | 90 | 95 | 90 | 275 | 120 | 140 | 165 | 100 |
-| 063 | Abra | Bás. | 25 | 15 | 55 | 95 | 40 | 50 | 125 | 70 |
-| 064 | Kadabra | F1 | 40 | 30 | 70 | 140 | 60 | 90 | 155 | 90 |
-| 065 | Alakazam | F2 | 55 | 45 | 95 | 195 | 80 | 120 | 185 | 110 |
-| 066 | Machop | Bás. | 70 | 50 | 35 | 155 | 60 | 70 | 115 | 70 |
-| 067 | Machoke | F1 | 80 | 70 | 60 | 210 | 90 | 120 | 150 | 90 |
-| 068 | Machamp | F2 | 90 | 80 | 85 | 255 | 110 | 150 | 195 | 120 |
-| 069 | Bellsprout | Bás. | 50 | 35 | 30 | 115 | 50 | 50 | 145 | 90 |
-| 070 | Weepinbell | F1 | 65 | 50 | 45 | 160 | 70 | 100 | 175 | 100 |
-| 071 | Victreebel | F2 | 80 | 65 | 70 | 215 | 90 | 130 | 205 | 120 |
-| 072 | Tentacool | Bás. | 40 | 35 | 100 | 175 | 70 | 50 | 90 | 50 |
-| 073 | Tentacruel | F1 | 80 | 65 | 120 | 265 | 120 | 110 | 150 | 90 |
-| 074 | Geodude | Bás. | 40 | 100 | 30 | 170 | 70 | 80 | 110 | 60 |
-| 075 | Graveler | F1 | 55 | 115 | 45 | 215 | 90 | 120 | 140 | 80 |
-| 076 | Golem | F2 | 80 | 130 | 65 | 275 | 120 | 150 | 175 | 100 |
-| 077 | Ponyta | Bás. | 50 | 55 | 65 | 170 | 70 | 60 | 150 | 90 |
-| 078 | Rapidash | F1 | 65 | 70 | 80 | 215 | 90 | 110 | 180 | 110 |
-| 079 | Slowpoke | Bás. | 90 | 65 | 40 | 195 | 80 | 80 | 105 | 60 |
-| 080 | Slowbro | F1 | 95 | 110 | 80 | 285 | 130 | 120 | 175 | 100 |
-| 081 | Magnemite | Bás. | 25 | 70 | 55 | 150 | 60 | 60 | 130 | 80 |
-| 082 | Magneton | F1 | 50 | 95 | 70 | 215 | 90 | 100 | 180 | 110 |
-| 083 | Farfetch’d | Bás. | 52 | 55 | 62 | 169 | 70 | 90 | 148 | 90 |
-| 084 | Doduo | Bás. | 35 | 45 | 35 | 115 | 50 | 60 | 120 | 70 |
-| 085 | Dodrio | F1 | 60 | 70 | 60 | 190 | 80 | 110 | 170 | 100 |
-| 086 | Seel | Bás. | 65 | 55 | 70 | 190 | 80 | 80 | 90 | 50 |
-| 087 | Dewgong | F1 | 90 | 80 | 95 | 265 | 120 | 120 | 140 | 80 |
-| 088 | Grimer | Bás. | 80 | 50 | 50 | 180 | 80 | 80 | 120 | 70 |
-| 089 | Muk | F1 | 105 | 75 | 100 | 280 | 120 | 130 | 170 | 100 |
-| 090 | Shellder | Bás. | 30 | 100 | 25 | 155 | 60 | 60 | 110 | 60 |
-| 091 | Cloyster | F1 | 50 | 180 | 45 | 275 | 120 | 120 | 180 | 110 |
-| 092 | Gastly | Bás. | 30 | 30 | 35 | 95 | 40 | 50 | 135 | 80 |
-| 093 | Haunter | F1 | 45 | 45 | 55 | 145 | 60 | 80 | 165 | 100 |
-| 094 | Gengar | F2 | 60 | 60 | 75 | 195 | 80 | 120 | 195 | 120 |
-| 095 | Onix | Bás. | 35 | 160 | 45 | 240 | 100 | 110 | 75 | 40 |
-| 096 | Drowzee | Bás. | 60 | 45 | 90 | 195 | 80 | 70 | 91 | 50 |
-| 097 | Hypno | F1 | 85 | 70 | 115 | 270 | 120 | 100 | 146 | 90 |
-| 098 | Krabby | Bás. | 30 | 90 | 25 | 145 | 60 | 70 | 130 | 80 |
-| 099 | Kingler | F1 | 55 | 115 | 50 | 220 | 100 | 120 | 180 | 110 |
-| 100 | Voltorb | Bás. | 40 | 50 | 55 | 145 | 60 | 60 | 85 | 50 |
-| 101 | Electrode | F1 | 60 | 70 | 80 | 210 | 90 | 100 | 130 | 80 |
-| 102 | Exeggcute | Bás. | 60 | 80 | 45 | 185 | 80 | 60 | 100 | 60 |
-| 103 | Exeggutor | F1 | 95 | 85 | 75 | 255 | 110 | 120 | 220 | 130 |
-| 104 | Cubone | Bás. | 50 | 95 | 50 | 195 | 80 | 60 | 90 | 50 |
-| 105 | Marowak | F1 | 60 | 110 | 80 | 250 | 110 | 110 | 130 | 80 |
-| 106 | Hitmonlee | Bás. | 50 | 53 | 110 | 213 | 90 | 90 | 155 | 90 |
-| 107 | Hitmonchan | Bás. | 50 | 79 | 110 | 239 | 100 | 90 | 140 | 80 |
-| 108 | Lickitung | Bás. | 90 | 75 | 75 | 240 | 100 | 110 | 115 | 70 |
-| 109 | Koffing | Bás. | 40 | 95 | 45 | 180 | 80 | 70 | 125 | 70 |
-| 110 | Weezing | F1 | 65 | 120 | 70 | 255 | 110 | 120 | 175 | 100 |
-| 111 | Rhyhorn | Bás. | 80 | 95 | 30 | 205 | 90 | 80 | 115 | 70 |
-| 112 | Rhydon | F1 | 105 | 120 | 45 | 270 | 120 | 130 | 175 | 100 |
-| 113 | Chansey | Bás. | 250 | 5 | 105 | 360 | 160 | 120 | 40 | 20 |
-| 114 | Tangela | Bás. | 65 | 115 | 40 | 220 | 100 | 100 | 155 | 90 |
-| 115 | Kangaskhan | Bás. | 105 | 80 | 80 | 265 | 120 | 120 | 135 | 80 |
-| 116 | Horsea | Bás. | 30 | 70 | 25 | 125 | 50 | 50 | 110 | 60 |
-| 117 | Seadra | F1 | 55 | 95 | 45 | 195 | 80 | 90 | 160 | 90 |
-| 118 | Goldeen | Bás. | 45 | 60 | 50 | 155 | 60 | 60 | 102 | 60 |
-| 119 | Seaking | F1 | 80 | 65 | 80 | 225 | 100 | 100 | 157 | 90 |
-| 120 | Staryu | Bás. | 30 | 55 | 55 | 140 | 60 | 60 | 115 | 70 |
-| 121 | Starmie | F1 | 60 | 85 | 85 | 230 | 100 | 110 | 175 | 100 |
-| 122 | Mr. Mime | Bás. | 40 | 65 | 120 | 225 | 100 | 90 | 145 | 90 |
-| 123 | Scyther | Bás. | 70 | 80 | 55 | 205 | 90 | 90 | 165 | 100 |
-| 124 | Jynx | — | 65 | 35 | 95 | 195 | 80 | — | 165 | 100 |
-| 125 | Electabuzz | — | 65 | 57 | 85 | 207 | 90 | — | 178 | 110 |
-| 126 | Magmar | — | 65 | 57 | 85 | 207 | 90 | — | 195 | 120 |
-| 127 | Pinsir | — | 65 | 100 | 70 | 235 | 100 | — | 180 | 110 |
-| 128 | Tauros | — | 75 | 95 | 70 | 240 | 100 | — | 140 | 80 |
-| 129 | Magikarp | — | 20 | 55 | 20 | 95 | 40 | — | 25 | 10 |
-| 130 | Gyarados | — | 95 | 79 | 100 | 274 | 120 | — | 185 | 110 |
-| 131 | Lapras | — | 130 | 80 | 95 | 305 | 130 | — | 170 | 100 |
-| 132 | Ditto | — | 48 | 48 | 48 | 144 | 60 | — | 96 | 50 |
-| 133 | Eevee | — | 55 | 50 | 65 | 170 | 70 | — | 100 | 60 |
-| 134 | Vaporeon | — | 130 | 60 | 95 | 285 | 130 | — | 175 | 100 |
-| 135 | Jolteon | — | 65 | 60 | 95 | 220 | 100 | — | 175 | 100 |
-| 136 | Flareon | — | 65 | 60 | 110 | 235 | 100 | — | 225 | 140 |
-| 137 | Porygon | — | 65 | 70 | 75 | 210 | 90 | — | 145 | 90 |
-| 138 | Omanyte | — | 35 | 100 | 55 | 190 | 80 | — | 130 | 80 |
-| 139 | Omastar | — | 70 | 125 | 70 | 265 | 120 | — | 175 | 100 |
-| 140 | Kabuto | — | 30 | 90 | 45 | 165 | 70 | — | 135 | 80 |
-| 141 | Kabutops | — | 60 | 105 | 70 | 235 | 100 | — | 180 | 110 |
-| 142 | Aerodactyl | — | 80 | 65 | 75 | 220 | 100 | — | 165 | 100 |
-| 143 | Snorlax | — | 160 | 65 | 110 | 335 | 150 | — | 175 | 100 |
-| 144 | Articuno | — | 90 | 100 | 125 | 315 | 140 | — | 180 | 110 |
-| 145 | Zapdos | — | 90 | 85 | 90 | 265 | 120 | — | 215 | 130 |
-| 146 | Moltres | — | 90 | 90 | 85 | 265 | 120 | — | 225 | 140 |
-| 147 | Dratini | — | 41 | 45 | 50 | 136 | 60 | — | 114 | 70 |
-| 148 | Dragonair | — | 61 | 65 | 70 | 196 | 80 | — | 154 | 90 |
-| 149 | Dragonite | — | 91 | 95 | 100 | 286 | 130 | — | 234 | 140 |
-| 150 | Mewtwo | — | 106 | 90 | 90 | 286 | 130 | — | 264 | 160 |
-| 151 | Mew | — | 100 | 100 | 100 | 300 | 130 | — | 200 | 120 |
+- Si se añade un tramo por etapa a los PS para que Fase 2 > Fase 1 > Básico.
+- Si Chansey se queda como máximo o se usa otra referencia.
+- Cómo se ajusta el daño por coste de energía y efectos.
+- Qué cartas publicadas se reajustan (incidencia abierta de PS en el CORE).
 
-Fuente: pokemondb.net/pokedex/all (estadísticas base).
+## 5. Tabla completa (provisional)
+
+PS: suma, valor exacto, redondeado y carta actual. Daño: ofensiva, valor exacto y redondeado.
+
+| Nº | Pokémon | Suma | PS exacto | PS fórmula | PS carta | Atq+AtE | Daño exacto | Daño ref. |
+|---|---|---|---|---|---|---|---|---|
+| 001 | Bulbasaur | 159 | 67 | 70 | 90 | 114 | 81 | 80 |
+| 002 | Ivysaur | 203 | 87 | 90 | 110 | 142 | 103 | 100 |
+| 003 | Venusaur | 263 | 115 | 110 | 150 | 182 | 135 | 130 |
+| 004 | Charmander | 132 | 54 | 50 | 70 | 112 | 79 | 80 |
+| 005 | Charmeleon | 181 | 77 | 80 | 100 | 144 | 105 | 100 |
+| 006 | Charizard | 241 | 105 | 100 | 130 | 193 | 144 | 140 |
+| 007 | Squirtle | 173 | 73 | 70 | 80 | 98 | 68 | 70 |
+| 008 | Wartortle | 219 | 95 | 90 | 110 | 128 | 92 | 90 |
+| 009 | Blastoise | 284 | 125 | 120 | 140 | 168 | 124 | 120 |
+| 010 | Caterpie | 100 | 39 | 40 | 50 | 50 | 30 | 30 |
+| 011 | Metapod | 130 | 53 | 50 | 80 | 45 | 26 | 30 |
+| 012 | Butterfree | 190 | 81 | 80 | 100 | 135 | 97 | 100 |
+| 013 | Weedle | 90 | 35 | 30 | 50 | 55 | 34 | 30 |
+| 014 | Kakuna | 120 | 49 | 50 | 70 | 50 | 30 | 30 |
+| 015 | Beedrill | 185 | 79 | 80 | 110 | 135 | 97 | 100 |
+| 016 | Pidgey | 115 | 46 | 50 | 60 | 80 | 54 | 50 |
+| 017 | Pidgeotto | 168 | 71 | 70 | 90 | 110 | 78 | 80 |
+| 018 | Pidgeot | 228 | 99 | 100 | 130 | 150 | 109 | 110 |
+| 019 | Rattata | 100 | 39 | 40 | 60 | 81 | 55 | 50 |
+| 020 | Raticate | 185 | 79 | 80 | 100 | 131 | 94 | 90 |
+| 021 | Spearow | 101 | 40 | 40 | 60 | 91 | 62 | 60 |
+| 022 | Fearow | 191 | 82 | 80 | 110 | 151 | 110 | 110 |
+| 023 | Ekans | 133 | 55 | 50 | 60 | 100 | 70 | 70 |
+| 024 | Arbok | 208 | 89 | 90 | 110 | 160 | 117 | 120 |
+| 025 | Pikachu | 125 | 51 | 50 | 60 | 105 | 74 | 70 |
+| 026 | Raichu | 195 | 83 | 80 | 100 | 180 | 133 | 130 |
+| 027 | Sandshrew | 165 | 69 | 70 | 70 | 95 | 66 | 70 |
+| 028 | Sandslash | 240 | 104 | 100 | 120 | 145 | 105 | 110 |
+| 029 | Nidoran ♀ | 147 | 61 | 60 | 60 | 87 | 59 | 60 |
+| 030 | Nidorina | 192 | 82 | 80 | 110 | 117 | 83 | 80 |
+| 031 | Nidoqueen | 262 | 114 | 110 | 150 | 167 | 123 | 120 |
+| 032 | Nidoran ♂ | 126 | 51 | 50 | 60 | 97 | 67 | 70 |
+| 033 | Nidorino | 173 | 73 | 70 | 100 | 127 | 91 | 90 |
+| 034 | Nidoking | 233 | 101 | 100 | 130 | 187 | 139 | 140 |
+| 035 | Clefairy | 183 | 78 | 80 | 60 | 105 | 74 | 70 |
+| 036 | Clefable | 258 | 113 | 110 | 130 | 165 | 121 | 120 |
+| 037 | Vulpix | 143 | 59 | 60 | 60 | 91 | 62 | 60 |
+| 038 | Ninetales | 248 | 108 | 110 | 100 | 157 | 115 | 110 |
+| 039 | Jigglypuff | 160 | 67 | 70 | 70 | 90 | 62 | 60 |
+| 040 | Wigglytuff | 235 | 102 | 100 | 120 | 155 | 113 | 110 |
+| 041 | Zubat | 115 | 46 | 50 | 60 | 75 | 50 | 50 |
+| 042 | Golbat | 220 | 95 | 100 | 100 | 145 | 105 | 110 |
+| 043 | Oddish | 165 | 69 | 70 | 60 | 125 | 89 | 90 |
+| 044 | Gloom | 205 | 88 | 90 | 90 | 150 | 109 | 110 |
+| 045 | Vileplume | 250 | 109 | 110 | 130 | 190 | 141 | 140 |
+| 046 | Paras | 145 | 60 | 60 | 50 | 115 | 82 | 80 |
+| 047 | Parasect | 220 | 95 | 100 | 100 | 155 | 113 | 110 |
+| 048 | Venonat | 165 | 69 | 70 | 70 | 95 | 66 | 70 |
+| 049 | Venomoth | 205 | 88 | 90 | 100 | 155 | 113 | 110 |
+| 050 | Diglett | 80 | 30 | 30 | 50 | 90 | 62 | 60 |
+| 051 | Dugtrio | 155 | 65 | 60 | 80 | 150 | 109 | 110 |
+| 052 | Meowth | 115 | 46 | 50 | 60 | 85 | 58 | 60 |
+| 053 | Persian | 190 | 81 | 80 | 90 | 135 | 97 | 100 |
+| 054 | Psyduck | 148 | 62 | 60 | 80 | 117 | 83 | 80 |
+| 055 | Golduck | 238 | 103 | 100 | 110 | 177 | 131 | 130 |
+| 056 | Mankey | 120 | 49 | 50 | 70 | 115 | 82 | 80 |
+| 057 | Primeape | 195 | 83 | 80 | 110 | 165 | 121 | 120 |
+| 058 | Growlithe | 150 | 62 | 60 | 70 | 140 | 101 | 100 |
+| 059 | Arcanine | 250 | 109 | 110 | 120 | 210 | 157 | 160 |
+| 060 | Poliwag | 120 | 49 | 50 | 60 | 90 | 62 | 60 |
+| 061 | Poliwhirl | 180 | 76 | 80 | 100 | 115 | 82 | 80 |
+| 062 | Poliwrath | 275 | 121 | 120 | 140 | 165 | 121 | 120 |
+| 063 | Abra | 95 | 37 | 40 | 50 | 125 | 89 | 90 |
+| 064 | Kadabra | 140 | 58 | 60 | 90 | 155 | 113 | 110 |
+| 065 | Alakazam | 195 | 83 | 80 | 120 | 185 | 137 | 140 |
+| 066 | Machop | 155 | 65 | 60 | 70 | 115 | 82 | 80 |
+| 067 | Machoke | 210 | 90 | 90 | 120 | 150 | 109 | 110 |
+| 068 | Machamp | 255 | 111 | 110 | 150 | 195 | 145 | 150 |
+| 069 | Bellsprout | 115 | 46 | 50 | 50 | 145 | 105 | 110 |
+| 070 | Weepinbell | 160 | 67 | 70 | 100 | 175 | 129 | 130 |
+| 071 | Victreebel | 215 | 93 | 90 | 130 | 205 | 153 | 150 |
+| 072 | Tentacool | 175 | 74 | 70 | 50 | 90 | 62 | 60 |
+| 073 | Tentacruel | 265 | 116 | 120 | 110 | 150 | 109 | 110 |
+| 074 | Geodude | 170 | 72 | 70 | 80 | 110 | 78 | 80 |
+| 075 | Graveler | 215 | 93 | 90 | 120 | 140 | 101 | 100 |
+| 076 | Golem | 275 | 121 | 120 | 150 | 175 | 129 | 130 |
+| 077 | Ponyta | 170 | 72 | 70 | 60 | 150 | 109 | 110 |
+| 078 | Rapidash | 215 | 93 | 90 | 110 | 180 | 133 | 130 |
+| 079 | Slowpoke | 195 | 83 | 80 | 80 | 105 | 74 | 70 |
+| 080 | Slowbro | 285 | 125 | 130 | 120 | 175 | 129 | 130 |
+| 081 | Magnemite | 150 | 62 | 60 | 60 | 130 | 93 | 90 |
+| 082 | Magneton | 215 | 93 | 90 | 100 | 180 | 133 | 130 |
+| 083 | Farfetch’d | 169 | 71 | 70 | 90 | 148 | 108 | 110 |
+| 084 | Doduo | 115 | 46 | 50 | 60 | 120 | 86 | 90 |
+| 085 | Dodrio | 190 | 81 | 80 | 110 | 170 | 125 | 130 |
+| 086 | Seel | 190 | 81 | 80 | 80 | 90 | 62 | 60 |
+| 087 | Dewgong | 265 | 116 | 120 | 120 | 140 | 101 | 100 |
+| 088 | Grimer | 180 | 76 | 80 | 80 | 120 | 86 | 90 |
+| 089 | Muk | 280 | 123 | 120 | 130 | 170 | 125 | 130 |
+| 090 | Shellder | 155 | 65 | 60 | 60 | 110 | 78 | 80 |
+| 091 | Cloyster | 275 | 121 | 120 | 120 | 180 | 133 | 130 |
+| 092 | Gastly | 95 | 37 | 40 | 50 | 135 | 97 | 100 |
+| 093 | Haunter | 145 | 60 | 60 | 80 | 165 | 121 | 120 |
+| 094 | Gengar | 195 | 83 | 80 | 120 | 195 | 145 | 150 |
+| 095 | Onix | 240 | 104 | 100 | 110 | 75 | 50 | 50 |
+| 096 | Drowzee | 195 | 83 | 80 | 70 | 91 | 62 | 60 |
+| 097 | Hypno | 270 | 118 | 120 | 100 | 146 | 106 | 110 |
+| 098 | Krabby | 145 | 60 | 60 | 70 | 130 | 93 | 90 |
+| 099 | Kingler | 220 | 95 | 100 | 120 | 180 | 133 | 130 |
+| 100 | Voltorb | 145 | 60 | 60 | 60 | 85 | 58 | 60 |
+| 101 | Electrode | 210 | 90 | 90 | 100 | 130 | 93 | 90 |
+| 102 | Exeggcute | 185 | 79 | 80 | 60 | 100 | 70 | 70 |
+| 103 | Exeggutor | 255 | 111 | 110 | 120 | 220 | 165 | 170 |
+| 104 | Cubone | 195 | 83 | 80 | 60 | 90 | 62 | 60 |
+| 105 | Marowak | 250 | 109 | 110 | 110 | 130 | 93 | 90 |
+| 106 | Hitmonlee | 213 | 92 | 90 | 90 | 155 | 113 | 110 |
+| 107 | Hitmonchan | 239 | 104 | 100 | 90 | 140 | 101 | 100 |
+| 108 | Lickitung | 240 | 104 | 100 | 110 | 115 | 82 | 80 |
+| 109 | Koffing | 180 | 76 | 80 | 70 | 125 | 89 | 90 |
+| 110 | Weezing | 255 | 111 | 110 | 120 | 175 | 129 | 130 |
+| 111 | Rhyhorn | 205 | 88 | 90 | 80 | 115 | 82 | 80 |
+| 112 | Rhydon | 270 | 118 | 120 | 130 | 175 | 129 | 130 |
+| 113 | Chansey | 360 | 160 | 160 | 120 | 40 | 22 | 20 |
+| 114 | Tangela | 220 | 95 | 100 | 100 | 155 | 113 | 110 |
+| 115 | Kangaskhan | 265 | 116 | 120 | 120 | 135 | 97 | 100 |
+| 116 | Horsea | 125 | 51 | 50 | 50 | 110 | 78 | 80 |
+| 117 | Seadra | 195 | 83 | 80 | 90 | 160 | 117 | 120 |
+| 118 | Goldeen | 155 | 65 | 60 | 60 | 102 | 71 | 70 |
+| 119 | Seaking | 225 | 97 | 100 | 100 | 157 | 115 | 110 |
+| 120 | Staryu | 140 | 58 | 60 | 60 | 115 | 82 | 80 |
+| 121 | Starmie | 230 | 100 | 100 | 110 | 175 | 129 | 130 |
+| 122 | Mr. Mime | 225 | 97 | 100 | 90 | 145 | 105 | 110 |
+| 123 | Scyther | 205 | 88 | 90 | 90 | 165 | 121 | 120 |
+| 124 | Jynx | 195 | 83 | 80 | — | 165 | 121 | 120 |
+| 125 | Electabuzz | 207 | 89 | 90 | — | 178 | 132 | 130 |
+| 126 | Magmar | 207 | 89 | 90 | — | 195 | 145 | 150 |
+| 127 | Pinsir | 235 | 102 | 100 | — | 180 | 133 | 130 |
+| 128 | Tauros | 240 | 104 | 100 | — | 140 | 101 | 100 |
+| 129 | Magikarp | 95 | 37 | 40 | — | 25 | 10 | 10 |
+| 130 | Gyarados | 274 | 120 | 120 | — | 185 | 137 | 140 |
+| 131 | Lapras | 305 | 134 | 130 | — | 170 | 125 | 130 |
+| 132 | Ditto | 144 | 60 | 60 | — | 96 | 66 | 70 |
+| 133 | Eevee | 170 | 72 | 70 | — | 100 | 70 | 70 |
+| 134 | Vaporeon | 285 | 125 | 130 | — | 175 | 129 | 130 |
+| 135 | Jolteon | 220 | 95 | 100 | — | 175 | 129 | 130 |
+| 136 | Flareon | 235 | 102 | 100 | — | 225 | 169 | 170 |
+| 137 | Porygon | 210 | 90 | 90 | — | 145 | 105 | 110 |
+| 138 | Omanyte | 190 | 81 | 80 | — | 130 | 93 | 90 |
+| 139 | Omastar | 265 | 116 | 120 | — | 175 | 129 | 130 |
+| 140 | Kabuto | 165 | 69 | 70 | — | 135 | 97 | 100 |
+| 141 | Kabutops | 235 | 102 | 100 | — | 180 | 133 | 130 |
+| 142 | Aerodactyl | 220 | 95 | 100 | — | 165 | 121 | 120 |
+| 143 | Snorlax | 335 | 148 | 150 | — | 175 | 129 | 130 |
+| 144 | Articuno | 315 | 139 | 140 | — | 180 | 133 | 130 |
+| 145 | Zapdos | 265 | 116 | 120 | — | 215 | 161 | 160 |
+| 146 | Moltres | 265 | 116 | 120 | — | 225 | 169 | 170 |
+| 147 | Dratini | 136 | 56 | 60 | — | 114 | 81 | 80 |
+| 148 | Dragonair | 196 | 84 | 80 | — | 154 | 113 | 110 |
+| 149 | Dragonite | 286 | 126 | 130 | — | 234 | 176 | 180 |
+| 150 | Mewtwo | 286 | 126 | 130 | — | 264 | 200 | 200 |
+| 151 | Mew | 300 | 132 | 130 | — | 200 | 149 | 150 |
