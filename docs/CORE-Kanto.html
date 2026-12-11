@@ -34,7 +34,7 @@ ol.dex.ex li{list-style:none}
 td.ej{font-size:.88em;color:var(--mute)}
 </style></head><body>
 <header><h1>CORE de creación de cartas</h1>
-<p class="meta"><b>Campaña de Kanto · Base Set de Aymedex · 7 de diciembre de 2026</b> · regenerado desde PokeCardMaker · datos de 001–122 (11-12-2026) · 90 en el Base Set (001–089 y Gastly, 092; Shellder, 090, Cloyster, 091, y Haunter, 093, publicadas y aún sin añadir al set)</p>
+<p class="meta"><b>Campaña de Kanto · Base Set de Aymedex · 7 de diciembre de 2026</b> · regenerado desde PokeCardMaker · datos de 001–123 (11-12-2026) · 90 en el Base Set (001–089 y Gastly, 092; Shellder, 090, Cloyster, 091, y Haunter, 093, publicadas y aún sin añadir al set)</p>
 <p>Las tablas de este documento se generan <b>directamente de las cartas publicadas</b> en PokeCardMaker (lectura del 7-12-2026), que es la fuente de verdad. El catálogo de GitHub y D-20 están desactualizados y se ignoran hasta el cierre. Cuando dos cartas discrepan, se conservan ambos valores hasta que Ayme decida.</p>
 <p><a href="https://pokecardmaker.net/es/set/Aymedex/base-set-2025z3r48">Base Set publicado</a> · <a href="https://github.com/Ayme-99/TCG-Raid-Battles/blob/master/docs/D-20-modo-campana.md">D-20 de campaña</a> (desactualizado)</p>
 <ul class="resumen" id="resumen"></ul>
@@ -102,6 +102,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p>Calculados sobre las cartas publicadas (no son decisiones: sirven para detectar valores fuera de patrón). El icono de rareza de la plantilla es común (1) para Básicos que evolucionan, poco común (2) para Básicos sin evolución en la campaña de Kanto y para Fase 1, y raro (3) para Fase 2.</p>
 <p><b>Plantilla de fase.</b> Básico y Fase 1 pueden llevar uno o dos ataques, según su utilidad. Fase 2 lleva una habilidad y un ataque. Venusaur, Charizard y Blastoise son la excepción: llevan una habilidad y dos ataques. Criterio confirmado por Ayme el 7-12-2026.</p>
 <p><b>Coste de retirada.</b> Se priorizan las resistencias y la velocidad del Pokémon. El peso es un criterio secundario. Las retiradas se revisan de forma conjunta: presenta en una sola lista los ajustes propuestos y los avisos que conviene cerrar. Las cifras por fase son descriptivas y sirven para comparar. Ayme no ha fijado ponderaciones ni umbrales numéricos.</p>
+<p><b>PS (criterio fijado por Ayme el 11-12-2026).</b> La resistencia del Pokémon en los juegos (PS, Defensa y Defensa Esp. base) debe reflejarse en los PS de la carta. Al proponer una carta se parte de la etapa (Básico ~70, Fase 1 ~106, Fase 2 ~132 de media) y se ajusta con esa resistencia, dentro de la escala de los Pokémon parecidos ya hechos. Repaso de las 122 cartas (índice = PS + media de Defensa y Def. Esp. a la mitad, datos de pokemondb): correlación 0,8; no había una fórmula aplicada. Los Básicos sin evolución van de 90 a 120 PS.</p>
 <h3>Por fase</h3><div class="scroll"><table id="bfase"><thead><tr><th>Fase</th><th class="num">Cartas</th><th class="num">PS mín.</th><th class="num">PS medio</th><th class="num">PS máx.</th><th>Retirada (cartas con 0 / 1 / 2 / 3)</th><th class="num">Ataques por carta</th></tr></thead><tbody></tbody></table></div>
 <p><b>Coste de ataques que solo aplican una condición.</b> Ayme fijó 2 energías cuando la condición está asegurada y 1 si depende de una moneda. Los ataques que también hacen daño se valoran por su combinación de daño y efecto. <b>Excepción fijada por Ayme el 7-12-2026:</b> los ataques que solo aplican Paralizado con una moneda cuestan 2 energías y dejan al Defensor Paralizado durante sus próximos 2 turnos (Deslumbrar, Paralizador y Onda Trueno).</p>
 <h3>Por coste de ataque</h3><div class="scroll"><table id="bcoste"><thead><tr><th class="num">Coste</th><th class="num">Ataques distintos</th><th class="num">Con daño</th><th class="num">Daño base mín.</th><th class="num">Daño medio (mediana)</th><th class="num">Daño base máx.</th><th class="num">Daño/energía medio</th></tr></thead><tbody></tbody></table></div>
@@ -172,6 +173,8 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p class="peq"><b>Abierta (11-12-2026).</b> Staryu (120), carta publicada: pone «HP» en vez de «PS»; es un Básico con evolución (Starmie) con un solo ataque y no figura en la lista de excepciones de un ataque; el sabor ocupa 3 líneas. Nada corregido: decide Ayme.</p>
 <p class="peq"><b>Abierta (11-12-2026).</b> Starmie (121), carta publicada, leída de su imagen: Fase 1 · Agua · 110 PS · retirada 1 · Rayo ×2 · ◆; Rayo Confuso (1, moneda → Confundido) y Rapidez (2 · 50, no la afectan los efectos que hacen fallar). Incidencia: «Cara» con mayúscula en Rayo Confuso (norma: «cara»). Nada corregido: decide Ayme.</p>
 <p class="peq"><b>Decidida el 11-12-2026.</b> Mr. Mime (122): Básico · Psíquico · 90 PS · retirada 1 · Oscuridad ×2 · ◆ (sin evolución en Kanto); Barrera (2, mismo efecto que Pantalla Luz: −20 de daño mientras siga Activo, No se acumula; nombre del juego elegido por Ayme) + Doblebofetón (2 · 20+, 3 monedas). Con coste igual, primero el de efecto. Barrera: sin efecto nuevo para Programación (reutiliza el de Pantalla Luz).</p>
+<p class="peq"><b>Decidida el 11-12-2026.</b> Scyther (123): Básico · Planta · 90 PS (misma resistencia real que Mr. Mime) · retirada 1 · Fuego ×2 · ◆ (sin evolución en Kanto); Danza Espada (1, texto de Farfetch’d) + Cuchillada (2 · 40+, texto de Charizard). Sin efectos nuevos.</p>
+<p class="peq"><b>Abierta (11-12-2026).</b> PS fuera de escala respecto a la resistencia real del Pokémon (desviación de 20 o más, con la propuesta de PS entre paréntesis): Bulbasaur 090 (70), Tentacool 050 (70), Onix 110 (80), Kangaskhan 120 (100), Hypno 100 (120), Chansey 120 (140; con 250 PS en el juego, queda corta). Otras algo desviadas: Clefairy, Exeggcute, Cubone, Ponyta, Paras, Drowzee, Kadabra, Alakazam, Gengar, Kingler, Graveler. Nada corregido: son cartas publicadas y decide Ayme.</p>
 <h2 id="s6">Estado de PokeCardMaker (7-12-2026)</h2>
 <table><thead><tr><th>Comprobación</th><th>Resultado</th></tr></thead><tbody>
 <tr><td>Cartas en el Base Set</td><td><span class="est dec">Conforme</span> 90 cartas. Las 001/150 a 086/150, en orden de Pokédex y sin huecos; Dewgong (087/150), Grimer (088/150), Muk (089/150) y Gastly (092/150) ya están en el set; faltan en él Shellder (090) y Cloyster (091), que se añadirán cuando Ayme lo ordene (el set muestra 87 cartas e incluye su enlace). Orden y duplicados de la 087 comprobados el 8-12-2026: sin duplicados y ataques en orden de coste.</td></tr>
@@ -506,11 +509,12 @@ const C0=[
 [119,"Seaking",2,3,100,1,4,2,"Goldeen",1,[["Acua Aro",1,"",0,78],["Cornada",2,"50",0,0]]],
 [120,"Staryu",1,3,60,0,4,1,"",1,[["Pistola Agua",2,"20",0,0]]],
 [121,"Starmie",2,3,110,1,4,2,"Staryu",1,[["Rayo Confuso",1,"",0,39],["Rapidez",2,"50",0,61]]],
-[122,"Mr. Mime",1,5,90,1,7,2,"",1,[["Barrera",2,"",0,84],["Doblebofetón",2,"20+",0,37]]]];
+[122,"Mr. Mime",1,5,90,1,7,2,"",1,[["Barrera",2,"",0,84],["Doblebofetón",2,"20+",0,37]]],
+[123,"Scyther",1,1,90,1,2,2,"",1,[["Danza Espada",1,"",0,75],["Cuchillada",2,"40+",0,8]]]];
 // Publicadas en PokeCardMaker cuyos datos aún no se han volcado al CORE
 const SIN_DATOS=[],PRIMERA_SIN_DATOS=94;
-const PEND="Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
-const PRIMERA_PENDIENTE=123;
+const PEND="Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
+const PRIMERA_PENDIENTE=124;
 const TIPO={1:"Planta",2:"Fuego",3:"Agua",4:"Rayo",5:"Psíquico",6:"Lucha",7:"Oscuridad",11:"Incoloro"};
 const FASE={1:"Básico",2:"Fase 1",3:"Fase 2"};
 const EXP={"Puño Cometa":30,"Cuchillada":50,"Golpe Kárate":40,"Doblebofetón":35,"Doble Golpe":30,"Tajo Umbrío":80,"Ataque Furia":30,"Infierno":45,"Puño Dinámico":50};
@@ -576,7 +580,7 @@ const H=[...hab.values()].sort((a,b)=>cmpStr(a.n,b.n));
 
 // Avisos por carta
 // Añadir los Básicos sin evolución en Kanto a medida que se incorporen al CORE.
-const basicosSinEvolucion=new Set([83,95,106,107,108,113,114,115,122]);
+const basicosSinEvolucion=new Set([83,95,106,107,108,113,114,115,122,123]);
 const rarezaEsperada=c=>c.s===1&&basicosSinEvolucion.has(c.i)?2:c.s;
 const inicialesFase2=new Set([3,6,9]);
 const ataquesFase2=c=>inicialesFase2.has(c.i)?2:1;
@@ -623,7 +627,7 @@ function ordenar(arr,est,keyf,tie){
  const nHab=[...hab.values()].reduce((s,g)=>s+g.mons.length,0);
  const dif=Object.values(porNombre).filter(v=>v.length>1).length;
  $("#resumen").innerHTML=
- `<li><b>${cards.length}</b>cartas con datos (001–122)</li><li><b>${PEND.length}</b>cartas pendientes de diseño (123–151)</li><li><b>${A.length}</b>ataques distintos (${nAt} usos)</li><li><b>${H.length}</b>habilidades distintas (${nHab} usos)</li><li><b>${dif}</b>nombres de ataque con versiones distintas</li><li><b>${cards.filter(c=>c.av).length}</b>cartas con avisos</li>`;
+ `<li><b>${cards.length}</b>cartas con datos (001–123)</li><li><b>${PEND.length}</b>cartas pendientes de diseño (124–151)</li><li><b>${A.length}</b>ataques distintos (${nAt} usos)</li><li><b>${H.length}</b>habilidades distintas (${nHab} usos)</li><li><b>${dif}</b>nombres de ataque con versiones distintas</li><li><b>${cards.filter(c=>c.av).length}</b>cartas con avisos</li>`;
 })();
 
 // ---------- Pokédex ----------
@@ -996,7 +1000,7 @@ const MOH={
  const fila=(a,n,d)=>`<tr><td class="nom">${a}</td><td class="num">${n}</td><td>${d}</td></tr>`;
  $("#tcob tbody").innerHTML=
   fila("En el Base Set (001–089 y 092)",90,"En orden de Pokédex (la 092, Gastly, añadida el 8-12-2026 por orden de Ayme, antes de Shellder y Cloyster); revisadas en el §6.")+
-  fila("Pendientes de diseño (123–151)",PEND.length,"Scyther … Mew. Mew es un encuentro oculto.")+
+  fila("Pendientes de diseño (124–151)",PEND.length,"Jynx … Mew. Mew es un encuentro oculto.")+
   fila("Ex previstos (propuesta)",EXN.length,"152/150 en adelante; ninguno diseñado (§0 y reglas más abajo).")+
   fila("Con JSON en el repositorio",jsonSet.size,"Archivos de <code>catalog/campana/pokemon</code> (más 2 de jefes: Clefairy y Pikachu). Es el catálogo «desactualizado»: no se toca hasta el cierre.")+
   fila("Publicadas sin JSON",pubSin.length,`Las ${pubSin.length} cartas publicadas que aún no están volcadas al catálogo (entre ellas ${impr.join(", ")}, que D-20 ya recoge como «impresas sin JSON»).`)+
