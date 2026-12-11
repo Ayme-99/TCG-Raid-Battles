@@ -154,7 +154,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p class="peq"><b>Abierta (11-12-2026).</b> Cubone (104): el texto de PS de la carta publicada dice «HP». Pendiente de que Ayme decida; no se ha corregido.</p>
 <p class="peq"><b>Volcado del 11-12-2026 (094–098).</b> Leídas de las imágenes de las cartas enviadas por Ayme. 116 Horsea, 120 Staryu y 121 Starmie ya existen: sus datos se anotarán al llegar a ellas.</p>
 <p class="peq"><b>Resuelta el 11-12-2026.</b> Onix (095): Ayme corrigió la carta («PS», rareza ◆, retirada 2 y «pierde 1 de energía»), comprobado en la imagen y el JSON exportado. Conserva un solo ataque.</p>
-<p class="peq"><b>Decidida el 11-12-2026.</b> Koffing (109): por orden de Ayme, un solo ataque, Polución (2 · 10, envenena; mismo texto y cifras que Picotazo Veneno). Se suma a las excepciones de un solo ataque. Importada por Ayme.</p>
+<p class="peq"><b>Decidida el 11-12-2026.</b> Koffing (109): por orden de Ayme, un solo ataque, Polución (2 · 20, veneno con una moneda; antes 2 · 10 con veneno seguro, cambiado al revisar el ataque en los juegos: 40 % de envenenar). Se suma a las excepciones de un solo ataque. Importada por Ayme; falta que cambie en la carta el daño y el texto.</p>
 <p class="peq"><b>Decidida el 11-12-2026.</b> Onix (095): la debilidad pasa de Agua a Planta ×2, como Geodude y Cubone. Pendiente de cambiarlo en la carta publicada.</p>
 <h2 id="s6">Estado de PokeCardMaker (7-12-2026)</h2>
 <table><thead><tr><th>Comprobación</th><th>Resultado</th></tr></thead><tbody>
@@ -363,7 +363,8 @@ const T=["",
 "Lanza una moneda. Si sale cruz, este ataque no hace nada y este Pokémon se hace 30 puntos de daño.",
 "Mientras este Pokémon esté en el Puesto Activo, cada vez que reciba daño de un ataque de un Pokémon rival, lanza 2 monedas. Si ambas salen cara, ese ataque no puede usarse durante los próximos 2 turnos de tu rival.",
 "El rival pierde 1 de energía (si le queda alguna).",
-"Mientras el Pokémon Defensor siga Dormido, en cada chequeo Pokémon recibe 20 puntos de daño. No se acumula."];
+"Mientras el Pokémon Defensor siga Dormido, en cada chequeo Pokémon recibe 20 puntos de daño. No se acumula.",
+"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado."];
 // [nº, nombre, fase, tipo, PS, retirada, debilidad, icono rareza, preevolución, tiene texto de sabor, [ [ataque, coste, daño, habilidad, texto] ]]
 const C0=[
 [1,"Bulbasaur",1,1,90,0,2,1,"",1,[["Gruñido",1,"",0,1],["Látigo Cepa",2,"20",0,0]]],
@@ -474,7 +475,7 @@ const C0=[
 [106,"Hitmonlee",1,6,90,1,5,2,"",1,[["Patada Giro",2,"30",0,88],["Patada Salto Alta",3,"90",0,90]]],
 [107,"Hitmonchan",1,6,90,1,5,2,"",1,[["Puño Drenaje",2,"50",0,4],["Megapuño",3,"80",0,0]]],
 [108,"Lickitung",1,11,110,3,6,2,"",1,[["Rizo Defensa",1,"",0,10],["Lenguetazo",2,"20",0,80]]],
-[109,"Koffing",1,7,70,1,6,1,"",1,[["Polución",2,"10",0,17]]]];
+[109,"Koffing",1,7,70,1,6,1,"",1,[["Polución",2,"20",0,94]]]];
 // Publicadas en PokeCardMaker cuyos datos aún no se han volcado al CORE
 const SIN_DATOS=[],PRIMERA_SIN_DATOS=94;
 const PEND="Weezing,Rhyhorn,Rhydon,Chansey,Tangela,Kangaskhan,Horsea,Seadra,Goldeen,Seaking,Staryu,Starmie,Mr. Mime,Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
@@ -808,7 +809,7 @@ $("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span cla
 
 // ---------- Apartados a programar ----------
 const MOT={
-"Polución":["S","envenenaDefensor","valor 10"],
+"Polución":["N","envenenaDefensor + moneda","veneno con 1 moneda"],
 "Tumba Rocas":["S","quitaEnergiaRival","valor 1"],
 "Pesadilla":["N","—","20 de daño por chequeo mientras el Defensor siga Dormido, sin acumular; falta su orden en el chequeo"],
 "Pantalla Luz":["V","reduceDanoPropio","valor 20; comprobar que el esquema lo admite"],
