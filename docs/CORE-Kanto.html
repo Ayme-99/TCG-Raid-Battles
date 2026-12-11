@@ -163,7 +163,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p class="peq"><b>Decidida el 11-12-2026.</b> Tangela (114): Constricción (2 · 10, igual que Weepinbell y Tentacool) y Látigo Cepa (2 · 20, igual que Bulbasaur y Bellsprout). Básico sin evolución en Kanto: ◆. JSON entregado.</p>
 <p class="peq"><b>Decidida el 11-12-2026.</b> Kangaskhan (115): por orden de Ayme, Látigo (1) y Puño Cometa (2, mismo texto que Ataque Furia, 2 a 5 golpes). Básico sin evolución en Kanto: ◆. JSON entregado.</p>
 <p class="peq"><b>Volcado del 11-12-2026 (116).</b> Horsea, ya existente, anotada desde una captura de Ayme: Básico · Agua · 50 PS · retirada 0 · Rayo ×2 · ●; Pantalla de Humo (2 · sin daño) y Pistola Agua (2 · 20); N.º 0116 · Pokémon Dragón · 0,4 m · 8,0 kg.</p>
-<p class="peq"><b>Abierta (11-12-2026).</b> Horsea (116), carta publicada: pone «HP» en vez de «PS»; Pantalla de Humo repite el efecto de Pantallahumo (Charmeleon) con otro nombre y otro texto («Cruz» y «Ataque» con mayúscula, sin «No se acumula.», frase «Mientras … siga en el Puesto Activo.» cortada), contra la regla de que un efecto lleva siempre la misma redacción; retirada 0 con el icono de retirada vacío; texto de sabor de 3 líneas. Nada corregido: decide Ayme.</p>
+<p class="peq"><b>Decidida el 11-12-2026.</b> Horsea (116): Ayme ordenó corregir «HP» → «PS» y sustituir Pantalla de Humo por Pantallahumo con el texto de Charmeleon (2 · sin daño, «No se acumula.»). JSON corregido entregado; falta importarlo y sustituir la carta publicada. El CORE ya refleja la versión corregida. Sin tocar: retirada 0 (el icono vacío es el de coste 0) y el sabor de 3 líneas.</p>
 <h2 id="s6">Estado de PokeCardMaker (7-12-2026)</h2>
 <table><thead><tr><th>Comprobación</th><th>Resultado</th></tr></thead><tbody>
 <tr><td>Cartas en el Base Set</td><td><span class="est dec">Conforme</span> 90 cartas. Las 001/150 a 086/150, en orden de Pokédex y sin huecos; Dewgong (087/150), Grimer (088/150), Muk (089/150) y Gastly (092/150) ya están en el set; faltan en él Shellder (090) y Cloyster (091), que se añadirán cuando Ayme lo ordene (el set muestra 87 cartas e incluye su enlace). Orden y duplicados de la 087 comprobados el 8-12-2026: sin duplicados y ataques en orden de coste.</td></tr>
@@ -373,7 +373,7 @@ const T=["",
 "El rival pierde 1 de energía (si le queda alguna).",
 "Mientras el Pokémon Defensor siga Dormido, en cada chequeo Pokémon recibe 20 puntos de daño. No se acumula.",
 "Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",
-"Mientras el Pokémon Defensor siga en el Puesto Activo. Cada vez que use un Ataque, lanza una moneda. Si sale Cruz el Ataque no se lleva a cabo."];
+""];
 // [nº, nombre, fase, tipo, PS, retirada, debilidad, icono rareza, preevolución, tiene texto de sabor, [ [ataque, coste, daño, habilidad, texto] ]]
 const C0=[
 [1,"Bulbasaur",1,1,90,0,2,1,"",1,[["Gruñido",1,"",0,1],["Látigo Cepa",2,"20",0,0]]],
@@ -491,7 +491,7 @@ const C0=[
 [113,"Chansey",1,11,120,1,6,2,"",1,[["Amortiguador",2,"",0,38],["Doblebofetón",2,"20+",0,37]]],
 [114,"Tangela",1,1,100,2,2,2,"",1,[["Constricción",2,"10",0,65],["Látigo Cepa",2,"20",0,0]]],
 [115,"Kangaskhan",1,11,120,2,6,2,"",1,[["Látigo",1,"",0,9],["Puño Cometa",2,"",0,26]]],
-[116,"Horsea",1,3,50,0,4,1,"",1,[["Pantalla de Humo",2,"",0,95],["Pistola Agua",2,"20",0,0]]]];
+[116,"Horsea",1,3,50,0,4,1,"",1,[["Pantallahumo",2,"",0,6],["Pistola Agua",2,"20",0,0]]]];
 // Publicadas en PokeCardMaker cuyos datos aún no se han volcado al CORE
 const SIN_DATOS=[],PRIMERA_SIN_DATOS=94;
 const PEND="Seadra,Goldeen,Seaking,Staryu,Starmie,Mr. Mime,Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
@@ -825,7 +825,6 @@ $("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span cla
 
 // ---------- Apartados a programar ----------
 const MOT={
-"Pantalla de Humo":["V","monedaFalloRival (mientrasActivo)","como Pantallahumo; el texto publicado no es el de Pantallahumo"],
 "Polución":["N","envenenaDefensor + moneda","veneno con 1 moneda"],
 "Tumba Rocas":["S","quitaEnergiaRival","valor 1"],
 "Pesadilla":["N","—","20 de daño por chequeo mientras el Defensor siga Dormido, sin acumular; falta su orden en el chequeo"],
