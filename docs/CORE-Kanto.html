@@ -34,7 +34,7 @@ ol.dex.ex li{list-style:none}
 td.ej{font-size:.88em;color:var(--mute)}
 </style></head><body>
 <header><h1>CORE de creación de cartas</h1>
-<p class="meta"><b>Campaña de Kanto · Base Set de Aymedex · 7 de diciembre de 2026</b> · regenerado desde PokeCardMaker · datos de 001–121 (11-12-2026) · 90 en el Base Set (001–089 y Gastly, 092; Shellder, 090, Cloyster, 091, y Haunter, 093, publicadas y aún sin añadir al set)</p>
+<p class="meta"><b>Campaña de Kanto · Base Set de Aymedex · 7 de diciembre de 2026</b> · regenerado desde PokeCardMaker · datos de 001–122 (11-12-2026) · 90 en el Base Set (001–089 y Gastly, 092; Shellder, 090, Cloyster, 091, y Haunter, 093, publicadas y aún sin añadir al set)</p>
 <p>Las tablas de este documento se generan <b>directamente de las cartas publicadas</b> en PokeCardMaker (lectura del 7-12-2026), que es la fuente de verdad. El catálogo de GitHub y D-20 están desactualizados y se ignoran hasta el cierre. Cuando dos cartas discrepan, se conservan ambos valores hasta que Ayme decida.</p>
 <p><a href="https://pokecardmaker.net/es/set/Aymedex/base-set-2025z3r48">Base Set publicado</a> · <a href="https://github.com/Ayme-99/TCG-Raid-Battles/blob/master/docs/D-20-modo-campana.md">D-20 de campaña</a> (desactualizado)</p>
 <ul class="resumen" id="resumen"></ul>
@@ -171,6 +171,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p class="peq"><b>Volcado del 11-12-2026 (120).</b> Staryu, ya existente, anotada desde una captura de Ayme: Básico · Agua · 60 PS · retirada 0 · Rayo ×2 · ●; un solo ataque, Pistola Agua (2 · 20); N.º 0120 · Pokémon Estrella · 0,8 m · 34,5 kg.</p>
 <p class="peq"><b>Abierta (11-12-2026).</b> Staryu (120), carta publicada: pone «HP» en vez de «PS»; es un Básico con evolución (Starmie) con un solo ataque y no figura en la lista de excepciones de un ataque; el sabor ocupa 3 líneas. Nada corregido: decide Ayme.</p>
 <p class="peq"><b>Abierta (11-12-2026).</b> Starmie (121), carta publicada, leída de su imagen: Fase 1 · Agua · 110 PS · retirada 1 · Rayo ×2 · ◆; Rayo Confuso (1, moneda → Confundido) y Rapidez (2 · 50, no la afectan los efectos que hacen fallar). Incidencia: «Cara» con mayúscula en Rayo Confuso (norma: «cara»). Nada corregido: decide Ayme.</p>
+<p class="peq"><b>Decidida el 11-12-2026.</b> Mr. Mime (122): Básico · Psíquico · 90 PS · retirada 1 · Oscuridad ×2 · ◆ (sin evolución en Kanto); Barrera (2, mismo efecto que Pantalla Luz: −20 de daño mientras siga Activo, No se acumula; nombre del juego elegido por Ayme) + Doblebofetón (2 · 20+, 3 monedas). Con coste igual, primero el de efecto. Barrera: sin efecto nuevo para Programación (reutiliza el de Pantalla Luz).</p>
 <h2 id="s6">Estado de PokeCardMaker (7-12-2026)</h2>
 <table><thead><tr><th>Comprobación</th><th>Resultado</th></tr></thead><tbody>
 <tr><td>Cartas en el Base Set</td><td><span class="est dec">Conforme</span> 90 cartas. Las 001/150 a 086/150, en orden de Pokédex y sin huecos; Dewgong (087/150), Grimer (088/150), Muk (089/150) y Gastly (092/150) ya están en el set; faltan en él Shellder (090) y Cloyster (091), que se añadirán cuando Ayme lo ordene (el set muestra 87 cartas e incluye su enlace). Orden y duplicados de la 087 comprobados el 8-12-2026: sin duplicados y ataques en orden de coste.</td></tr>
@@ -504,11 +505,12 @@ const C0=[
 [118,"Goldeen",1,3,60,0,4,1,"",1,[["Supersónico",1,"",0,41],["Picotazo",1,"10",0,0]]],
 [119,"Seaking",2,3,100,1,4,2,"Goldeen",1,[["Acua Aro",1,"",0,78],["Cornada",2,"50",0,0]]],
 [120,"Staryu",1,3,60,0,4,1,"",1,[["Pistola Agua",2,"20",0,0]]],
-[121,"Starmie",2,3,110,1,4,2,"Staryu",1,[["Rayo Confuso",1,"",0,39],["Rapidez",2,"50",0,61]]]];
+[121,"Starmie",2,3,110,1,4,2,"Staryu",1,[["Rayo Confuso",1,"",0,39],["Rapidez",2,"50",0,61]]],
+[122,"Mr. Mime",1,5,90,1,7,2,"",1,[["Barrera",2,"",0,84],["Doblebofetón",2,"20+",0,37]]]];
 // Publicadas en PokeCardMaker cuyos datos aún no se han volcado al CORE
 const SIN_DATOS=[],PRIMERA_SIN_DATOS=94;
-const PEND="Mr. Mime,Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
-const PRIMERA_PENDIENTE=122;
+const PEND="Scyther,Jynx,Electabuzz,Magmar,Pinsir,Tauros,Magikarp,Gyarados,Lapras,Ditto,Eevee,Vaporeon,Jolteon,Flareon,Porygon,Omanyte,Omastar,Kabuto,Kabutops,Aerodactyl,Snorlax,Articuno,Zapdos,Moltres,Dratini,Dragonair,Dragonite,Mewtwo,Mew".split(",");
+const PRIMERA_PENDIENTE=123;
 const TIPO={1:"Planta",2:"Fuego",3:"Agua",4:"Rayo",5:"Psíquico",6:"Lucha",7:"Oscuridad",11:"Incoloro"};
 const FASE={1:"Básico",2:"Fase 1",3:"Fase 2"};
 const EXP={"Puño Cometa":30,"Cuchillada":50,"Golpe Kárate":40,"Doblebofetón":35,"Doble Golpe":30,"Tajo Umbrío":80,"Ataque Furia":30,"Infierno":45,"Puño Dinámico":50};
@@ -574,7 +576,7 @@ const H=[...hab.values()].sort((a,b)=>cmpStr(a.n,b.n));
 
 // Avisos por carta
 // Añadir los Básicos sin evolución en Kanto a medida que se incorporen al CORE.
-const basicosSinEvolucion=new Set([83,95,106,107,108,113,114,115]);
+const basicosSinEvolucion=new Set([83,95,106,107,108,113,114,115,122]);
 const rarezaEsperada=c=>c.s===1&&basicosSinEvolucion.has(c.i)?2:c.s;
 const inicialesFase2=new Set([3,6,9]);
 const ataquesFase2=c=>inicialesFase2.has(c.i)?2:1;
@@ -621,7 +623,7 @@ function ordenar(arr,est,keyf,tie){
  const nHab=[...hab.values()].reduce((s,g)=>s+g.mons.length,0);
  const dif=Object.values(porNombre).filter(v=>v.length>1).length;
  $("#resumen").innerHTML=
- `<li><b>${cards.length}</b>cartas con datos (001–121)</li><li><b>${PEND.length}</b>cartas pendientes de diseño (122–151)</li><li><b>${A.length}</b>ataques distintos (${nAt} usos)</li><li><b>${H.length}</b>habilidades distintas (${nHab} usos)</li><li><b>${dif}</b>nombres de ataque con versiones distintas</li><li><b>${cards.filter(c=>c.av).length}</b>cartas con avisos</li>`;
+ `<li><b>${cards.length}</b>cartas con datos (001–122)</li><li><b>${PEND.length}</b>cartas pendientes de diseño (123–151)</li><li><b>${A.length}</b>ataques distintos (${nAt} usos)</li><li><b>${H.length}</b>habilidades distintas (${nHab} usos)</li><li><b>${dif}</b>nombres de ataque con versiones distintas</li><li><b>${cards.filter(c=>c.av).length}</b>cartas con avisos</li>`;
 })();
 
 // ---------- Pokédex ----------
@@ -839,6 +841,7 @@ $("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span cla
 // ---------- Apartados a programar ----------
 const MOT={
 "Ciclón":["N","—","como Hipercolmillo: 2 monedas, el Defensor no puede atacar el próximo turno; el 20 % de amedrentar del juego se aproxima con 25 %"],
+"Barrera":["V","reduceDanoPropio","valor 20, igual que Pantalla Luz; comprobar que el esquema lo admite"],
 "Rapidez":["N","—","ataque inmune a los efectos que hacen fallar a tus ataques (como Pantallahumo); revisar con Programación"],
 "Salmuera":["N","—","daño extra si el Defensor ya tiene algún contador de daño (+30); condición nueva"],
 "Polución":["N","envenenaDefensor + moneda","veneno con 1 moneda"],
@@ -993,7 +996,7 @@ const MOH={
  const fila=(a,n,d)=>`<tr><td class="nom">${a}</td><td class="num">${n}</td><td>${d}</td></tr>`;
  $("#tcob tbody").innerHTML=
   fila("En el Base Set (001–089 y 092)",90,"En orden de Pokédex (la 092, Gastly, añadida el 8-12-2026 por orden de Ayme, antes de Shellder y Cloyster); revisadas en el §6.")+
-  fila("Pendientes de diseño (122–151)",PEND.length,"Mr. Mime … Mew. Mew es un encuentro oculto.")+
+  fila("Pendientes de diseño (123–151)",PEND.length,"Scyther … Mew. Mew es un encuentro oculto.")+
   fila("Ex previstos (propuesta)",EXN.length,"152/150 en adelante; ninguno diseñado (§0 y reglas más abajo).")+
   fila("Con JSON en el repositorio",jsonSet.size,"Archivos de <code>catalog/campana/pokemon</code> (más 2 de jefes: Clefairy y Pikachu). Es el catálogo «desactualizado»: no se toca hasta el cierre.")+
   fila("Publicadas sin JSON",pubSin.length,`Las ${pubSin.length} cartas publicadas que aún no están volcadas al catálogo (entre ellas ${impr.join(", ")}, que D-20 ya recoge como «impresas sin JSON»).`)+
