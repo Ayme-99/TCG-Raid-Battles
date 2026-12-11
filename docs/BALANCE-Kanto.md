@@ -28,7 +28,7 @@ Los PS y el daño de cada carta deben reflejar las estadísticas base del Pokém
 
 ## 5. Tabla de referencia (151 especies)
 
-«PS carta» y «Daño máx. carta» valen «—» donde no hay carta con datos. La carta actual es la del CORE.
+«PS carta» vale «—» donde aún no hay carta con datos (124–151). La carta actual es la del CORE.
 
 | N.º | Pokémon | Etapa | PS | Def | DefEsp | Suma vida | PS fórmula | PS carta | Atq+AtE | Daño ref. |
 |---|---|---|---|---|---|---|---|---|---|---|
