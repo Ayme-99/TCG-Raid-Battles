@@ -1,5 +1,7 @@
 # Balance de Kanto (PS y daño) · PROVISIONAL
 
+> **Histórico.** Las fórmulas de PS y daño y la k de este documento quedaron sustituidas el 12-12-2026. Lo vigente está en `DANO-Kanto.md` (daño) y `CARTAS-Kanto-tipos-PS.csv` (PS).
+
 Documento paralelo al `CORE-Kanto.html` (misma rama, `core/kanto-creacion-cartas`). Aquí se trabaja el balance de vida y de daño a partir de las estadísticas base. **Nada de esto está decidido ni se ha volcado al CORE**; las cartas publicadas no se tocan salvo orden de Ayme. Fecha: 11-12-2026.
 
 Datos: estadísticas base actuales de [pokemondb](https://pokemondb.net/pokedex/all) (no son las de la 1.ª generación), 151 especies.
