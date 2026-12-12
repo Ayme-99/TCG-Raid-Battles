@@ -32,6 +32,14 @@ Columna «Coste» de `ATAQUES-Kanto.csv`. Los ataques de daño cuestan **1 como 
 
 **Coste 0** solo para los movimientos que suben la velocidad, que aquí recuperan energía (Agilidad, Pulimento). Excepciones: Bola Voltio 2, Bomba Sónica 1. Los efectos pueden mover un ataque un escalón (sin aplicar todavía).
 
+## Movimientos que mejoran al propio Pokémon
+
+Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos recibido). Cada nivel del juego vale 10; Ataque y Ataque Esp. cuentan como un único daño. Se acumulan hasta 4 veces sobre el Pokémon Activo.
+
+- Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa.
+- Coste 2: Danza Espada, Barrera, Danza Aleteo, Rompecoraza.
+- Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -41,8 +49,8 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado, excepciones por efecto, cuánta energía recuperan Agilidad y Pulimento, y qué pasa con Danza Aleteo y Rompecoraza (suben velocidad y más cosas).
-2. Adaptar los efectos al juego de cartas. Los movimientos que suben o bajan estadísticas se acumulan hasta 4 veces sobre el Pokémon Activo; falta fijar cuánto vale cada nivel.
+1. Coste del resto de ataques de estado y excepciones por efecto.
+2. Adaptar el resto de efectos al juego de cartas, y decidir si Rompecoraza conserva la bajada de defensa.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Lodo Tóxico: nombre propio de la carta, sin equivalente en el juego.
 5. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.

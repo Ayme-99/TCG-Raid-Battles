@@ -3,14 +3,14 @@ Absorber,Absorb,Planta,Planta,Especial,20,1,100,Cura la mitad del daño hecho,"O
 Acua Aro,Aqua Ring,Agua,Agua,Estado,—,,—,Cura 1/16 de los PS en cada turno,"Seel, Seaking",
 Acua Cola,Aqua Tail,Agua,Agua,Físico,90,3,90,—,"Golduck, Dewgong",
 Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
-Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,
+Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,En Incursiones: recupera 2 energías.
 Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,,—,Cura la mitad de los PS máximos,Chansey,
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
 Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,,100,Precisión rival −1,Pidgey,
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,5,100,El usuario se debilita,Graveler,
-Barrera,Barrier,Psíquico,Psíquico,Estado,—,,—,Defensa propia +2,Mr. Mime,
+Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos.
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Diglett, Grimer, Muk",
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,
 Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,2,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 2.",Electrode,
@@ -35,11 +35,11 @@ Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butte
 Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Weepinbell, Tentacool, Tangela",
 Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhydon, Seaking",
 Cuchillada,Slash,Normal,Incoloro,Físico,70,3,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",
-Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,
-Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,,—,Ataque propio +2,"Farfetch’d, Scyther",
+Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
+Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Farfetch’d, Scyther",En Incursiones: +20 de daño.
 Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,
 Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,,100,Ataque rival −2,Pidgeotto,
-Desarrollo,Growth,Normal,Incoloro,Estado,—,,—,Ataque y At. Esp. propios +1,Bellsprout,
+Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,
 Deslumbrar,Glare,Normal,Incoloro,Estado,—,,100,Paraliza,Arbok,
 Destructor,Pound,Normal,Incoloro,Físico,40,1,100,—,Drowzee,
@@ -52,7 +52,7 @@ Drenadoras,Leech Seed,Planta,Planta,Estado,—,,90,Drena PS del rival en cada tu
 Día de Pago,Pay Day,Normal,Incoloro,Físico,40,1,100,Da dinero al terminar el combate,"Meowth, Persian",
 Espora,Spore,Planta,Planta,Estado,—,,100,Duerme al rival,Parasect,
 Explosión,Explosion,Normal,Incoloro,Físico,250,5,100,El usuario se debilita,Golem,
-Fortaleza,Harden,Normal,Incoloro,Estado,—,,—,Defensa propia +1,"Metapod, Kakuna",
+Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
 Garra Metal,Metal Claw,Acero,Sin asignar,Físico,50,2,95,10 %: Ataque propio +1,Kingler,
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,3,100,Cura la mitad del daño hecho,Venusaur,
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",
@@ -102,7 +102,7 @@ Polución,Smog,Veneno,Oscuridad,Especial,30,1,70,40 %: envenena,Koffing,
 Polvo Veneno,Poison Powder,Veneno,Oscuridad,Estado,—,,75,Envenena,"Oddish, Weepinbell",
 Protección,Protect,Normal,Incoloro,Estado,—,,—,Bloquea los ataques este turno; falla más si se repite,Blastoise,
 Psíquico,Psychic,Psíquico,Psíquico,Especial,90,3,100,10 %: Def. Especial rival −1,Alakazam,
-Pulimento,Rock Polish,Roca,Lucha,Estado,—,0,—,Velocidad propia +2,Geodude,
+Pulimento,Rock Polish,Roca,Lucha,Estado,—,0,—,Velocidad propia +2,Geodude,En Incursiones: recupera 2 energías.
 Puya Nociva,Poison Jab,Veneno,Oscuridad,Físico,80,3,100,30 %: envenena,Arbok,
 Puño Cometa,Comet Punch,Normal,Incoloro,Físico,18,2,85,Golpea de 2 a 5 veces,Kangaskhan,
 Puño Dinámico,Dynamic Punch,Lucha,Lucha,Físico,100,4,50,Confunde,Machamp,
@@ -114,12 +114,12 @@ Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,
 Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,,100,Confunde,"Vulpix, Starmie",
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,4,100,Carga un turno y ataca en el siguiente,Venusaur,
-Refugio,Withdraw,Agua,Agua,Estado,—,,—,Defensa propia +1,"Wartortle, Shellder",
+Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
 Remolino,Whirlwind,Normal,Incoloro,Estado,—,,—,Obliga a cambiar al rival,Pidgeotto,
 Rencor,Spite,Fantasma,Oscuridad,Estado,—,,100,Quita PP al último movimiento del rival,Haunter,
 Repetición,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap).
-Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",
-Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,
+Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
+Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,2,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño. No recupera energía. Falta decidir si conserva la bajada de defensa.
 Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,
 Rugido,Roar,Normal,Incoloro,Estado,—,,—,Obliga a cambiar al rival,Growlithe,
 Salmuera,Brine,Agua,Agua,Especial,65,2,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,
