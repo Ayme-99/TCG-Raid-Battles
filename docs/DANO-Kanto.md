@@ -18,6 +18,20 @@ El coste de energía es propio de cada ataque y no entra en la fórmula. La prec
 
 Debilidad (×2), resistencia (−30) y PS (escala de 400): ver `RESISTENCIAS-Kanto.md` y `CARTAS-Kanto-tipos-PS.csv`.
 
+## Coste de energía
+
+Columna «Coste» de `ATAQUES-Kanto.csv`. Los ataques de daño cuestan **1 como mínimo**, según la potencia (contando todos los golpes):
+
+| Coste | Potencia |
+|---|---|
+| 1 | hasta 45 |
+| 2 | 50–65 |
+| 3 | 70–90 |
+| 4 | 95–120 |
+| 5 | 130 o más |
+
+**Coste 0** solo para los movimientos que suben la velocidad, que aquí recuperan energía (Agilidad, Pulimento). Excepciones: Bola Voltio 2, Bomba Sónica 1. Los efectos pueden mover un ataque un escalón (sin aplicar todavía).
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -27,7 +41,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de energía de cada ataque.
+1. Coste de los ataques de estado, excepciones por efecto, cuánta energía recuperan Agilidad y Pulimento, y qué pasa con Danza Aleteo y Rompecoraza (suben velocidad y más cosas).
 2. Adaptar los efectos al juego de cartas. Los movimientos que suben o bajan estadísticas se acumulan hasta 4 veces sobre el Pokémon Activo; falta fijar cuánto vale cada nivel.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Lodo Tóxico: nombre propio de la carta, sin equivalente en el juego.
