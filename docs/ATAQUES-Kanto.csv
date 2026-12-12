@@ -38,7 +38,7 @@ Cuchillada,Slash,Normal,Incoloro,Físico,70,3,100,Crítico más probable,"Chariz
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
 Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Farfetch’d, Scyther",En Incursiones: +20 de daño.
 Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,
-Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,,100,Ataque rival −2,Pidgeotto,
+Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,2,100,Ataque rival −2,Pidgeotto,En Incursiones: el Defensor hace 20 menos.
 Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,
 Deslumbrar,Glare,Normal,Incoloro,Estado,—,2,100,Paraliza,Arbok,"En Incursiones: con moneda, Paralizado 2 turnos."
@@ -57,7 +57,7 @@ Garra Metal,Metal Claw,Acero,Sin asignar,Físico,50,2,95,10 %: Ataque propio +1,
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,3,100,Cura la mitad del daño hecho,Venusaur,
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",
-Gruñido,Growl,Normal,Incoloro,Estado,—,,100,Ataque rival −1,"Bulbasaur, Charmander",
+Gruñido,Growl,Normal,Incoloro,Estado,—,1,100,Ataque rival −1,"Bulbasaur, Charmander",En Incursiones: el Defensor hace 10 menos.
 Hidrobomba,Hydro Pump,Agua,Agua,Especial,110,4,80,—,Blastoise,
 Hidropulso,Water Pulse,Agua,Agua,Especial,60,2,100,20 %: confunde,"Wartortle, Psyduck, Golduck, Slowpoke",
 Hipercolmillo,Hyper Fang,Normal,Incoloro,Físico,80,3,90,10 %: retroceso,Rattata,
@@ -75,14 +75,14 @@ Lanzarrocas,Rock Throw,Roca,Lucha,Físico,50,2,90,—,Geodude,
 Lenguetazo,Lick,Fantasma,Oscuridad,Físico,30,1,100,—,"Shellder, Gastly, Lickitung",
 Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenenado asegurado. Nombre propio de la carta, sin equivalente en el juego."
 Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,
-Látigo,Tail Whip,Normal,Incoloro,Estado,—,,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",
+Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
 Machada,Hammer Arm,Lucha,Lucha,Físico,100,4,90,Velocidad propia −1,Rhydon,
 Megaagotar,Mega Drain,Planta,Planta,Especial,40,1,100,Cura la mitad del daño hecho,Vileplume,
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
 Mordisco,Bite,Siniestro,Oscuridad,Físico,60,2,100,30 %: retroceso,"Ekans, Zubat, Growlithe",
-Onda Anómala,Eerie Impulse,Eléctrico,Rayo,Estado,—,,100,At. Esp. rival −2,Voltorb,
+Onda Anómala,Eerie Impulse,Eléctrico,Rayo,Estado,—,2,100,At. Esp. rival −2,Voltorb,En Incursiones: el Defensor hace 20 menos.
 Onda Trueno,Thunder Wave,Eléctrico,Rayo,Estado,—,2,90,Paraliza,Raichu,"En Incursiones: con moneda, Paralizado 2 turnos."
 Onda Ígnea,Heat Wave,Fuego,Fuego,Especial,95,4,90,10 %: quema,Charizard,
 Pantalla Luz,Light Screen,Psíquico,Psíquico,Estado,—,,—,Reduce a la mitad el daño especial 5 turnos,Electrode,

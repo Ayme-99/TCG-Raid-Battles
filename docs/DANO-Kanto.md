@@ -40,18 +40,6 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 - Coste 2: Danza Espada, Barrera, Danza Aleteo.
 - Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
 
-## Ataques que causan estados
-
-| Efecto | Con moneda | Sin moneda |
-|---|---|---|
-| Dormido | 1 | 2 |
-| Paralizado (2 turnos) | 2 | 3 |
-| Confundido | 1 | 2 |
-| Envenenado | 1 | 2 |
-| Quemado | 1 | 2 |
-
-Pesadilla: 2 (20 de daño por turno mientras el rival esté dormido). Púas Tóxicas (envenena al que entra en combate): 3. Drenadoras (drena 10 por turno): 1. Son costes de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto. Los daños de los estados no cambian respecto al CORE.
-
 ## Coste de los estados
 
 | Efecto | Con moneda | Asegurado |
@@ -64,6 +52,15 @@ Pesadilla: 2 (20 de daño por turno mientras el rival esté dormido). Púas Tóx
 
 Pesadilla 2 (20 por turno mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
 
+Los costes de estado son de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto.
+
+## Movimientos que bajan estadísticas al rival
+
+Misma regla que las mejoras propias: **1 energía por cada 10 puntos**, con tope de 40.
+
+- Coste 1: Gruñido (el Defensor hace 10 menos) y Látigo (el Defensor recibe 10 más).
+- Coste 2: Danza Pluma y Onda Anómala (el Defensor hace 20 menos).
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -73,7 +70,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado que no causan condiciones (bajan estadísticas, curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
+1. Coste de los ataques de estado que no causan condiciones (bajan velocidad o precisión, curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
