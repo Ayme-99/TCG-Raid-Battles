@@ -460,3 +460,98 @@ Resumen (150 ataques con cifra en carta): diferencia ≤10 en 70, entre 20 y 30 
 | 121 | Starmie | Rapidez | 2 | 50 | E | 60 | 100 | 0.64 | 80 | +30 | 3 |
 | 122 | Mr. Mime | Doblebofetón | 2 | 20+ | F | 45 | 45 | 0.27 | 30 | +10 | 1 |
 | 123 | Scyther | Cuchillada | 2 | 40+ | F | 70 | 110 | 0.7 | 110 | +70 | 4 |
+
+## 8. PS de los ex y calibración de k (provisional)
+
+Baremo vigente en el CORE (D-20, por confirmar): Básico ex y Fase 1 ex 200–260 PS, con ataques de 30–60 (coste 1), 80–110 (2), 130–160 (3) y 180–200 (4); Fase 2 ex 270–340 PS, con 40–60, 90–120, 150–190 y 220–300.
+
+**PS de los ex con la misma suma (PS + Defensa + Def. Esp.):** `PS ex = 200 + (suma − 80) / 280 × 140`, es decir, el rango 30–160 de las cartas normales pasa a 200–340. Resultado con las 84 especies: Básico ex mediana 274 (baremo 200–260), Fase 1 ex 274 (baremo 200–260) y Fase 2 ex 281 (baremo 270–340). El mapeo único no separa las etapas: los Básico y Fase 1 ex se pasan del baremo y los Fase 2 ex se quedan abajo.
+
+**Calibración de k.** Con las cartas actuales, la k que reproduce su daño tiene mediana 1,56 (coste 1: 1,57; coste 2: 1,42; coste 3: 1,78). Con k = 1,6, Mewtwo con Psíquico da 144, dentro de la banda de coste 3 de un ex (130–160), y Charizard con su mejor ataque da unos 100 (hoy: 100). Con k = 2,22 (Mewtwo = 200) Mewtwo llegaría al nivel de coste 4 de un ex. Propuesta: k ≈ 1,6.
+
+| Nº | Pokémon ex | Etapa | Suma | PS ex |
+|---|---|---|---|---|
+| 003 | Venusaur | Fase 2 | 263 | 290 |
+| 006 | Charizard | Fase 2 | 241 | 280 |
+| 009 | Blastoise | Fase 2 | 284 | 300 |
+| 012 | Butterfree | Fase 2 | 190 | 260 |
+| 015 | Beedrill | Fase 2 | 185 | 250 |
+| 018 | Pidgeot | Fase 2 | 228 | 270 |
+| 020 | Raticate | Fase 1 | 185 | 250 |
+| 022 | Fearow | Fase 1 | 191 | 260 |
+| 024 | Arbok | Fase 1 | 208 | 260 |
+| 025 | Pikachu | Básico | 125 | 220 |
+| 026 | Raichu | Fase 1 | 195 | 260 |
+| 028 | Sandslash | Fase 1 | 240 | 280 |
+| 031 | Nidoqueen | Fase 2 | 262 | 290 |
+| 034 | Nidoking | Fase 2 | 233 | 280 |
+| 036 | Clefable | Fase 1 | 258 | 290 |
+| 038 | Ninetales | Fase 1 | 248 | 280 |
+| 040 | Wigglytuff | Fase 1 | 235 | 280 |
+| 042 | Golbat | Fase 1 | 220 | 270 |
+| 045 | Vileplume | Fase 2 | 250 | 280 |
+| 047 | Parasect | Fase 1 | 220 | 270 |
+| 049 | Venomoth | Fase 1 | 205 | 260 |
+| 051 | Dugtrio | Fase 1 | 155 | 240 |
+| 052 | Meowth | Básico | 115 | 220 |
+| 053 | Persian | Fase 1 | 190 | 260 |
+| 054 | Psyduck | Básico | 148 | 230 |
+| 055 | Golduck | Fase 1 | 238 | 280 |
+| 057 | Primeape | Fase 1 | 195 | 260 |
+| 059 | Arcanine | Fase 1 | 250 | 280 |
+| 062 | Poliwrath | Fase 2 | 275 | 300 |
+| 065 | Alakazam | Fase 2 | 195 | 260 |
+| 068 | Machamp | Fase 2 | 255 | 290 |
+| 071 | Victreebel | Fase 2 | 215 | 270 |
+| 073 | Tentacruel | Fase 1 | 265 | 290 |
+| 076 | Golem | Fase 2 | 275 | 300 |
+| 078 | Rapidash | Fase 1 | 215 | 270 |
+| 080 | Slowbro | Fase 1 | 285 | 300 |
+| 082 | Magneton | Fase 1 | 215 | 270 |
+| 083 | Farfetch’d | Básico | 169 | 240 |
+| 085 | Dodrio | Fase 1 | 190 | 260 |
+| 087 | Dewgong | Fase 1 | 265 | 290 |
+| 089 | Muk | Fase 1 | 280 | 300 |
+| 091 | Cloyster | Fase 1 | 275 | 300 |
+| 094 | Gengar | Fase 2 | 195 | 260 |
+| 095 | Onix | Básico | 240 | 280 |
+| 097 | Hypno | Fase 1 | 270 | 300 |
+| 099 | Kingler | Fase 1 | 220 | 270 |
+| 101 | Electrode | Fase 1 | 210 | 260 |
+| 103 | Exeggutor | Fase 1 | 255 | 290 |
+| 105 | Marowak | Fase 1 | 250 | 280 |
+| 106 | Hitmonlee | Básico | 213 | 270 |
+| 107 | Hitmonchan | Básico | 239 | 280 |
+| 108 | Lickitung | Básico | 240 | 280 |
+| 110 | Weezing | Fase 1 | 255 | 290 |
+| 112 | Rhydon | Fase 1 | 270 | 300 |
+| 113 | Chansey | Básico | 360 | 340 |
+| 114 | Tangela | Básico | 220 | 270 |
+| 115 | Kangaskhan | Básico | 265 | 290 |
+| 117 | Seadra | Fase 1 | 195 | 260 |
+| 119 | Seaking | Fase 1 | 225 | 270 |
+| 121 | Starmie | Fase 1 | 230 | 280 |
+| 122 | Mr. Mime | Básico | 225 | 270 |
+| 123 | Scyther | Básico | 205 | 260 |
+| 124 | Jynx | Fase 1 | 195 | 260 |
+| 125 | Electabuzz | Fase 1 | 207 | 260 |
+| 126 | Magmar | Fase 1 | 207 | 260 |
+| 127 | Pinsir | Básico | 235 | 280 |
+| 128 | Tauros | Básico | 240 | 280 |
+| 130 | Gyarados | Fase 2 | 274 | 300 |
+| 131 | Lapras | Básico | 305 | 310 |
+| 132 | Ditto | Básico | 144 | 230 |
+| 133 | Eevee | Básico | 170 | 240 |
+| 134 | Vaporeon | Fase 1 | 285 | 300 |
+| 135 | Jolteon | Fase 1 | 220 | 270 |
+| 136 | Flareon | Fase 1 | 235 | 280 |
+| 137 | Porygon | Básico | 210 | 260 |
+| 139 | Omastar | Fase 2 | 265 | 290 |
+| 141 | Kabutops | Fase 2 | 235 | 280 |
+| 142 | Aerodactyl | Básico | 220 | 270 |
+| 143 | Snorlax | Básico | 335 | 330 |
+| 144 | Articuno | Básico | 315 | 320 |
+| 145 | Zapdos | Básico | 265 | 290 |
+| 146 | Moltres | Básico | 265 | 290 |
+| 149 | Dragonite | Fase 2 | 286 | 300 |
+| 150 | Mewtwo | Básico | 286 | 300 |
