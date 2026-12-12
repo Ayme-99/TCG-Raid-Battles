@@ -112,6 +112,12 @@ Según la probabilidad del juego:
 - 30–40 % (Chispa, Bomba Lodo, Puya Nociva, Picotazo Veneno, Polución): moneda, con cara aplica el estado; +1 energía.
 - 100 % con poca precisión (Infierno, Puño Dinámico): moneda, con cara daño y estado, con cruz falla; mismo coste.
 
+## Resto de ataques de daño con efecto
+
+- Solo daño, mismo coste: retroceso, críticos, los que no fallan, bajadas de estadísticas del 10–20 %, Persecución, Tornado, Velocidad Extrema y Día de Pago.
+- +1 energía: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
+- Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -121,7 +127,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Excepciones de coste por efecto en ataques de daño.
+1. Excepciones de coste por efecto en ataques de daño: definidas; falta simularlas.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
 4. Ataques de las cartas ex.
