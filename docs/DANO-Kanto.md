@@ -100,6 +100,10 @@ Bajan 1 energía respecto a su baremo (2 si el Pokémon se debilita).
 | Machada | El usuario pierde 1 energía después | 3 |
 | Sumisión | El usuario recibe 30 | 2 |
 
+## Ataques de daño que curan
+
+Curan la mitad del daño hecho y suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado, Chupavidas y Puño Drenaje 4.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.

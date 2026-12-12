@@ -1,5 +1,5 @@
 Ataque,Movimiento (inglés),Tipo en el juego,Tipo en Incursiones,Categoría,Potencia USUM,Coste,Precisión,Efecto,Cartas que lo usan,Notas
-Absorber,Absorb,Planta,Planta,Especial,20,1,100,Cura la mitad del daño hecho,"Oddish, Paras",
+Absorber,Absorb,Planta,Planta,Especial,20,2,100,Cura la mitad del daño hecho,"Oddish, Paras",En Incursiones: cura la mitad del daño hecho.
 Acua Aro,Aqua Ring,Agua,Agua,Estado,—,2,—,Cura 1/16 de los PS en cada turno,"Seel, Seaking",En Incursiones: cura 20 PS por turno mientras siga activo.
 Acua Cola,Aqua Tail,Agua,Agua,Físico,90,3,90,—,"Golduck, Dewgong",
 Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
@@ -29,7 +29,7 @@ Cara Susto,Scary Face,Normal,Incoloro,Estado,—,2,100,Velocidad rival −2,Rati
 Cargatóxica,Venoshock,Veneno,Oscuridad,Especial,65,2,100,Doble potencia contra un rival envenenado,"Nidorina, Nidoqueen",
 Carámbano,Icicle Spear,Hielo,Agua,Físico,25,3,100,Golpea de 2 a 5 veces,Cloyster,
 Chispa,Spark,Eléctrico,Rayo,Físico,65,2,100,30 %: paraliza,Magneton,
-Chupavidas,Leech Life,Bicho,Planta,Físico,80,3,100,Cura la mitad del daño hecho,"Golbat, Parasect",
+Chupavidas,Leech Life,Bicho,Planta,Físico,80,4,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura la mitad del daño hecho.
 Ciclón,Twister,Dragón,Dragón,Especial,40,1,100,20 %: retroceso,Seadra,
 Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",
 Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Weepinbell, Tentacool, Tangela",
@@ -54,7 +54,7 @@ Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursio
 Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: el usuario se debilita.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
 Garra Metal,Metal Claw,Acero,Sin asignar,Físico,50,2,95,10 %: Ataque propio +1,Kingler,
-Gigadrenado,Giga Drain,Planta,Planta,Especial,75,3,100,Cura la mitad del daño hecho,Venusaur,
+Gigadrenado,Giga Drain,Planta,Planta,Especial,75,4,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura la mitad del daño hecho.
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",
 Gruñido,Growl,Normal,Incoloro,Estado,—,1,100,Ataque rival −1,"Bulbasaur, Charmander",En Incursiones: el Defensor hace 10 menos.
@@ -78,7 +78,7 @@ Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,3,—,Cura la mitad de los PS m�
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
 Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.
-Megaagotar,Mega Drain,Planta,Planta,Especial,40,1,100,Cura la mitad del daño hecho,Vileplume,
+Megaagotar,Mega Drain,Planta,Planta,Especial,40,2,100,Cura la mitad del daño hecho,Vileplume,En Incursiones: cura la mitad del daño hecho.
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
 Mordisco,Bite,Siniestro,Oscuridad,Físico,60,2,100,30 %: retroceso,"Ekans, Zubat, Growlithe",
@@ -106,7 +106,7 @@ Pulimento,Rock Polish,Roca,Lucha,Estado,—,0,—,Velocidad propia +2,Geodude,En
 Puya Nociva,Poison Jab,Veneno,Oscuridad,Físico,80,3,100,30 %: envenena,Arbok,
 Puño Cometa,Comet Punch,Normal,Incoloro,Físico,18,2,85,Golpea de 2 a 5 veces,Kangaskhan,
 Puño Dinámico,Dynamic Punch,Lucha,Lucha,Físico,100,4,50,Confunde,Machamp,
-Puño Drenaje,Drain Punch,Lucha,Lucha,Físico,75,3,100,Cura la mitad del daño hecho,Hitmonchan,
+Puño Drenaje,Drain Punch,Lucha,Lucha,Físico,75,4,100,Cura la mitad del daño hecho,Hitmonchan,En Incursiones: cura la mitad del daño hecho.
 Puño Sombra,Shadow Punch,Fantasma,Oscuridad,Físico,60,2,—,No falla,Haunter,
 Púas Tóxicas,Toxic Spikes,Veneno,Oscuridad,Estado,—,3,—,Envenena a los rivales que entren,Nidorina,En Incursiones: envenena al rival que entra en combate.
 Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,
