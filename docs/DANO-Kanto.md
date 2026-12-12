@@ -11,6 +11,8 @@ Documento vigente del daño de las cartas normales (001–123). Decisiones de Ay
 - **Golpes:** 2 en Doble Ataque, Doble Golpe, Doble Patada y Huesomerang; 3 (media de 2 a 5) en Ataque Furia, Bombardeo, Doblebofetón, Carámbano y Puño Cometa; 1 en el resto.
 - **Ataques de estado:** 0 de daño, solo efecto.
 - **Daño fijo:** Bomba Sónica hace 30 (Magnemite y Voltorb). En el juego son 20 PS; se propuso además no aplicarle debilidad ni resistencia (por confirmar).
+- **Bola Voltio:** potencia base 40 (90 de daño en Electrode); sube cuanto mayor sea la retirada del rival frente a la del usuario.
+- **Canto Helado:** solo daño (potencia 40). No hay prioridad de turnos.
 
 El coste de energía es propio de cada ataque y no entra en la fórmula. La precisión, los turnos de carga y las desventajas del usuario tampoco.
 
@@ -28,10 +30,9 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 1. Coste de energía de cada ataque.
 2. Adaptar los efectos al juego de cartas. Los movimientos que suben o bajan estadísticas se acumulan hasta 4 veces sobre el Pokémon Activo; falta fijar cuánto vale cada nivel.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
-4. Bola Voltio: potencia variable, ahora sale con 0.
+4. Bola Voltio: falta fijar cuánto sube por cada punto de diferencia de retirada.
 5. Lodo Tóxico: nombre propio de la carta, sin equivalente en el juego.
-6. Canto Helado: calculado como Ice Shard (40). El balance anterior lo asociaba a Viento Hielo (55).
-7. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
-8. Ataques de las cartas ex.
-9. Simulaciones de combate.
-10. Actualizar las cartas publicadas y el CORE.
+6. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
+7. Ataques de las cartas ex.
+8. Simulaciones de combate.
+9. Actualizar las cartas publicadas y el CORE.

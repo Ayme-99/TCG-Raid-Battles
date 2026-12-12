@@ -13,7 +13,7 @@ Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,100,El usuario se deb
 Barrera,Barrier,Psíquico,Psíquico,Estado,—,—,Defensa propia +2,Mr. Mime,
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,100,Precisión rival −1,"Diglett, Grimer, Muk",
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,100,20 %: Def. Especial rival −1,Gengar,
-Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,—,100,Potencia variable: más cuanto más rápido es el usuario frente al rival,Electrode,
+Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,100,Más daño cuanto mayor sea la retirada del rival frente a la del usuario (base 40),Electrode,
 Bomba Huevo,Egg Bomb,Normal,Incoloro,Físico,100,75,—,Exeggutor,
 Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,100,30 %: envenena,"Victreebel, Muk, Weezing",
 Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,90,Daño fijo de 20 PS,"Magnemite, Voltorb",
@@ -24,7 +24,7 @@ Bucle Arena,Sand Tomb,Tierra,Lucha,Físico,35,85,Atrapa y daña varios turnos,"S
 Burbuja,Bubble,Agua,Agua,Especial,40,100,10 %: Velocidad rival −1,"Squirtle, Poliwag",
 Cabezazo Zen,Zen Headbutt,Psíquico,Psíquico,Físico,80,90,20 %: retroceso del rival (pierde el turno),Slowbro,
 Canto,Sing,Normal,Incoloro,Estado,—,55,Duerme al rival,Jigglypuff,
-Canto Helado,Ice Shard,Hielo,Agua,Físico,40,100,Actúa antes (prioridad),"Seel, Dewgong","BALANCE §6 lo asocia a Icy Wind (Viento Hielo, 55, Especial), pero por nombre es Ice Shard. Por decidir."
+Canto Helado,Ice Shard,Hielo,Agua,Físico,40,100,—,"Seel, Dewgong",En Incursiones solo hace daño: no hay prioridad de turnos.
 Cara Susto,Scary Face,Normal,Incoloro,Estado,—,100,Velocidad rival −2,Raticate,
 Cargatóxica,Venoshock,Veneno,Oscuridad,Especial,65,100,Doble potencia contra un rival envenenado,"Nidorina, Nidoqueen",
 Carámbano,Icicle Spear,Hielo,Agua,Físico,25,100,Golpea de 2 a 5 veces,Cloyster,

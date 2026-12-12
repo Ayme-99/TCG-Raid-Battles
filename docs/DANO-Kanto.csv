@@ -180,7 +180,7 @@ Nº,Carta,Ataque,Ofensiva,Golpes,Potencia,Daño,Manual
 100,Voltorb,Onda Anómala,85,1,—,0,
 100,Voltorb,Bomba Sónica,85,1,—,30,sí
 101,Electrode,Pantalla Luz,130,1,—,0,
-101,Electrode,Bola Voltio,130,1,—,0,
+101,Electrode,Bola Voltio,130,1,40,90,
 102,Exeggcute,Bombardeo,100,3,15,80,
 103,Exeggutor,Pisotón,220,1,65,140,
 103,Exeggutor,Bomba Huevo,220,1,100,180,
