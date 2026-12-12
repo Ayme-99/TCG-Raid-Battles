@@ -52,6 +52,18 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 
 Pesadilla: 2 (20 de daño por turno mientras el rival esté dormido). Púas Tóxicas (envenena al que entra en combate): 3. Drenadoras (drena 10 por turno): 1. Son costes de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto. Los daños de los estados no cambian respecto al CORE.
 
+## Coste de los estados
+
+| Efecto | Con moneda | Asegurado |
+|---|---|---|
+| Dormido | 1 | 2 |
+| Paralizado (2 turnos) | 2 | 3 |
+| Confundido | 1 | 2 |
+| Envenenado | 1 | 2 |
+| Quemado | 1 | 2 |
+
+Pesadilla 2 (20 por turno mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -64,8 +76,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 1. Coste de los ataques de estado que no causan condiciones (bajan estadísticas, curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
-4. Lodo Tóxico: nombre propio de la carta, sin equivalente en el juego.
-5. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
-6. Ataques de las cartas ex.
-7. Simulaciones de combate.
-8. Actualizar las cartas publicadas y el CORE.
+4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
+5. Ataques de las cartas ex.
+6. Simulaciones de combate.
+7. Actualizar las cartas publicadas y el CORE.
