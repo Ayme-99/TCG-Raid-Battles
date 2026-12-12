@@ -50,7 +50,7 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 | Envenenado | 1 | 2 |
 | Quemado | 1 | 2 |
 
-Pesadilla: 2 (20 de daño por turno mientras el rival esté dormido). Púas Tóxicas (envenena al que entra en combate): 3. Drenadoras (drena 10 por turno): 1. Son costes de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto.
+Pesadilla: 2 (20 de daño por turno mientras el rival esté dormido). Púas Tóxicas (envenena al que entra en combate): 3. Drenadoras (drena 10 por turno): 1. Son costes de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto. Los daños de los estados no cambian respecto al CORE.
 
 ## Tablas
 
