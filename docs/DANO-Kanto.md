@@ -82,6 +82,12 @@ Cantidades fijas, no la mitad de los PS máximos.
 - Remolino y Rugido (2): el rival cambia de Pokémon y elige cuál entra.
 - Teletransporte (0): cambia de Pokémon sin pagar retirada. Excepción a la regla de que solo cuesta 0 lo que recupera energía.
 
+## Otros
+
+- Danza Lluvia (2): durante 3 turnos, los ataques de Agua hacen 20 más y los de Fuego 20 menos, en ambos equipos.
+- Rencor (1): el rival pierde 1 energía.
+- Trampa Rocas (3): permanente, como Púas Tóxicas; cada rival que entra en combate recibe 30 de daño.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -91,7 +97,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado que no causan condiciones (Danza Lluvia, Rencor, Trampa Rocas) y excepciones por efecto en ataques de daño.
+1. Excepciones de coste por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.

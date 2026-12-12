@@ -37,7 +37,7 @@ Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhy
 Cuchillada,Slash,Normal,Incoloro,Físico,70,3,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
 Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Farfetch’d, Scyther",En Incursiones: +20 de daño.
-Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,
+Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
 Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,2,100,Ataque rival −2,Pidgeotto,En Incursiones: el Defensor hace 20 menos.
 Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,
@@ -116,7 +116,7 @@ Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, S
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,4,100,Carga un turno y ataca en el siguiente,Venusaur,
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
 Remolino,Whirlwind,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Pidgeotto,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
-Rencor,Spite,Fantasma,Oscuridad,Estado,—,,100,Quita PP al último movimiento del rival,Haunter,
+Rencor,Spite,Fantasma,Oscuridad,Estado,—,1,100,Quita PP al último movimiento del rival,Haunter,En Incursiones: el rival pierde 1 energía.
 Repetición,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap).
 Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
 Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,1,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño y recibe 10 más. No recupera energía.
@@ -132,7 +132,7 @@ Tajo Umbrío,Night Slash,Siniestro,Oscuridad,Físico,70,3,100,Crítico más prob
 Teletransporte,Teleport,Psíquico,Psíquico,Estado,—,0,—,Huye del combate,Abra,En Incursiones: cambias de Pokémon sin pagar retirada.
 Tiro Vital,Vital Throw,Lucha,Lucha,Físico,70,3,—,No falla; actúa en último lugar,Machoke,
 Tornado,Gust,Volador,Incoloro,Especial,40,1,100,Doble potencia contra un rival volando,Pidgey,
-Trampa Rocas,Stealth Rock,Roca,Lucha,Estado,—,,—,Daña a los rivales que entren,Graveler,
+Trampa Rocas,Stealth Rock,Roca,Lucha,Estado,—,3,—,Daña a los rivales que entren,Graveler,En Incursiones: cada rival que entra en combate recibe 30 de daño.
 Triataque,Tri Attack,Normal,Incoloro,Especial,80,3,100,"20 %: quema, parálisis o congelación","Dugtrio, Magneton, Dodrio",
 Tumba Rocas,Rock Tomb,Roca,Lucha,Físico,60,2,95,Velocidad rival −1,Onix,
 Vasta Guardia,Wide Guard,Roca,Lucha,Estado,—,3,—,Protege al equipo de ataques múltiples,Kingler,"En Incursiones: anula el próximo ataque del rival, sobre el Activo y la Banca. No se puede usar dos turnos seguidos."
