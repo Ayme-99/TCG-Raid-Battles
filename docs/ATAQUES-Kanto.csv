@@ -6,7 +6,7 @@ Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
 Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,En Incursiones: recupera 2 energías.
 Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,3,—,Cura la mitad de los PS máximos,Chansey,En Incursiones: cura 100 PS.
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
-Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",
+Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",En Incursiones: solo hace daño.
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se debilita,Graveler,En Incursiones: el usuario se debilita.
@@ -15,7 +15,7 @@ Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Dig
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,
 Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,2,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 2.",Electrode,
 Bomba Huevo,Egg Bomb,Normal,Incoloro,Físico,100,4,75,—,Exeggutor,
-Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,3,100,30 %: envenena,"Victreebel, Muk, Weezing",
+Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,4,100,30 %: envenena,"Victreebel, Muk, Weezing","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,1,90,Daño fijo de 20 PS,"Magnemite, Voltorb",
 Bombardeo,Barrage,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,Exeggcute,
 Bostezo,Yawn,Normal,Incoloro,Estado,—,1,—,El rival se duerme al final del turno siguiente,Slowbro,"En Incursiones: con moneda, Dormido."
@@ -28,10 +28,10 @@ Canto Helado,Ice Shard,Hielo,Agua,Físico,40,1,100,—,"Seel, Dewgong",En Incurs
 Cara Susto,Scary Face,Normal,Incoloro,Estado,—,2,100,Velocidad rival −2,Raticate,En Incursiones: el rival pierde 2 energías.
 Cargatóxica,Venoshock,Veneno,Oscuridad,Especial,65,2,100,Doble potencia contra un rival envenenado,"Nidorina, Nidoqueen",
 Carámbano,Icicle Spear,Hielo,Agua,Físico,25,3,100,Golpea de 2 a 5 veces,Cloyster,
-Chispa,Spark,Eléctrico,Rayo,Físico,65,2,100,30 %: paraliza,Magneton,
+Chispa,Spark,Eléctrico,Rayo,Físico,65,3,100,30 %: paraliza,Magneton,"En Incursiones: moneda; con cara, el Defensor queda Paralizado 2 turnos."
 Chupavidas,Leech Life,Bicho,Planta,Físico,80,4,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura la mitad del daño hecho.
 Ciclón,Twister,Dragón,Dragón,Especial,40,1,100,20 %: retroceso,Seadra,
-Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",
+Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",En Incursiones: solo hace daño.
 Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Weepinbell, Tentacool, Tangela",
 Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhydon, Seaking",
 Cuchillada,Slash,Normal,Incoloro,Físico,70,3,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",
@@ -44,7 +44,7 @@ Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su pot
 Deslumbrar,Glare,Normal,Incoloro,Estado,—,2,100,Paraliza,Arbok,"En Incursiones: con moneda, Paralizado 2 turnos."
 Destructor,Pound,Normal,Incoloro,Físico,40,1,100,—,Drowzee,
 Disparo Demora,String Shot,Bicho,Planta,Estado,—,2,95,Velocidad rival −2,Caterpie,En Incursiones: el rival pierde 2 energías.
-Doble Ataque,Twineedle,Bicho,Planta,Físico,25,2,100,Golpea 2 veces; 20 %: envenena,Beedrill,
+Doble Ataque,Twineedle,Bicho,Planta,Físico,25,2,100,Golpea 2 veces; 20 %: envenena,Beedrill,En Incursiones: solo hace daño.
 Doble Golpe,Double Hit,Normal,Incoloro,Físico,35,3,90,Golpea 2 veces,"Doduo, Weezing",
 Doble Patada,Double Kick,Lucha,Lucha,Físico,30,2,100,Golpea 2 veces,Nidoran ♀,
 Doblebofetón,Double Slap,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Clefairy, Jigglypuff, Wigglytuff, Chansey, Mr. Mime",
@@ -59,18 +59,18 @@ Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",
 Gruñido,Growl,Normal,Incoloro,Estado,—,1,100,Ataque rival −1,"Bulbasaur, Charmander",En Incursiones: el Defensor hace 10 menos.
 Hidrobomba,Hydro Pump,Agua,Agua,Especial,110,4,80,—,Blastoise,
-Hidropulso,Water Pulse,Agua,Agua,Especial,60,2,100,20 %: confunde,"Wartortle, Psyduck, Golduck, Slowpoke",
+Hidropulso,Water Pulse,Agua,Agua,Especial,60,2,100,20 %: confunde,"Wartortle, Psyduck, Golduck, Slowpoke",En Incursiones: solo hace daño.
 Hipercolmillo,Hyper Fang,Normal,Incoloro,Físico,80,3,90,10 %: retroceso,Rattata,
 Hipervoz,Hyper Voice,Normal,Incoloro,Especial,90,3,100,—,Wigglytuff,
 Hipnosis,Hypnosis,Psíquico,Psíquico,Estado,—,1,60,Duerme al rival,"Poliwag, Drowzee, Hypno","En Incursiones: con moneda, Dormido."
 Hoja Afilada,Razor Leaf,Planta,Planta,Físico,55,2,95,Crítico más probable,Ivysaur,
 Hueso Palo,Bone Club,Tierra,Lucha,Físico,65,2,85,10 %: retroceso,"Cubone, Marowak",
 Huesomerang,Bonemerang,Tierra,Lucha,Físico,50,4,90,Golpea 2 veces,Marowak,
-Impactrueno,Thunder Shock,Eléctrico,Rayo,Especial,40,1,100,10 %: paraliza,Pikachu,
-Infierno,Inferno,Fuego,Fuego,Especial,100,4,50,Quema,Rapidash,
+Impactrueno,Thunder Shock,Eléctrico,Rayo,Especial,40,1,100,10 %: paraliza,Pikachu,En Incursiones: solo hace daño.
+Infierno,Inferno,Fuego,Fuego,Especial,100,4,50,Quema,Rapidash,"En Incursiones: moneda; con cara hace daño y el Defensor queda Quemado, con cruz falla."
 Infortunio,Hex,Fantasma,Oscuridad,Especial,65,2,100,Doble potencia si el rival tiene un estado,Tentacruel,
 Kinético,Kinesis,Psíquico,Psíquico,Estado,—,2,80,Precisión rival −1,Kadabra,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
-Lanzallamas,Flamethrower,Fuego,Fuego,Especial,90,3,100,10 %: quema,"Charmeleon, Ninetales, Arcanine",
+Lanzallamas,Flamethrower,Fuego,Fuego,Especial,90,3,100,10 %: quema,"Charmeleon, Ninetales, Arcanine",En Incursiones: solo hace daño.
 Lanzarrocas,Rock Throw,Roca,Lucha,Físico,50,2,90,—,Geodude,
 Lenguetazo,Lick,Fantasma,Oscuridad,Físico,30,1,100,—,"Shellder, Gastly, Lickitung",
 Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenenado asegurado. Nombre propio de la carta, sin equivalente en el juego."
@@ -84,7 +84,7 @@ Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
 Mordisco,Bite,Siniestro,Oscuridad,Físico,60,2,100,30 %: retroceso,"Ekans, Zubat, Growlithe",
 Onda Anómala,Eerie Impulse,Eléctrico,Rayo,Estado,—,2,100,At. Esp. rival −2,Voltorb,En Incursiones: el Defensor hace 20 menos.
 Onda Trueno,Thunder Wave,Eléctrico,Rayo,Estado,—,2,90,Paraliza,Raichu,"En Incursiones: con moneda, Paralizado 2 turnos."
-Onda Ígnea,Heat Wave,Fuego,Fuego,Especial,95,4,90,10 %: quema,Charizard,
+Onda Ígnea,Heat Wave,Fuego,Fuego,Especial,95,4,90,10 %: quema,Charizard,En Incursiones: solo hace daño.
 Pantalla Luz,Light Screen,Psíquico,Psíquico,Estado,—,3,—,Reduce a la mitad el daño especial 5 turnos,Electrode,En Incursiones: todo tu equipo recibe 20 menos durante 3 turnos.
 Pantallahumo,Smokescreen,Normal,Incoloro,Estado,—,2,100,Precisión rival −1,"Charmeleon, Horsea","En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Paralizador,Stun Spore,Planta,Planta,Estado,—,2,75,Paraliza,Paras,"En Incursiones: con moneda, Paralizado 2 turnos."
@@ -94,23 +94,23 @@ Persecución,Pursuit,Siniestro,Oscuridad,Físico,40,1,100,Doble potencia si el r
 Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 20 de daño por turno mientras el rival esté Dormido.
 Pico Taladro,Drill Peck,Volador,Incoloro,Físico,80,3,100,—,Fearow,
 Picotazo,Peck,Volador,Incoloro,Físico,35,1,100,—,"Spearow, Doduo, Goldeen",
-Picotazo Veneno,Poison Sting,Veneno,Oscuridad,Físico,15,1,100,30 %: envenena,"Weedle, Kakuna, Nidoran ♂, Nidorino, Tentacool, Tentacruel",
+Picotazo Veneno,Poison Sting,Veneno,Oscuridad,Físico,15,2,100,30 %: envenena,"Weedle, Kakuna, Nidoran ♂, Nidorino, Tentacool, Tentacruel","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Pisotón,Stomp,Normal,Incoloro,Físico,65,2,100,30 %: retroceso,Exeggutor,
 Pistola Agua,Water Gun,Agua,Agua,Especial,40,1,100,—,"Horsea, Staryu",
 Placaje,Tackle,Normal,Incoloro,Físico,40,1,100,—,"Caterpie, Metapod, Venonat",
-Polución,Smog,Veneno,Oscuridad,Especial,30,1,70,40 %: envenena,Koffing,
+Polución,Smog,Veneno,Oscuridad,Especial,30,2,70,40 %: envenena,Koffing,"En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Polvo Veneno,Poison Powder,Veneno,Oscuridad,Estado,—,2,75,Envenena,"Oddish, Weepinbell",En Incursiones: Envenenado asegurado.
 Protección,Protect,Normal,Incoloro,Estado,—,3,—,Bloquea los ataques este turno; falla más si se repite,Blastoise,En Incursiones: anula el próximo ataque del rival sobre el Activo. No se puede usar dos turnos seguidos.
 Psíquico,Psychic,Psíquico,Psíquico,Especial,90,3,100,10 %: Def. Especial rival −1,Alakazam,
 Pulimento,Rock Polish,Roca,Lucha,Estado,—,0,—,Velocidad propia +2,Geodude,En Incursiones: recupera 2 energías.
-Puya Nociva,Poison Jab,Veneno,Oscuridad,Físico,80,3,100,30 %: envenena,Arbok,
+Puya Nociva,Poison Jab,Veneno,Oscuridad,Físico,80,4,100,30 %: envenena,Arbok,"En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Puño Cometa,Comet Punch,Normal,Incoloro,Físico,18,2,85,Golpea de 2 a 5 veces,Kangaskhan,
-Puño Dinámico,Dynamic Punch,Lucha,Lucha,Físico,100,4,50,Confunde,Machamp,
+Puño Dinámico,Dynamic Punch,Lucha,Lucha,Físico,100,4,50,Confunde,Machamp,"En Incursiones: moneda; con cara hace daño y el Defensor queda Confundido, con cruz falla."
 Puño Drenaje,Drain Punch,Lucha,Lucha,Físico,75,4,100,Cura la mitad del daño hecho,Hitmonchan,En Incursiones: cura la mitad del daño hecho.
 Puño Sombra,Shadow Punch,Fantasma,Oscuridad,Físico,60,2,—,No falla,Haunter,
 Púas Tóxicas,Toxic Spikes,Veneno,Oscuridad,Estado,—,3,—,Envenena a los rivales que entren,Nidorina,En Incursiones: envenena al rival que entra en combate.
 Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,
-Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,
+Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,En Incursiones: solo hace daño.
 Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, Starmie","En Incursiones: con moneda, Confundido."
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en el siguiente,Venusaur,En Incursiones: carga un turno y ataca en el siguiente.
@@ -120,7 +120,7 @@ Rencor,Spite,Fantasma,Oscuridad,Estado,—,1,100,Quita PP al último movimiento 
 Repetición,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap).
 Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
 Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,1,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño y recibe 10 más. No recupera energía.
-Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,
+Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,En Incursiones: solo hace daño.
 Rugido,Roar,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Growlithe,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
 Salmuera,Brine,Agua,Agua,Especial,65,2,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,
 Somnífero,Sleep Powder,Planta,Planta,Estado,—,1,75,Duerme al rival,Gloom,"En Incursiones: con moneda, Dormido."
@@ -133,7 +133,7 @@ Teletransporte,Teleport,Psíquico,Psíquico,Estado,—,0,—,Huye del combate,Ab
 Tiro Vital,Vital Throw,Lucha,Lucha,Físico,70,3,—,No falla; actúa en último lugar,Machoke,
 Tornado,Gust,Volador,Incoloro,Especial,40,1,100,Doble potencia contra un rival volando,Pidgey,
 Trampa Rocas,Stealth Rock,Roca,Lucha,Estado,—,3,—,Daña a los rivales que entren,Graveler,En Incursiones: cada rival que entra en combate recibe 30 de daño.
-Triataque,Tri Attack,Normal,Incoloro,Especial,80,3,100,"20 %: quema, parálisis o congelación","Dugtrio, Magneton, Dodrio",
+Triataque,Tri Attack,Normal,Incoloro,Especial,80,3,100,"20 %: quema, parálisis o congelación","Dugtrio, Magneton, Dodrio",En Incursiones: solo hace daño.
 Tumba Rocas,Rock Tomb,Roca,Lucha,Físico,60,2,95,Velocidad rival −1,Onix,
 Vasta Guardia,Wide Guard,Roca,Lucha,Estado,—,3,—,Protege al equipo de ataques múltiples,Kingler,"En Incursiones: anula el próximo ataque del rival, sobre el Activo y la Banca. No se puede usar dos turnos seguidos."
 Velocidad Extrema,Extreme Speed,Normal,Incoloro,Físico,80,3,100,Actúa antes (prioridad),Arcanine,

@@ -104,6 +104,14 @@ Bajan 1 energía respecto a su baremo (2 si el Pokémon se debilita).
 
 Curan la mitad del daño hecho y suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado, Chupavidas y Puño Drenaje 4.
 
+## Ataques de daño que causan estados
+
+Según la probabilidad del juego:
+
+- 10–20 % (Ascuas, Lanzallamas, Onda Ígnea, Rueda Fuego, Impactrueno, Rayo, Confusión, Hidropulso, Doble Ataque, Triataque): solo daño, mismo coste.
+- 30–40 % (Chispa, Bomba Lodo, Puya Nociva, Picotazo Veneno, Polución): moneda, con cara aplica el estado; +1 energía.
+- 100 % con poca precisión (Infierno, Puño Dinámico): moneda, con cara daño y estado, con cruz falla; mismo coste.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
