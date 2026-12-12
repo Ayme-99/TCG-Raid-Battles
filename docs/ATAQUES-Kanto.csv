@@ -115,7 +115,7 @@ Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, Starmie","En Incursiones: con moneda, Confundido."
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en el siguiente,Venusaur,En Incursiones: carga un turno y ataca en el siguiente.
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
-Remolino,Whirlwind,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Pidgeotto,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
+Remolino,Whirlwind,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,—,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
 Rencor,Spite,Fantasma,Oscuridad,Estado,—,1,100,Quita PP al último movimiento del rival,Haunter,En Incursiones: el rival pierde 1 energía.
 Repetición,Wrap,Normal,Incoloro,Físico,15,2,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap). En Incursiones: el rival no puede retirarse en su próximo turno.
 Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
@@ -131,7 +131,7 @@ Tajo Cruzado,Cross Chop,Lucha,Lucha,Físico,100,4,80,Crítico más probable,Prim
 Tajo Umbrío,Night Slash,Siniestro,Oscuridad,Físico,70,3,100,Crítico más probable,Farfetch’d,En Incursiones: solo hace daño.
 Teletransporte,Teleport,Psíquico,Psíquico,Estado,—,0,—,Huye del combate,Abra,En Incursiones: cambias de Pokémon sin pagar retirada.
 Tiro Vital,Vital Throw,Lucha,Lucha,Físico,70,3,—,No falla; actúa en último lugar,Machoke,En Incursiones: solo hace daño.
-Tornado,Gust,Volador,Incoloro,Especial,40,1,100,Doble potencia contra un rival volando,Pidgey,En Incursiones: solo hace daño.
+Tornado,Gust,Volador,Incoloro,Especial,40,1,100,Doble potencia contra un rival volando,"Pidgey, Pidgeotto",En Incursiones: solo hace daño.
 Trampa Rocas,Stealth Rock,Roca,Lucha,Estado,—,3,—,Daña a los rivales que entren,Graveler,En Incursiones: cada rival que entra en combate recibe 30 de daño.
 Triataque,Tri Attack,Normal,Incoloro,Especial,80,3,100,"20 %: quema, parálisis o congelación","Dugtrio, Magneton, Dodrio",En Incursiones: solo hace daño.
 Tumba Rocas,Rock Tomb,Roca,Lucha,Físico,60,3,95,Velocidad rival −1,Onix,En Incursiones: el rival pierde 1 energía.
