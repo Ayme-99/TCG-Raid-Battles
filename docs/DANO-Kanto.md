@@ -74,6 +74,14 @@ Cantidades fijas, no la mitad de los PS máximos.
 - Amortiguador y Luz Lunar: cura 100 PS, coste 3.
 - Acua Aro: cura 20 PS por turno mientras siga activo, coste 2.
 
+## Protección y cambio
+
+- Protección (3): anula el próximo ataque del rival sobre el Activo. No se puede usar dos turnos seguidos.
+- Vasta Guardia (3): como Protección, cubriendo también la Banca.
+- Pantalla Luz (3): todo el equipo recibe 20 menos durante 3 turnos.
+- Remolino y Rugido (2): el rival cambia de Pokémon y elige cuál entra.
+- Teletransporte (0): cambia de Pokémon sin pagar retirada. Excepción a la regla de que solo cuesta 0 lo que recupera energía.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -83,7 +91,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado que no causan condiciones (protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
+1. Coste de los ataques de estado que no causan condiciones (Danza Lluvia, Rencor, Trampa Rocas) y excepciones por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
