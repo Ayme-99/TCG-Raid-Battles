@@ -25,7 +25,7 @@ Burbuja,Bubble,Agua,Agua,Especial,40,1,100,10 %: Velocidad rival −1,"Squirtle,
 Cabezazo Zen,Zen Headbutt,Psíquico,Psíquico,Físico,80,3,90,20 %: retroceso del rival (pierde el turno),Slowbro,
 Canto,Sing,Normal,Incoloro,Estado,—,1,55,Duerme al rival,Jigglypuff,"En Incursiones: con moneda, Dormido."
 Canto Helado,Ice Shard,Hielo,Agua,Físico,40,1,100,—,"Seel, Dewgong",En Incursiones solo hace daño: no hay prioridad de turnos.
-Cara Susto,Scary Face,Normal,Incoloro,Estado,—,,100,Velocidad rival −2,Raticate,
+Cara Susto,Scary Face,Normal,Incoloro,Estado,—,2,100,Velocidad rival −2,Raticate,En Incursiones: el rival pierde 2 energías.
 Cargatóxica,Venoshock,Veneno,Oscuridad,Especial,65,2,100,Doble potencia contra un rival envenenado,"Nidorina, Nidoqueen",
 Carámbano,Icicle Spear,Hielo,Agua,Físico,25,3,100,Golpea de 2 a 5 veces,Cloyster,
 Chispa,Spark,Eléctrico,Rayo,Físico,65,2,100,30 %: paraliza,Magneton,
@@ -43,7 +43,7 @@ Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,
 Deslumbrar,Glare,Normal,Incoloro,Estado,—,2,100,Paraliza,Arbok,"En Incursiones: con moneda, Paralizado 2 turnos."
 Destructor,Pound,Normal,Incoloro,Físico,40,1,100,—,Drowzee,
-Disparo Demora,String Shot,Bicho,Planta,Estado,—,,95,Velocidad rival −2,Caterpie,
+Disparo Demora,String Shot,Bicho,Planta,Estado,—,2,95,Velocidad rival −2,Caterpie,En Incursiones: el rival pierde 2 energías.
 Doble Ataque,Twineedle,Bicho,Planta,Físico,25,2,100,Golpea 2 veces; 20 %: envenena,Beedrill,
 Doble Golpe,Double Hit,Normal,Incoloro,Físico,35,3,90,Golpea 2 veces,"Doduo, Weezing",
 Doble Patada,Double Kick,Lucha,Lucha,Físico,30,2,100,Golpea 2 veces,Nidoran ♀,
