@@ -7,7 +7,7 @@ Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio
 Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,,—,Cura la mitad de los PS máximos,Chansey,
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
 Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",
-Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,,100,Precisión rival −1,Pidgey,
+Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,5,100,El usuario se debilita,Graveler,
 Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos.
@@ -69,7 +69,7 @@ Huesomerang,Bonemerang,Tierra,Lucha,Físico,50,4,90,Golpea 2 veces,Marowak,
 Impactrueno,Thunder Shock,Eléctrico,Rayo,Especial,40,1,100,10 %: paraliza,Pikachu,
 Infierno,Inferno,Fuego,Fuego,Especial,100,4,50,Quema,Rapidash,
 Infortunio,Hex,Fantasma,Oscuridad,Especial,65,2,100,Doble potencia si el rival tiene un estado,Tentacruel,
-Kinético,Kinesis,Psíquico,Psíquico,Estado,—,,80,Precisión rival −1,Kadabra,
+Kinético,Kinesis,Psíquico,Psíquico,Estado,—,2,80,Precisión rival −1,Kadabra,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Lanzallamas,Flamethrower,Fuego,Fuego,Especial,90,3,100,10 %: quema,"Charmeleon, Ninetales, Arcanine",
 Lanzarrocas,Rock Throw,Roca,Lucha,Físico,50,2,90,—,Geodude,
 Lenguetazo,Lick,Fantasma,Oscuridad,Físico,30,1,100,—,"Shellder, Gastly, Lickitung",
@@ -86,7 +86,7 @@ Onda Anómala,Eerie Impulse,Eléctrico,Rayo,Estado,—,2,100,At. Esp. rival −2
 Onda Trueno,Thunder Wave,Eléctrico,Rayo,Estado,—,2,90,Paraliza,Raichu,"En Incursiones: con moneda, Paralizado 2 turnos."
 Onda Ígnea,Heat Wave,Fuego,Fuego,Especial,95,4,90,10 %: quema,Charizard,
 Pantalla Luz,Light Screen,Psíquico,Psíquico,Estado,—,,—,Reduce a la mitad el daño especial 5 turnos,Electrode,
-Pantallahumo,Smokescreen,Normal,Incoloro,Estado,—,,100,Precisión rival −1,"Charmeleon, Horsea",
+Pantallahumo,Smokescreen,Normal,Incoloro,Estado,—,2,100,Precisión rival −1,"Charmeleon, Horsea","En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Paralizador,Stun Spore,Planta,Planta,Estado,—,2,75,Paraliza,Paras,"En Incursiones: con moneda, Paralizado 2 turnos."
 Patada Giro,Rolling Kick,Lucha,Lucha,Físico,60,2,85,30 %: retroceso,Hitmonlee,
 Patada Salto Alta,High Jump Kick,Lucha,Lucha,Físico,130,5,90,"Si falla, el usuario se hace daño",Hitmonlee,

@@ -63,6 +63,10 @@ Misma regla que las mejoras propias: **1 energía por cada 10 puntos**, con tope
 
 Cara Susto y Disparo Demora (bajan velocidad) cuestan 2 y el rival **pierde 2 energías**.
 
+## Movimientos que bajan la precisión
+
+Ataque Arena, Kinético y Pantallahumo: coste 2. En sus **2 próximos ataques**, el rival lanza una moneda y con cruz falla.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -72,7 +76,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado que no causan condiciones (bajan precisión, curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
+1. Coste de los ataques de estado que no causan condiciones (curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
