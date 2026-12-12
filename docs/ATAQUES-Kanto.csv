@@ -119,7 +119,7 @@ Remolino,Whirlwind,Normal,Incoloro,Estado,—,,—,Obliga a cambiar al rival,Pid
 Rencor,Spite,Fantasma,Oscuridad,Estado,—,,100,Quita PP al último movimiento del rival,Haunter,
 Repetición,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap).
 Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
-Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,2,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño. No recupera energía. Falta decidir si conserva la bajada de defensa.
+Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,1,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño y recibe 10 más. No recupera energía.
 Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,
 Rugido,Roar,Normal,Incoloro,Estado,—,,—,Obliga a cambiar al rival,Growlithe,
 Salmuera,Brine,Agua,Agua,Especial,65,2,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,

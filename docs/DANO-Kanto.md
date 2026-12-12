@@ -34,10 +34,10 @@ Columna «Coste» de `ATAQUES-Kanto.csv`. Los ataques de daño cuestan **1 como 
 
 ## Movimientos que mejoran al propio Pokémon
 
-Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos recibido). Cada nivel del juego vale 10; Ataque y Ataque Esp. cuentan como un único daño. Se acumulan hasta 4 veces sobre el Pokémon Activo.
+Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos recibido). Cada nivel del juego vale 10; Ataque y Ataque Esp. cuentan como un único daño. Se acumulan sobre el Pokémon Activo con un **tope de 40 puntos**.
 
-- Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa.
-- Coste 2: Danza Espada, Barrera, Danza Aleteo, Rompecoraza.
+- Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).
+- Coste 2: Danza Espada, Barrera, Danza Aleteo.
 - Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
 
 ## Tablas
@@ -50,7 +50,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 ## Pendiente
 
 1. Coste del resto de ataques de estado y excepciones por efecto.
-2. Adaptar el resto de efectos al juego de cartas, y decidir si Rompecoraza conserva la bajada de defensa.
+2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Lodo Tóxico: nombre propio de la carta, sin equivalente en el juego.
 5. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
