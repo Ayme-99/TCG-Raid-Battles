@@ -1,0 +1,236 @@
+Nº,Carta,Stats defensivas,Stats ofensivas,PS,Tipo,Debilidad,Resistencia
+1,Bulbasaur,159,114,140,Planta,Fuego,—
+2,Ivysaur,203,142,180,Planta,Fuego,—
+3,Venusaur,263,182,230,Planta,Fuego,—
+3,Venusaur ex,356,244,310,Planta,Fuego,—
+4,Charmander,132,112,120,Fuego,Agua,—
+5,Charmeleon,181,144,160,Fuego,Agua,—
+6,Charizard,241,193,210,Fuego,Agua,Planta −30
+6,Charizard ex,334,255,290,Fuego,Agua,Planta −30
+7,Squirtle,173,98,150,Agua,Rayo,—
+8,Wartortle,219,128,190,Agua,Rayo,—
+9,Blastoise,284,168,250,Agua,Rayo,—
+9,Blastoise ex,377,230,330,Agua,Rayo,—
+10,Caterpie,100,50,90,Planta,Fuego,—
+11,Metapod,130,45,110,Planta,Fuego,—
+12,Butterfree,190,135,170,Planta,Fuego,Lucha −30
+12,Butterfree ex,283,197,250,Planta,Fuego,Lucha −30
+13,Weedle,90,55,80,Planta,Fuego,—
+14,Kakuna,120,50,110,Planta,Fuego,—
+15,Beedrill,185,135,160,Planta,Fuego,Lucha −30
+15,Beedrill ex,278,197,250,Planta,Fuego,Lucha −30
+16,Pidgey,115,80,100,Incoloro,Rayo,Lucha −30
+17,Pidgeotto,168,110,150,Incoloro,Rayo,Lucha −30
+18,Pidgeot,228,150,200,Incoloro,Rayo,Lucha −30
+18,Pidgeot ex,321,212,280,Incoloro,Rayo,Lucha −30
+19,Rattata,100,81,90,Incoloro,Lucha,—
+20,Raticate,185,131,160,Incoloro,Lucha,—
+20,Raticate ex,278,193,250,Incoloro,Lucha,—
+21,Spearow,101,91,90,Incoloro,Rayo,Lucha −30
+22,Fearow,191,151,170,Incoloro,Rayo,Lucha −30
+22,Fearow ex,284,213,250,Incoloro,Rayo,Lucha −30
+23,Ekans,133,100,120,Oscuridad,Lucha,—
+24,Arbok,208,160,180,Oscuridad,Lucha,—
+24,Arbok ex,301,222,270,Oscuridad,Lucha,—
+25,Pikachu,125,105,110,Rayo,Lucha,—
+25,Pikachu ex,218,167,190,Rayo,Lucha,—
+26,Raichu,195,180,170,Rayo,Lucha,—
+26,Raichu ex,288,242,250,Rayo,Lucha,—
+27,Sandshrew,165,95,150,Lucha,Planta,Rayo −30
+28,Sandslash,240,145,210,Lucha,Planta,Rayo −30
+28,Sandslash ex,333,207,290,Lucha,Planta,Rayo −30
+29,Nidoran ♀,147,87,130,Oscuridad,Lucha,—
+30,Nidorina,192,117,170,Oscuridad,Lucha,—
+31,Nidoqueen,262,167,230,Oscuridad,Lucha,Rayo −30
+31,Nidoqueen ex,355,229,310,Oscuridad,Lucha,Rayo −30
+32,Nidoran ♂,126,97,110,Oscuridad,Lucha,—
+33,Nidorino,173,127,150,Oscuridad,Lucha,—
+34,Nidoking,233,187,210,Oscuridad,Lucha,Rayo −30
+34,Nidoking ex,326,249,290,Oscuridad,Lucha,Rayo −30
+35,Clefairy,183,105,160,Psíquico,Oscuridad,—
+36,Clefable,258,165,230,Psíquico,Oscuridad,—
+36,Clefable ex,351,227,310,Psíquico,Oscuridad,—
+37,Vulpix,143,91,130,Fuego,Agua,—
+38,Ninetales,248,157,220,Fuego,Agua,—
+38,Ninetales ex,341,219,300,Fuego,Agua,—
+39,Jigglypuff,160,90,140,Incoloro,Lucha,Oscuridad −30
+40,Wigglytuff,235,155,210,Incoloro,Lucha,Oscuridad −30
+40,Wigglytuff ex,328,217,290,Incoloro,Lucha,Oscuridad −30
+41,Zubat,115,75,100,Oscuridad,Rayo,Planta −30
+42,Golbat,220,145,190,Oscuridad,Rayo,Planta −30
+42,Golbat ex,313,207,280,Oscuridad,Rayo,Planta −30
+43,Oddish,165,125,150,Planta,Fuego,—
+44,Gloom,205,150,180,Planta,Fuego,—
+45,Vileplume,250,190,220,Planta,Fuego,—
+45,Vileplume ex,343,252,300,Planta,Fuego,—
+46,Paras,145,115,130,Planta,Fuego,—
+47,Parasect,220,155,190,Planta,Fuego,—
+47,Parasect ex,313,217,280,Planta,Fuego,—
+48,Venonat,165,95,150,Planta,Fuego,—
+49,Venomoth,205,155,180,Planta,Fuego,Lucha −30
+49,Venomoth ex,298,217,260,Planta,Fuego,Lucha −30
+50,Diglett,80,90,70,Lucha,Planta,Rayo −30
+51,Dugtrio,155,150,140,Lucha,Planta,Rayo −30
+51,Dugtrio ex,248,212,220,Lucha,Planta,Rayo −30
+52,Meowth,115,85,100,Incoloro,Lucha,—
+52,Meowth ex,208,147,180,Incoloro,Lucha,—
+53,Persian,190,135,170,Incoloro,Lucha,—
+53,Persian ex,283,197,250,Incoloro,Lucha,—
+54,Psyduck,148,117,130,Agua,Rayo,—
+54,Psyduck ex,241,179,210,Agua,Rayo,—
+55,Golduck,238,177,210,Agua,Rayo,—
+55,Golduck ex,331,239,290,Agua,Rayo,—
+56,Mankey,120,115,110,Lucha,Psíquico,—
+57,Primeape,195,165,170,Lucha,Psíquico,—
+57,Primeape ex,288,227,250,Lucha,Psíquico,—
+58,Growlithe,150,140,130,Fuego,Agua,—
+59,Arcanine,250,210,220,Fuego,Agua,—
+59,Arcanine ex,343,272,300,Fuego,Agua,—
+60,Poliwag,120,90,110,Agua,Rayo,—
+61,Poliwhirl,180,115,160,Agua,Rayo,—
+62,Poliwrath,275,165,240,Agua,Rayo,—
+62,Poliwrath ex,368,227,320,Agua,Rayo,—
+63,Abra,95,125,80,Psíquico,Oscuridad,—
+64,Kadabra,140,155,120,Psíquico,Oscuridad,—
+65,Alakazam,195,185,170,Psíquico,Oscuridad,—
+65,Alakazam ex,288,247,250,Psíquico,Oscuridad,—
+66,Machop,155,115,140,Lucha,Psíquico,—
+67,Machoke,210,150,190,Lucha,Psíquico,—
+68,Machamp,255,195,230,Lucha,Psíquico,—
+68,Machamp ex,348,257,310,Lucha,Psíquico,—
+69,Bellsprout,115,145,100,Planta,Fuego,—
+70,Weepinbell,160,175,140,Planta,Fuego,—
+71,Victreebel,215,205,190,Planta,Fuego,—
+71,Victreebel ex,308,267,270,Planta,Fuego,—
+72,Tentacool,175,90,150,Agua,Rayo,—
+73,Tentacruel,265,150,230,Agua,Rayo,—
+73,Tentacruel ex,358,212,320,Agua,Rayo,—
+74,Geodude,170,110,150,Lucha,Planta,Rayo −30
+75,Graveler,215,140,190,Lucha,Planta,Rayo −30
+76,Golem,275,175,240,Lucha,Planta,Rayo −30
+76,Golem ex,368,237,320,Lucha,Planta,Rayo −30
+77,Ponyta,170,150,150,Fuego,Agua,—
+78,Rapidash,215,180,190,Fuego,Agua,—
+78,Rapidash ex,308,242,270,Fuego,Agua,—
+79,Slowpoke,195,105,170,Agua,Rayo,—
+80,Slowbro,285,175,250,Agua,Rayo,—
+80,Slowbro ex,378,237,330,Agua,Rayo,—
+81,Magnemite,150,130,130,Rayo,Lucha,—
+82,Magneton,215,180,190,Rayo,Lucha,—
+82,Magneton ex,308,242,270,Rayo,Lucha,—
+83,Farfetch’d,169,148,150,Incoloro,Rayo,Lucha −30
+83,Farfetch’d ex,262,210,230,Incoloro,Rayo,Lucha −30
+84,Doduo,115,120,100,Incoloro,Rayo,Lucha −30
+85,Dodrio,190,170,170,Incoloro,Rayo,Lucha −30
+85,Dodrio ex,283,232,250,Incoloro,Rayo,Lucha −30
+86,Seel,190,90,170,Agua,Rayo,—
+87,Dewgong,265,140,230,Agua,Rayo,—
+87,Dewgong ex,358,202,320,Agua,Rayo,—
+88,Grimer,180,120,160,Oscuridad,Lucha,—
+89,Muk,280,170,250,Oscuridad,Lucha,—
+89,Muk ex,373,232,330,Oscuridad,Lucha,—
+90,Shellder,155,110,140,Agua,Rayo,—
+91,Cloyster,275,180,240,Agua,Rayo,—
+91,Cloyster ex,368,242,320,Agua,Rayo,—
+92,Gastly,95,135,80,Oscuridad,Lucha,Incoloro −30
+93,Haunter,145,165,130,Oscuridad,Lucha,Incoloro −30
+94,Gengar,195,195,170,Oscuridad,Lucha,Incoloro −30
+94,Gengar ex,288,257,250,Oscuridad,Lucha,Incoloro −30
+95,Onix,240,75,210,Lucha,Planta,Rayo −30
+95,Onix ex,333,137,290,Lucha,Planta,Rayo −30
+96,Drowzee,195,91,170,Psíquico,Oscuridad,—
+97,Hypno,270,146,240,Psíquico,Oscuridad,—
+97,Hypno ex,363,208,320,Psíquico,Oscuridad,—
+98,Krabby,145,130,130,Agua,Rayo,—
+99,Kingler,220,180,190,Agua,Rayo,—
+99,Kingler ex,313,242,280,Agua,Rayo,—
+100,Voltorb,145,85,130,Rayo,Lucha,—
+101,Electrode,210,130,190,Rayo,Lucha,—
+101,Electrode ex,303,192,270,Rayo,Lucha,—
+102,Exeggcute,185,100,160,Planta,Fuego,—
+103,Exeggutor,255,220,230,Planta,Fuego,—
+103,Exeggutor ex,348,282,310,Planta,Fuego,—
+104,Cubone,195,90,170,Lucha,Planta,Rayo −30
+105,Marowak,250,130,220,Lucha,Planta,Rayo −30
+105,Marowak ex,343,192,300,Lucha,Planta,Rayo −30
+106,Hitmonlee,213,155,190,Lucha,Psíquico,—
+106,Hitmonlee ex,306,217,270,Lucha,Psíquico,—
+107,Hitmonchan,239,140,210,Lucha,Psíquico,—
+107,Hitmonchan ex,332,202,290,Lucha,Psíquico,—
+108,Lickitung,240,115,210,Incoloro,Lucha,—
+108,Lickitung ex,333,177,290,Incoloro,Lucha,—
+109,Koffing,180,125,160,Oscuridad,Lucha,—
+110,Weezing,255,175,230,Oscuridad,Lucha,—
+110,Weezing ex,348,237,310,Oscuridad,Lucha,—
+111,Rhyhorn,205,115,180,Lucha,Planta,Rayo −30
+112,Rhydon,270,175,240,Lucha,Planta,Rayo −30
+112,Rhydon ex,363,237,320,Lucha,Planta,Rayo −30
+113,Chansey,360,40,320,Incoloro,Lucha,—
+113,Chansey ex,453,102,400,Incoloro,Lucha,—
+114,Tangela,220,155,190,Planta,Fuego,—
+114,Tangela ex,313,217,280,Planta,Fuego,—
+115,Kangaskhan,265,135,230,Incoloro,Lucha,—
+115,Kangaskhan ex,358,197,320,Incoloro,Lucha,—
+116,Horsea,125,110,110,Agua,Rayo,—
+117,Seadra,195,160,170,Agua,Rayo,—
+117,Seadra ex,288,222,250,Agua,Rayo,—
+118,Goldeen,155,102,140,Agua,Rayo,—
+119,Seaking,225,157,200,Agua,Rayo,—
+119,Seaking ex,318,219,280,Agua,Rayo,—
+120,Staryu,140,115,120,Agua,Rayo,—
+121,Starmie,230,175,200,Agua,Rayo,—
+121,Starmie ex,323,237,290,Agua,Rayo,—
+122,Mr. Mime,225,145,200,Psíquico,Oscuridad,Lucha −30
+122,Mr. Mime ex,318,207,280,Psíquico,Oscuridad,Lucha −30
+123,Scyther,205,165,180,Planta,Fuego,Lucha −30
+123,Scyther ex,298,227,260,Planta,Fuego,Lucha −30
+124,Jynx,195,165,170,Psíquico,Oscuridad,—
+124,Jynx ex,288,227,250,Psíquico,Oscuridad,—
+125,Electabuzz,207,178,180,Rayo,Lucha,—
+125,Electabuzz ex,300,240,260,Rayo,Lucha,—
+126,Magmar,207,195,180,Fuego,Agua,—
+126,Magmar ex,300,257,260,Fuego,Agua,—
+127,Pinsir,235,180,210,Planta,Fuego,—
+127,Pinsir ex,328,242,290,Planta,Fuego,—
+128,Tauros,240,140,210,Incoloro,Lucha,—
+128,Tauros ex,333,202,290,Incoloro,Lucha,—
+129,Magikarp,95,25,80,Agua,Rayo,—
+130,Gyarados,274,185,240,Agua,Rayo,Lucha −30
+130,Gyarados ex,367,247,320,Agua,Rayo,Lucha −30
+131,Lapras,305,170,270,Agua,Rayo,—
+131,Lapras ex,398,232,350,Agua,Rayo,—
+132,Ditto,144,96,130,Incoloro,Lucha,—
+132,Ditto ex,237,158,210,Incoloro,Lucha,—
+133,Eevee,170,100,150,Incoloro,Lucha,—
+133,Eevee ex,263,162,230,Incoloro,Lucha,—
+134,Vaporeon,285,175,250,Agua,Rayo,—
+134,Vaporeon ex,378,237,330,Agua,Rayo,—
+135,Jolteon,220,175,190,Rayo,Lucha,—
+135,Jolteon ex,313,237,280,Rayo,Lucha,—
+136,Flareon,235,225,210,Fuego,Agua,—
+136,Flareon ex,328,287,290,Fuego,Agua,—
+137,Porygon,210,145,190,Incoloro,Lucha,—
+137,Porygon ex,303,207,270,Incoloro,Lucha,—
+138,Omanyte,190,130,170,Agua,Planta,Fuego −30
+139,Omastar,265,175,230,Agua,Planta,Fuego −30
+139,Omastar ex,358,237,320,Agua,Planta,Fuego −30
+140,Kabuto,165,135,150,Lucha,Planta,Fuego −30
+141,Kabutops,235,180,210,Lucha,Planta,Fuego −30
+141,Kabutops ex,328,242,290,Lucha,Planta,Fuego −30
+142,Aerodactyl,220,165,190,Lucha,Rayo,—
+142,Aerodactyl ex,313,227,280,Lucha,Rayo,—
+143,Snorlax,335,175,300,Incoloro,Lucha,—
+143,Snorlax ex,428,237,380,Incoloro,Lucha,—
+144,Articuno,315,180,280,Agua,Rayo,—
+144,Articuno ex,408,242,360,Agua,Rayo,—
+145,Zapdos,265,215,230,Rayo,Rayo,—
+145,Zapdos ex,358,277,320,Rayo,Rayo,—
+146,Moltres,265,225,230,Fuego,Agua,Planta −30
+146,Moltres ex,358,287,320,Fuego,Agua,Planta −30
+147,Dratini,136,114,120,Dragón,—,—
+148,Dragonair,196,154,170,Dragón,—,—
+149,Dragonite,286,234,250,Dragón,—,—
+149,Dragonite ex,379,296,330,Dragón,—,—
+150,Mewtwo,286,264,250,Psíquico,Oscuridad,—
+150,Mewtwo ex,379,326,330,Psíquico,Oscuridad,—
+151,Mew,300,200,260,Psíquico,Oscuridad,—
