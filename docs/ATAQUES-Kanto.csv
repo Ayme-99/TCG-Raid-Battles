@@ -1,10 +1,10 @@
 Ataque,Movimiento (inglés),Tipo en el juego,Tipo en Incursiones,Categoría,Potencia USUM,Coste,Precisión,Efecto,Cartas que lo usan,Notas
 Absorber,Absorb,Planta,Planta,Especial,20,1,100,Cura la mitad del daño hecho,"Oddish, Paras",
-Acua Aro,Aqua Ring,Agua,Agua,Estado,—,,—,Cura 1/16 de los PS en cada turno,"Seel, Seaking",
+Acua Aro,Aqua Ring,Agua,Agua,Estado,—,2,—,Cura 1/16 de los PS en cada turno,"Seel, Seaking",En Incursiones: cura 20 PS por turno mientras siga activo.
 Acua Cola,Aqua Tail,Agua,Agua,Físico,90,3,90,—,"Golduck, Dewgong",
 Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
 Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,En Incursiones: recupera 2 energías.
-Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,,—,Cura la mitad de los PS máximos,Chansey,
+Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,3,—,Cura la mitad de los PS máximos,Chansey,En Incursiones: cura 100 PS.
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
 Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
@@ -74,7 +74,7 @@ Lanzallamas,Flamethrower,Fuego,Fuego,Especial,90,3,100,10 %: quema,"Charmeleon, 
 Lanzarrocas,Rock Throw,Roca,Lucha,Físico,50,2,90,—,Geodude,
 Lenguetazo,Lick,Fantasma,Oscuridad,Físico,30,1,100,—,"Shellder, Gastly, Lickitung",
 Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenenado asegurado. Nombre propio de la carta, sin equivalente en el juego."
-Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,
+Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
 Machada,Hammer Arm,Lucha,Lucha,Físico,100,4,90,Velocidad propia −1,Rhydon,

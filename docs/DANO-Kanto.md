@@ -67,6 +67,13 @@ Cara Susto y Disparo Demora (bajan velocidad) cuestan 2 y el rival **pierde 2 en
 
 Ataque Arena, Kinético y Pantallahumo: coste 2. En sus **2 próximos ataques**, el rival lanza una moneda y con cruz falla.
 
+## Curación
+
+Cantidades fijas, no la mitad de los PS máximos.
+
+- Amortiguador y Luz Lunar: cura 100 PS, coste 3.
+- Acua Aro: cura 20 PS por turno mientras siga activo, coste 2.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -76,7 +83,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
-1. Coste de los ataques de estado que no causan condiciones (curan, protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
+1. Coste de los ataques de estado que no causan condiciones (protegen, cambian de Pokémon) y excepciones por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
 4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
