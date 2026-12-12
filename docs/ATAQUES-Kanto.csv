@@ -9,7 +9,7 @@ Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meo
 Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
-Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,5,100,El usuario se debilita,Graveler,
+Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se debilita,Graveler,En Incursiones: el usuario se debilita.
 Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos.
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Diglett, Grimer, Muk",
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,
@@ -51,7 +51,7 @@ Doblebofetón,Double Slap,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,
 Drenadoras,Leech Seed,Planta,Planta,Estado,—,2,90,Drena PS del rival en cada turno,Ivysaur,En Incursiones: drena 10 por turno.
 Día de Pago,Pay Day,Normal,Incoloro,Físico,40,1,100,Da dinero al terminar el combate,"Meowth, Persian",
 Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursiones: Dormido asegurado.
-Explosión,Explosion,Normal,Incoloro,Físico,250,5,100,El usuario se debilita,Golem,
+Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: el usuario se debilita.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
 Garra Metal,Metal Claw,Acero,Sin asignar,Físico,50,2,95,10 %: Ataque propio +1,Kingler,
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,3,100,Cura la mitad del daño hecho,Venusaur,
@@ -77,7 +77,7 @@ Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenen
 Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
-Machada,Hammer Arm,Lucha,Lucha,Físico,100,4,90,Velocidad propia −1,Rhydon,
+Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.
 Megaagotar,Mega Drain,Planta,Planta,Especial,40,1,100,Cura la mitad del daño hecho,Vileplume,
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
@@ -89,7 +89,7 @@ Pantalla Luz,Light Screen,Psíquico,Psíquico,Estado,—,3,—,Reduce a la mitad
 Pantallahumo,Smokescreen,Normal,Incoloro,Estado,—,2,100,Precisión rival −1,"Charmeleon, Horsea","En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Paralizador,Stun Spore,Planta,Planta,Estado,—,2,75,Paraliza,Paras,"En Incursiones: con moneda, Paralizado 2 turnos."
 Patada Giro,Rolling Kick,Lucha,Lucha,Físico,60,2,85,30 %: retroceso,Hitmonlee,
-Patada Salto Alta,High Jump Kick,Lucha,Lucha,Físico,130,5,90,"Si falla, el usuario se hace daño",Hitmonlee,
+Patada Salto Alta,High Jump Kick,Lucha,Lucha,Físico,130,3,90,"Si falla, el usuario se hace daño",Hitmonlee,"En Incursiones: lanza moneda; con cruz, falla y el usuario recibe 50."
 Persecución,Pursuit,Siniestro,Oscuridad,Físico,40,1,100,Doble potencia si el rival se retira,Raticate,
 Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 20 de daño por turno mientras el rival esté Dormido.
 Pico Taladro,Drill Peck,Volador,Incoloro,Físico,80,3,100,—,Fearow,
@@ -113,7 +113,7 @@ Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,
 Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,
 Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, Starmie","En Incursiones: con moneda, Confundido."
-Rayo Solar,Solar Beam,Planta,Planta,Especial,120,4,100,Carga un turno y ataca en el siguiente,Venusaur,
+Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en el siguiente,Venusaur,En Incursiones: carga un turno y ataca en el siguiente.
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
 Remolino,Whirlwind,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Pidgeotto,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
 Rencor,Spite,Fantasma,Oscuridad,Estado,—,1,100,Quita PP al último movimiento del rival,Haunter,En Incursiones: el rival pierde 1 energía.
@@ -124,7 +124,7 @@ Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,
 Rugido,Roar,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Growlithe,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
 Salmuera,Brine,Agua,Agua,Especial,65,2,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,
 Somnífero,Sleep Powder,Planta,Planta,Estado,—,1,75,Duerme al rival,Gloom,"En Incursiones: con moneda, Dormido."
-Sumisión,Submission,Lucha,Lucha,Físico,80,3,80,El usuario recibe 1/4 del daño hecho,Poliwrath,
+Sumisión,Submission,Lucha,Lucha,Físico,80,2,80,El usuario recibe 1/4 del daño hecho,Poliwrath,En Incursiones: el usuario recibe 30.
 Supersónico,Supersonic,Normal,Incoloro,Estado,—,1,55,Confunde,"Zubat, Golbat, Magnemite, Goldeen","En Incursiones: con moneda, Confundido."
 Tajo Aéreo,Air Slash,Volador,Incoloro,Especial,75,3,95,30 %: retroceso,"Pidgeot, Venomoth",
 Tajo Cruzado,Cross Chop,Lucha,Lucha,Físico,100,4,80,Crítico más probable,Primeape,

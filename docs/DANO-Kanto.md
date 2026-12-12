@@ -88,6 +88,18 @@ Cantidades fijas, no la mitad de los PS máximos.
 - Rencor (1): el rival pierde 1 energía.
 - Trampa Rocas (3): permanente, como Púas Tóxicas; cada rival que entra en combate recibe 30 de daño.
 
+## Ataques de daño con contrapartida
+
+Bajan 1 energía respecto a su baremo (2 si el Pokémon se debilita).
+
+| Ataque | Contrapartida | Coste |
+|---|---|---|
+| Explosión, Autodestrucción | El usuario se debilita | 3 |
+| Rayo Solar | Carga un turno y pega al siguiente | 3 |
+| Patada Salto Alta | Moneda: con cruz falla y el usuario recibe 50 | 3 (baja 2) |
+| Machada | El usuario pierde 1 energía después | 3 |
+| Sumisión | El usuario recibe 30 | 2 |
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -99,8 +111,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 1. Excepciones de coste por efecto en ataques de daño.
 2. Adaptar el resto de efectos al juego de cartas.
-3. Compensar Rayo Solar (carga un turno), Explosión y Autodestrucción (el usuario se debilita).
-4. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
-5. Ataques de las cartas ex.
-6. Simulaciones de combate.
-7. Actualizar las cartas publicadas y el CORE.
+3. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
+4. Ataques de las cartas ex.
+5. Simulaciones de combate.
+6. Actualizar las cartas publicadas y el CORE.
