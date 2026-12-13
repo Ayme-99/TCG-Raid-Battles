@@ -4,14 +4,14 @@ Documento vigente del daño de las cartas normales (001–123). Decisiones de Ay
 
 ## Fórmula
 
-`Daño = redondear a decenas( k × √(ofensiva × potencia × golpes) )`, con **k = 1,2**.
+`Daño = redondear a decenas( k × √(ofensiva × potencia × golpes) )`, con **k = 1,1** (antes 1,2; cambiada el 13-12-2026).
 
 - **Ofensiva:** Ataque + Ataque Esp. base de la especie (columna «Stats ofensivas» de `CARTAS-Kanto-tipos-PS.csv`).
 - **Potencia:** la del juego en Ultrasol/Ultraluna (7.ª generación), no la de Rojo Fuego/Verde Hoja.
 - **Golpes:** 2 en Doble Ataque, Doble Golpe, Doble Patada y Huesomerang; 3 (media de 2 a 5) en Ataque Furia, Bombardeo, Doblebofetón, Carámbano y Puño Cometa; 1 en el resto.
 - **Ataques de estado:** 0 de daño, solo efecto.
 - **Daño fijo:** Bomba Sónica hace 30 (Magnemite y Voltorb). En el juego son 20 PS; se propuso además no aplicarle debilidad ni resistencia (por confirmar).
-- **Bola Voltio:** potencia base 40 (90 de daño en Electrode); +20 de potencia por cada punto de retirada que el rival supere a la del usuario (con Electrode, retirada 0: 90 / 110 / 120 / 140 de daño contra retirada 0 / 1 / 2 / 3). Coste 2.
+- **Bola Voltio:** potencia base 40 (80 de daño en Electrode); +20 de potencia por cada punto de retirada que el rival supere a la del usuario (con Electrode, retirada 0: 80 / 100 / 110 / 130 de daño contra retirada 0 / 1 / 2 / 3). Coste 2.
 - **Canto Helado:** solo daño (potencia 40). No hay prioridad de turnos.
 
 El coste de energía es propio de cada ataque y no entra en la fórmula. La precisión, los turnos de carga y las desventajas del usuario tampoco.
@@ -25,9 +25,9 @@ Columna «Coste» de `ATAQUES-Kanto.csv`. Los ataques de daño cuestan **1 como 
 | Coste | Potencia |
 |---|---|
 | 1 | hasta 45 |
-| 2 | 50–65 |
-| 3 | 70–90 |
-| 4 | 95–120 |
+| 2 | 50–75 |
+| 3 | 80–95 |
+| 4 | 100–125 |
 | 5 | 130 o más |
 
 **Coste 0** solo para los movimientos que suben la velocidad, que aquí recuperan energía (Agilidad, Pulimento). Excepciones: Bola Voltio 2, Bomba Sónica 1. Los efectos pueden mover un ataque un escalón (sin aplicar todavía).
@@ -102,7 +102,7 @@ Bajan 1 energía respecto a su baremo (2 si el Pokémon se debilita).
 
 ## Ataques de daño que curan
 
-Curan una cantidad fija (en este TCG no se usa «la mitad»): Absorber 30, Megaagotar 50, Gigadrenado 70, Chupavidas y Puño Drenaje 60. Suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado, Chupavidas y Puño Drenaje 4.
+Curan una cantidad fija (en este TCG no se usa «la mitad»): Absorber 30, Megaagotar 50, Gigadrenado 70, Chupavidas y Puño Drenaje 60. Suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado y Puño Drenaje 3; Chupavidas 4.
 
 ## Ataques de daño que causan estados
 
@@ -114,7 +114,7 @@ Según la probabilidad del juego:
 
 ## Resto de ataques de daño con efecto
 
-- Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (140+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.
+- Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (130+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
 - Onda Ígnea (Charizard): además, 40 a un Pokémon de la Banca (13-12-2026).
 - Solo daño, mismo coste: retroceso, los que no fallan, bajadas de estadísticas del 10–20 %, Persecución, Tornado, Velocidad Extrema y Día de Pago.
@@ -139,7 +139,7 @@ Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
 - `DANO-Kanto.csv`: el daño de cada ataque en cada carta (221 filas).
 
-Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son una copia de los valores a 12-12-2026.
+Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son una copia de los valores a 13-12-2026.
 
 ## Pendiente
 
