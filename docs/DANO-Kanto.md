@@ -142,6 +142,7 @@ Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; 
 ## Umbrales de PS
 
 - Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.
+- Rivalidad (Nidoking): +50 contra Pokémon de Fase 2 y Pokémon ex (antes: +20 solo contra Fase 2).
 - Salmuera: doble daño si al Defensor le quedan 100 PS o menos.
 
 ## Tablas
