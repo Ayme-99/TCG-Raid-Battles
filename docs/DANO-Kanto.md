@@ -114,13 +114,14 @@ Curan una cantidad fija (en este TCG no se usa «la mitad»): Absorber 30, Megaa
 
 Según la probabilidad del juego:
 
-- 10–20 % (Ascuas, Lanzallamas, Onda Ígnea, Rueda Fuego, Impactrueno, Rayo, Confusión, Hidropulso, Doble Ataque, Triataque): solo daño, mismo coste.
+- 10–20 % (Ascuas, Lanzallamas, Onda Ígnea, Rueda Fuego, Impactrueno, Rayo, Confusión, Hidropulso, Doble Ataque): solo daño, mismo coste.
 - 30–40 % (Bomba Lodo, Puya Nociva, Picotazo Veneno, Polución): moneda, con cara aplica el estado. Chispa (parálisis): dos monedas, ambas cara; sin energía extra.
 - 100 % con poca precisión (Infierno, Puño Dinámico): moneda, con cara daño y estado, con cruz falla; mismo coste.
 
 ## Resto de ataques de daño con efecto
 
 - Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (130+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.
+- Triataque (Dugtrio, Magneton, Dodrio): conserva los estados (13-12-2026). Tres monedas: tres caras, Paralizado; tres cruces, Quemado.
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
 - Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el umbral de las habilidades de los iniciales: 100 PS o menos, +40.
 - Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.

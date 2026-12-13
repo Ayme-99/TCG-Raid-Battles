@@ -49,7 +49,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 48,Venonat,150,70,Planta,Fuego,—,1,,Placaje,1,70,,Confusión,2,80,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido."
 49,Venomoth,260,100,Planta,Fuego,Lucha −30,1,,Danza Aleteo,2,,"Mientras este Pokémon siga activo, hace 10 puntos de daño más y recibe 10 puntos menos de daño de los ataques, ambos antes de aplicar Debilidad y Resistencia. Se acumula hasta un máximo de 40.",Tajo Aéreo,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 50,Diglett,70,50,Lucha,Planta,Rayo −30,0,,Bofetón Lodo,1,50,"En el próximo ataque del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Arañazo,1,70,
-51,Dugtrio,220,80,Lucha,Planta,Rayo −30,0,,Bucle Arena,1,80,El Pokémon Defensor pasa a estar Apresado.,Triataque,3,120,
+51,Dugtrio,220,80,Lucha,Planta,Rayo −30,0,,Bucle Arena,1,80,El Pokémon Defensor pasa a estar Apresado.,Triataque,3,120,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
 52,Meowth,180,60,Incoloro,Lucha,—,0,,Arañazo,1,60,,Día de Pago,1,60,
 53,Persian,250,90,Incoloro,Lucha,—,1,,Día de Pago,1,80,,Cuchillada,2,110,
 54,Psyduck,210,80,Agua,Rayo,—,1,,Látigo,1,,"Mientras el Pokémon Defensor siga activo, recibe 10 puntos de daño más. Se acumula hasta un máximo de 40.",Hidropulso,2,90,
@@ -80,10 +80,10 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 79,Slowpoke,170,80,Agua,Rayo,—,1,,Hidropulso,2,90,,,,,
 80,Slowbro,330,120,Agua,Rayo,—,2,,Bostezo,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Cabezazo Zen,3,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 81,Magnemite,130,60,Rayo,Lucha,—,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Bomba Sónica,1,30,
-82,Magneton,270,100,Rayo,Lucha,—,1,,Chispa,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos.",Triataque,3,130,
+82,Magneton,270,100,Rayo,Lucha,—,1,,Chispa,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos.",Triataque,3,130,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
 83,Farfetch’d,230,90,Incoloro,Rayo,Lucha −30,0,,Danza Espada,2,,"Mientras este Pokémon siga activo, sus ataques hacen 20 puntos de daño más. Se acumula hasta un máximo de 40.",Tajo Umbrío,2,110,
 84,Doduo,100,60,Incoloro,Rayo,Lucha −30,0,,Picotazo,1,70,,Doble Golpe,2,100,
-85,Dodrio,250,110,Incoloro,Rayo,Lucha −30,1,,Agilidad,0,,Recuperas 2 energías.,Triataque,3,130,
+85,Dodrio,250,110,Incoloro,Rayo,Lucha −30,1,,Agilidad,0,,Recuperas 2 energías.,Triataque,3,130,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
 86,Seel,170,80,Agua,Rayo,—,1,,Canto Helado,1,70,,Acua Aro,2,,"Mientras este Pokémon siga activo, cúrale 20 puntos de daño en cada chequeo Pokémon."
 87,Dewgong,320,120,Agua,Rayo,—,2,,Canto Helado,1,80,,Acua Cola,3,120,
 88,Grimer,160,80,Oscuridad,Lucha,—,1,,Bofetón Lodo,1,50,"En el próximo ataque del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Lodo Tóxico,2,,El Pokémon Defensor pasa a estar Envenenado.
