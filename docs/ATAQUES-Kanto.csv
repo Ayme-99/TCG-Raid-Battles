@@ -53,7 +53,7 @@ Día de Pago,Pay Day,Normal,Incoloro,Físico,40,1,100,Da dinero al terminar el c
 Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursiones: Dormido asegurado.
 Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
-Garra Metal,Metal Claw,Acero,Incoloro,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
+Martillazo,Crabhammer,Agua,Agua,Físico,100,4,90,Crítico más probable,Kingler,"En Incursiones: 2 monedas, si ambas salen cara hace 80 más."
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,2,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura 70 PS.
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival queda Apresado (ver DANO-Kanto.md).
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",En Incursiones: solo hace daño.
