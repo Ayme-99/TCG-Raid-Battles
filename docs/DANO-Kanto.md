@@ -154,6 +154,7 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 ## Pendiente
 
+- Vileplume ex: añadir Danza Pétalo (3) 170, «Este Pokémon pasa a estar Confundido.» La normal se queda con un solo ataque.
 1. Excepciones de coste por efecto en ataques de daño: definidas; falta simularlas.
 2. Adaptar el resto de efectos al juego de cartas.
 3. Ataques de las cartas ex.
