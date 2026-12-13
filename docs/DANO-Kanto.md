@@ -118,8 +118,10 @@ Según la probabilidad del juego:
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
 - Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el umbral de las habilidades de los iniciales: 100 PS o menos, +40.
 - Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.
-- Solo daño, mismo coste: retroceso, los que no fallan, bajadas de estadísticas del 10–20 %, Persecución, Tornado, Velocidad Extrema y Día de Pago.
+- Solo daño, mismo coste: los que no fallan, bajadas de estadísticas del 10–20 %, Tornado, Velocidad Extrema y Día de Pago.
 - Sin energía extra: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
+- Retroceso (13-12-2026): el Defensor no puede atacar durante el próximo turno del rival, como una parálisis de un turno. 10–20 %: dos monedas, ambas cara (Hipercolmillo, Hueso Palo, Ciclón, Cabezazo Zen); 30 %: una moneda (Mordisco, Tajo Aéreo, Pisotón, Patada Giro).
+- Persecución (13-12-2026): si el rival cambió su Pokémon Activo en su último turno, el ataque dobla el daño contra el que acaba de entrar.
 - Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
 
 Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.
