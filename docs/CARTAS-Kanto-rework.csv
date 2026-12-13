@@ -46,7 +46,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 45,Vileplume,300,130,Planta,Fuego,—,2,Clorofila,Megaagotar,1,100,Cura 50 puntos de daño de este Pokémon.,,,,
 46,Paras,130,50,Planta,Fuego,—,0,,Absorber,1,50,Cura 30 puntos de daño de este Pokémon.,Paralizador,2,,"Lanza una moneda. Si sale cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos."
 47,Parasect,280,100,Planta,Fuego,—,1,,Espora,2,,El Pokémon Defensor pasa a estar Dormido.,Chupavidas,3,120,Cura 60 puntos de daño de este Pokémon.
-48,Venonat,150,70,Planta,Fuego,—,1,,Placaje,1,70,,Confusión,2,80,
+48,Venonat,150,70,Planta,Fuego,—,1,,Placaje,1,70,,Confusión,2,80,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido."
 49,Venomoth,260,100,Planta,Fuego,Lucha −30,1,,Danza Aleteo,2,,"Mientras este Pokémon siga activo, hace 10 puntos de daño más y recibe 10 puntos menos de daño de los ataques, ambos antes de aplicar Debilidad y Resistencia. Se acumula hasta un máximo de 40.",Tajo Aéreo,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 50,Diglett,70,50,Lucha,Planta,Rayo −30,0,,Bofetón Lodo,1,50,"En el próximo ataque del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Arañazo,1,70,
 51,Dugtrio,220,80,Lucha,Planta,Rayo −30,0,,Bucle Arena,1,80,El Pokémon Defensor pasa a estar Apresado.,Triataque,3,120,
