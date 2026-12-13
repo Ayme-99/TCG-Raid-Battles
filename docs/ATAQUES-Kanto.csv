@@ -19,7 +19,7 @@ Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,4,100,30 %: envenena,"Victre
 Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,1,90,Daño fijo de 20 PS,"Magnemite, Voltorb",
 Bombardeo,Barrage,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,Exeggcute,
 Bostezo,Yawn,Normal,Incoloro,Estado,—,1,—,El rival se duerme al final del turno siguiente,Slowbro,"En Incursiones: con moneda, Dormido."
-Brillo Mágico,Dazzling Gleam,Hada,Sin asignar,Especial,80,3,100,—,Clefable,
+Brillo Mágico,Dazzling Gleam,Hada,Psíquico,Especial,80,3,100,—,Clefable,
 Bucle Arena,Sand Tomb,Tierra,Lucha,Físico,35,2,85,Atrapa y daña varios turnos,"Sandslash, Dugtrio",En Incursiones: el rival no puede retirarse en su próximo turno.
 Burbuja,Bubble,Agua,Agua,Especial,40,1,100,10 %: Velocidad rival −1,"Squirtle, Poliwag",En Incursiones: solo hace daño.
 Cabezazo Zen,Zen Headbutt,Psíquico,Psíquico,Físico,80,3,90,20 %: retroceso del rival (pierde el turno),Slowbro,En Incursiones: solo hace daño.
@@ -53,7 +53,7 @@ Día de Pago,Pay Day,Normal,Incoloro,Físico,40,1,100,Da dinero al terminar el c
 Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursiones: Dormido asegurado.
 Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: el usuario se debilita.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
-Garra Metal,Metal Claw,Acero,Sin asignar,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
+Garra Metal,Metal Claw,Acero,Incoloro,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,4,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura la mitad del daño hecho.
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,2,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival no puede retirarse en su próximo turno.
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",En Incursiones: solo hace daño.
@@ -74,7 +74,7 @@ Lanzallamas,Flamethrower,Fuego,Fuego,Especial,90,3,100,10 %: quema,"Charmeleon, 
 Lanzarrocas,Rock Throw,Roca,Lucha,Físico,50,2,90,—,Geodude,
 Lenguetazo,Lick,Fantasma,Oscuridad,Físico,30,1,100,—,"Shellder, Gastly, Lickitung",
 Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenenado asegurado. Nombre propio de la carta, sin equivalente en el juego."
-Luz Lunar,Moonlight,Hada,Sin asignar,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
+Luz Lunar,Moonlight,Hada,Psíquico,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
 Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.

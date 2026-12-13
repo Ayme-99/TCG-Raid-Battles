@@ -118,6 +118,8 @@ Según la probabilidad del juego:
 - +1 energía: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
 - Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
 
+Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.
+
 ## Tablas
 
 - `ATAQUES-Kanto.csv`: los 139 ataques con tipo, categoría, potencia, precisión, efecto en el juego (resumido) y cartas que los usan.
@@ -129,7 +131,6 @@ Las hojas de Claude desde las que salen calculan con fórmulas; estos CSV son un
 
 1. Excepciones de coste por efecto en ataques de daño: definidas; falta simularlas.
 2. Adaptar el resto de efectos al juego de cartas.
-3. Brillo Mágico, Garra Metal y Luz Lunar: tipo Hada o Acero, sin asignar.
-4. Ataques de las cartas ex.
-5. Simulaciones de combate.
-6. Actualizar las cartas publicadas y el CORE.
+3. Ataques de las cartas ex.
+4. Simulaciones de combate.
+5. Actualizar las cartas publicadas y el CORE.
