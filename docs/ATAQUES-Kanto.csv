@@ -40,7 +40,7 @@ Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Far
 Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
 Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,2,100,Ataque rival −2,Pidgeotto,En Incursiones: el Defensor hace 20 menos.
 Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
-Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,"En Incursiones: el daño se dobla cada turno seguido, máximo 3 veces."
+Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,"En Incursiones: hace 60 más por cada vez consecutiva que se use."
 Deslumbrar,Glare,Normal,Incoloro,Estado,—,2,100,Paraliza,Arbok,"En Incursiones: con moneda, Paralizado 2 turnos."
 Destructor,Pound,Normal,Incoloro,Físico,40,1,100,—,Drowzee,
 Disparo Demora,String Shot,Bicho,Planta,Estado,—,2,95,Velocidad rival −2,Caterpie,En Incursiones: el rival pierde 2 energías.
