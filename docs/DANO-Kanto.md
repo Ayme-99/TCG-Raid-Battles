@@ -109,7 +109,7 @@ Curan una cantidad fija (en este TCG no se usa «la mitad»): Absorber 30, Megaa
 Según la probabilidad del juego:
 
 - 10–20 % (Ascuas, Lanzallamas, Onda Ígnea, Rueda Fuego, Impactrueno, Rayo, Confusión, Hidropulso, Doble Ataque, Triataque): solo daño, mismo coste.
-- 30–40 % (Chispa, Bomba Lodo, Puya Nociva, Picotazo Veneno, Polución): moneda, con cara aplica el estado; sin energía extra.
+- 30–40 % (Bomba Lodo, Puya Nociva, Picotazo Veneno, Polución): moneda, con cara aplica el estado. Chispa (parálisis): dos monedas, ambas cara; sin energía extra.
 - 100 % con poca precisión (Infierno, Puño Dinámico): moneda, con cara daño y estado, con cruz falla; mismo coste.
 
 ## Resto de ataques de daño con efecto
@@ -120,6 +120,7 @@ Según la probabilidad del juego:
 - Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.
 - Solo daño, mismo coste: los que no fallan, bajadas de estadísticas del 10–20 %, Tornado, Velocidad Extrema y Día de Pago.
 - Sin energía extra: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
+- Monedas y porcentajes (13-12-2026): las monedas se acercan al porcentaje del juego. Solo en Envenenado y Quemado se redondea hacia arriba (30 %: una moneda).
 - Retroceso (13-12-2026): el Defensor no puede atacar durante el próximo turno del rival, como una parálisis de un turno. Las monedas se acercan al porcentaje del juego, todas tienen que salir cara: 10 %, tres monedas (Hipercolmillo, Hueso Palo); 20–30 %, dos monedas (Ciclón, Cabezazo Zen, Mordisco, Tajo Aéreo, Pisotón, Patada Giro).
 - Persecución (13-12-2026): si el rival cambió su Pokémon Activo en su último turno, el ataque dobla el daño contra el que acaba de entrar.
 - Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
