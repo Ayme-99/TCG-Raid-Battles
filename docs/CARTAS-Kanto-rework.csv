@@ -79,7 +79,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 78,Rapidash,270,110,Fuego,Agua,—,1,,Rueda Fuego,2,110,,Infierno,4,150,"Lanza una moneda. Si sale cruz, este ataque no hace nada. Si sale cara, el Pokémon Defensor pasa a estar Quemado."
 79,Slowpoke,170,80,Agua,Rayo,—,1,,Hidropulso,2,90,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",,,,
 80,Slowbro,330,120,Agua,Rayo,—,2,,Bostezo,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Cabezazo Zen,3,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
-81,Magnemite,130,60,Rayo,Lucha,—,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Bomba Sónica,1,30,
+81,Magnemite,130,60,Rayo,Lucha,—,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Bomba Sónica,1,30,"Este ataque siempre hace 30 puntos de daño: no le afectan la Debilidad, la Resistencia ni otros efectos que aumenten o reduzcan el daño."
 82,Magneton,270,100,Rayo,Lucha,—,1,,Chispa,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos.",Triataque,3,130,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
 83,Farfetch’d,230,90,Incoloro,Rayo,Lucha −30,0,,Danza Espada,2,,"Mientras este Pokémon siga activo, sus ataques hacen 20 puntos de daño más. Se acumula hasta un máximo de 40.",Tajo Umbrío,2,110,
 84,Doduo,100,60,Incoloro,Rayo,Lucha −30,0,,Picotazo,1,70,,Doble Golpe,2,100,
