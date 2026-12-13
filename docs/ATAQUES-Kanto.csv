@@ -77,7 +77,7 @@ Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenen
 Luz Lunar,Moonlight,Hada,Psíquico,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
-Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.
+Machada,Hammer Arm,Lucha,Lucha,Físico,100,4,90,Velocidad propia −1,Rhydon,
 Megaagotar,Mega Drain,Planta,Planta,Especial,40,1,100,Cura la mitad del daño hecho,Vileplume,En Incursiones: cura 50 PS.
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
