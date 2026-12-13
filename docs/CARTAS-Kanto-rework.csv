@@ -50,8 +50,8 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 49,Venomoth,260,100,Planta,Fuego,Lucha −30,1,,Danza Aleteo,2,,"Mientras este Pokémon siga activo, hace 10 puntos de daño más y recibe 10 puntos menos de daño de los ataques, ambos antes de aplicar Debilidad y Resistencia. Se acumula hasta un máximo de 40.",Tajo Aéreo,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 50,Diglett,70,50,Lucha,Planta,Rayo −30,0,,Bofetón Lodo,1,50,"En el próximo ataque del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Arañazo,1,70,
 51,Dugtrio,220,80,Lucha,Planta,Rayo −30,0,,Bucle Arena,1,80,El Pokémon Defensor pasa a estar Apresado.,Triataque,3,120,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
-52,Meowth,100,60,Incoloro,Lucha,—,0,,Día de Pago,1,60,"Si ganas este combate, recibes 10 de dinero extra. Este efecto solo se aplica una vez por combate.",Arañazo,1,60,
-53,Persian,250,90,Incoloro,Lucha,—,1,,Día de Pago,1,80,"Si ganas este combate, recibes 10 de dinero extra. Este efecto solo se aplica una vez por combate.",Cuchillada,2,110+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más."
+52,Meowth,100,60,Incoloro,Lucha,—,0,,Día de Pago,1,60,"Si ganas este combate, recibes 50 🪙 extra. Este efecto solo se aplica una vez por combate.",Arañazo,1,60,
+53,Persian,250,90,Incoloro,Lucha,—,1,,Día de Pago,1,80,"Si ganas este combate, recibes 50 🪙 extra. Este efecto solo se aplica una vez por combate.",Cuchillada,2,110+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más."
 54,Psyduck,210,80,Agua,Rayo,—,1,,Látigo,1,,"Mientras el Pokémon Defensor siga activo, recibe 10 puntos de daño más. Se acumula hasta un máximo de 40.",Hidropulso,2,90,
 55,Golduck,290,110,Agua,Rayo,—,1,,Hidropulso,2,110,,Acua Cola,3,140,
 56,Mankey,110,70,Lucha,Psíquico,—,0,,Golpe Kárate,2,80,,,,,

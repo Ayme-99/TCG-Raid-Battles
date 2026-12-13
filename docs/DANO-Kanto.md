@@ -121,6 +121,7 @@ Según la probabilidad del juego:
 ## Resto de ataques de daño con efecto
 
 - Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (130+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.
+- Día de Pago (Meowth, Persian): 50 de dinero (antes 10), una vez por combate. En la carta, la moneda se escribe 🪙 (icono de la app: `app/assets/campana/ui/icono_dinero.svg`).
 - Triataque (Dugtrio, Magneton, Dodrio): conserva los estados (13-12-2026). Tres monedas: tres caras, Paralizado; tres cruces, Quemado.
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
 - Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el umbral de las habilidades de los iniciales: 100 PS o menos, +40.
