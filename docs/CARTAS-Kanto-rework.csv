@@ -61,8 +61,8 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 60,Poliwag,110,60,Agua,Rayo,—,0,,Hipnosis,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Burbuja,1,50,"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 30 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca."
 61,Poliwhirl,160,100,Agua,Rayo,—,1,,Danza Lluvia,2,,"Durante 3 turnos, contando este, los ataques [W] de ambos bandos hacen 20 puntos de daño más y los ataques [R] 20 menos (antes de aplicar Debilidad y Resistencia).",Rayo Burbuja,2,100,"Lanza 3 monedas. Si las tres salen cara, el rival pierde 1 de energía, si le queda alguna."
 62,Poliwrath,320,140,Agua,Rayo,—,2,Absorbe Agua,Sumisión,2,130,Este Pokémon también se hace 30 puntos de daño a sí mismo.,,,,
-63,Abra,80,50,Psíquico,Oscuridad,—,1,,Teletransporte,0,,Cambia este Pokémon por uno de tu Banca sin pagar la retirada.,,,,
-64,Kadabra,120,90,Psíquico,Oscuridad,—,1,,Kinético,2,,"En los 2 próximos ataques del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Confusión,2,100,
+63,Abra,80,50,Psíquico,Oscuridad,—,1,,Teletransporte,0,,Cambia a Abra por uno de tus Pokémon en Banca.,,,,
+64,Kadabra,120,90,Psíquico,Oscuridad,—,1,,Kinético,2,,"Durante los 2 próximos turnos de tu rival, si el Pokémon Defensor intenta atacar, tu rival lanza una moneda. Si sale cruz, ese ataque no hace nada.",Confusión,2,100,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido."
 65,Alakazam,250,120,Psíquico,Oscuridad,—,1,Sincronía,Psíquico,3,140,,,,,
 66,Machop,140,70,Lucha,Psíquico,—,1,,Golpe Kárate,2,80,,,,,
 67,Machoke,190,120,Lucha,Psíquico,—,2,,Golpe Kárate,2,100,,Tiro Vital,2,110,
