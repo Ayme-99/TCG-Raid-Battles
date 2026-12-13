@@ -37,7 +37,7 @@ Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhy
 Cuchillada,Slash,Normal,Incoloro,Físico,70,2,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",En Incursiones: solo hace daño.
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
 Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Farfetch’d, Scyther",En Incursiones: +20 de daño.
-Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
+Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, contando este, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
 Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,2,100,Ataque rival −2,Pidgeotto,En Incursiones: el Defensor hace 20 menos.
 Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,"En Incursiones: hace 60 más por cada vez consecutiva que se use."
@@ -111,7 +111,7 @@ Puño Sombra,Shadow Punch,Fantasma,Oscuridad,Físico,60,2,—,No falla,Haunter,E
 Púas Tóxicas,Toxic Spikes,Veneno,Oscuridad,Estado,—,3,—,Envenena a los rivales que entren,Nidorina,En Incursiones: envenena al rival que entra en combate.
 Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
 Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,En Incursiones: solo hace daño.
-Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,En Incursiones: solo hace daño.
+Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,"En Incursiones: 3 monedas; si las tres salen cara, el rival pierde 1 de energía."
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, Starmie","En Incursiones: con moneda, Confundido."
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en el siguiente,Venusaur,En Incursiones: carga un turno y ataca en el siguiente.
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
