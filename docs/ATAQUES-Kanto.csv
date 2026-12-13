@@ -10,7 +10,7 @@ Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix",En I
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se debilita,Graveler,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
-Barrera,Barrier,Psíquico,Psíquico,Estado,—,3,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 40 menos mientras siga activo. No se acumula.
+Barrera,Barrier,Psíquico,Psíquico,Estado,—,3,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos mientras siga activo. Se acumula hasta 40.
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Diglett, Grimer, Muk","En Incursiones: en su próximo ataque, el rival lanza moneda; con cruz, falla."
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,En Incursiones: solo hace daño.
 Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,1,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 1.",Electrode,"En Incursiones: coste 1, base 80, +20 por cada Energía en el coste de Retirada del rival."

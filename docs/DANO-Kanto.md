@@ -44,7 +44,7 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 
 - Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).
 - Coste 2: Danza Espada, Danza Aleteo.
-- Barrera (Mr. Mime): coste 3, recibe 40 menos mientras siga activo, no se acumula.
+- Barrera (Mr. Mime): coste 3, recibe 20 menos mientras siga activo, se acumula hasta 40.
 - Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
 
 ## Coste de los estados
