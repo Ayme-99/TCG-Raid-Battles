@@ -143,6 +143,8 @@ Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; 
 
 ## Umbrales de PS
 
+- Agallas (Machamp): +70 con una condición especial (en el juego, Ataque +50 %) (13-12-2026).
+
 - Absorbe Agua (Poliwrath): cura 80, 1/4 de sus PS máximos como en el juego (13-12-2026).
 
 - Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.
