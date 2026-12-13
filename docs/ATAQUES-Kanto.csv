@@ -1,5 +1,5 @@
 Ataque,Movimiento (inglés),Tipo en el juego,Tipo en Incursiones,Categoría,Potencia USUM,Coste,Precisión,Efecto,Cartas que lo usan,Notas
-Absorber,Absorb,Planta,Planta,Especial,20,2,100,Cura la mitad del daño hecho,"Oddish, Paras",En Incursiones: cura la mitad del daño hecho.
+Absorber,Absorb,Planta,Planta,Especial,20,2,100,Cura la mitad del daño hecho,"Oddish, Paras",En Incursiones: cura 30 PS.
 Acua Aro,Aqua Ring,Agua,Agua,Estado,—,2,—,Cura 1/16 de los PS en cada turno,"Seel, Seaking",En Incursiones: cura 20 PS por turno mientras siga activo.
 Acua Cola,Aqua Tail,Agua,Agua,Físico,90,3,90,—,"Golduck, Dewgong",
 Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
@@ -29,7 +29,7 @@ Cara Susto,Scary Face,Normal,Incoloro,Estado,—,2,100,Velocidad rival −2,Rati
 Cargatóxica,Venoshock,Veneno,Oscuridad,Especial,65,3,100,Doble potencia contra un rival envenenado,"Nidorina, Nidoqueen",En Incursiones: doble daño contra un rival Envenenado.
 Carámbano,Icicle Spear,Hielo,Agua,Físico,25,3,100,Golpea de 2 a 5 veces,Cloyster,
 Chispa,Spark,Eléctrico,Rayo,Físico,65,3,100,30 %: paraliza,Magneton,"En Incursiones: moneda; con cara, el Defensor queda Paralizado 2 turnos."
-Chupavidas,Leech Life,Bicho,Planta,Físico,80,4,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura la mitad del daño hecho.
+Chupavidas,Leech Life,Bicho,Planta,Físico,80,4,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura 60 PS.
 Ciclón,Twister,Dragón,Dragón,Especial,40,1,100,20 %: retroceso,Seadra,En Incursiones: solo hace daño.
 Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",En Incursiones: solo hace daño.
 Constricción,Wrap,Normal,Incoloro,Físico,15,2,90,Atrapa y daña varios turnos,"Weepinbell, Tentacool, Tangela",En Incursiones: el rival no puede retirarse en su próximo turno.
@@ -54,7 +54,7 @@ Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursio
 Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: el usuario se debilita.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
 Garra Metal,Metal Claw,Acero,Incoloro,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
-Gigadrenado,Giga Drain,Planta,Planta,Especial,75,4,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura la mitad del daño hecho.
+Gigadrenado,Giga Drain,Planta,Planta,Especial,75,4,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura 70 PS.
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,2,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival no puede retirarse en su próximo turno.
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",En Incursiones: solo hace daño.
 Gruñido,Growl,Normal,Incoloro,Estado,—,1,100,Ataque rival −1,"Bulbasaur, Charmander",En Incursiones: el Defensor hace 10 menos.
@@ -78,7 +78,7 @@ Luz Lunar,Moonlight,Hada,Psíquico,Estado,—,3,—,Cura la mitad de los PS máx
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
 Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.
-Megaagotar,Mega Drain,Planta,Planta,Especial,40,2,100,Cura la mitad del daño hecho,Vileplume,En Incursiones: cura la mitad del daño hecho.
+Megaagotar,Mega Drain,Planta,Planta,Especial,40,2,100,Cura la mitad del daño hecho,Vileplume,En Incursiones: cura 50 PS.
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
 Mordisco,Bite,Siniestro,Oscuridad,Físico,60,2,100,30 %: retroceso,"Ekans, Zubat, Growlithe",En Incursiones: solo hace daño.
@@ -106,7 +106,7 @@ Pulimento,Rock Polish,Roca,Lucha,Estado,—,0,—,Velocidad propia +2,Geodude,En
 Puya Nociva,Poison Jab,Veneno,Oscuridad,Físico,80,4,100,30 %: envenena,Arbok,"En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Puño Cometa,Comet Punch,Normal,Incoloro,Físico,18,2,85,Golpea de 2 a 5 veces,Kangaskhan,
 Puño Dinámico,Dynamic Punch,Lucha,Lucha,Físico,100,4,50,Confunde,Machamp,"En Incursiones: moneda; con cara hace daño y el Defensor queda Confundido, con cruz falla."
-Puño Drenaje,Drain Punch,Lucha,Lucha,Físico,75,4,100,Cura la mitad del daño hecho,Hitmonchan,En Incursiones: cura la mitad del daño hecho.
+Puño Drenaje,Drain Punch,Lucha,Lucha,Físico,75,4,100,Cura la mitad del daño hecho,Hitmonchan,En Incursiones: cura 60 PS.
 Puño Sombra,Shadow Punch,Fantasma,Oscuridad,Físico,60,2,—,No falla,Haunter,En Incursiones: solo hace daño.
 Púas Tóxicas,Toxic Spikes,Veneno,Oscuridad,Estado,—,3,—,Envenena a los rivales que entren,Nidorina,En Incursiones: envenena al rival que entra en combate.
 Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,En Incursiones: solo hace daño.
@@ -122,7 +122,7 @@ Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y d
 Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,1,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño y recibe 10 más. No recupera energía.
 Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,En Incursiones: solo hace daño.
 Rugido,Roar,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,Growlithe,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
-Salmuera,Brine,Agua,Agua,Especial,65,3,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,En Incursiones: doble daño si el rival tiene la mitad de PS o menos.
+Salmuera,Brine,Agua,Agua,Especial,65,3,100,Doble potencia si el rival tiene la mitad de PS o menos,Seadra,En Incursiones: doble daño si al rival le quedan 100 PS o menos.
 Somnífero,Sleep Powder,Planta,Planta,Estado,—,1,75,Duerme al rival,Gloom,"En Incursiones: con moneda, Dormido."
 Sumisión,Submission,Lucha,Lucha,Físico,80,2,80,El usuario recibe 1/4 del daño hecho,Poliwrath,En Incursiones: el usuario recibe 30.
 Supersónico,Supersonic,Normal,Incoloro,Estado,—,1,55,Confunde,"Zubat, Golbat, Magnemite, Goldeen","En Incursiones: con moneda, Confundido."

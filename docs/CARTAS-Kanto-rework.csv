@@ -1,7 +1,7 @@
 Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Coste 1,Daño 1,Texto 1,Ataque 2,Coste 2,Daño 2,Texto 2
 1,Bulbasaur,140,90,Planta,Fuego,—,0,,Gruñido,1,,"Mientras el Pokémon Defensor siga activo, sus ataques hacen 10 puntos de daño menos. Se acumula hasta un máximo de 40.",Látigo Cepa,1,90,
 2,Ivysaur,180,110,Planta,Fuego,—,1,,Drenadoras,2,,"Mientras el Pokémon Defensor siga activo, en cada chequeo Pokémon recibe 10 puntos de daño y tu Pokémon Activo se cura 10.",Hoja Afilada,2,110,
-3,Venusaur,310,150,Planta,Fuego,—,2,Espesura,Rayo Solar,3,180,Carga durante un turno y ataca en el siguiente.,Gigadrenado,4,140,Cura a este Pokémon la mitad del daño hecho.
+3,Venusaur,310,150,Planta,Fuego,—,2,Espesura,Rayo Solar,3,180,Carga durante un turno y ataca en el siguiente.,Gigadrenado,4,140,Cura 70 puntos de daño de este Pokémon.
 4,Charmander,120,70,Fuego,Agua,—,0,,Gruñido,1,,"Mientras el Pokémon Defensor siga activo, sus ataques hacen 10 puntos de daño menos. Se acumula hasta un máximo de 40.",Ascuas,1,80,
 5,Charmeleon,160,100,Fuego,Agua,—,1,,Pantallahumo,2,,"En los 2 próximos ataques del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla.",Lanzallamas,3,140,
 6,Charizard,290,130,Fuego,Agua,Planta −30,2,Mar Llamas,Cuchillada,3,140,,Onda Ígnea,4,160,
@@ -40,12 +40,12 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 39,Jigglypuff,140,70,Incoloro,Lucha,Oscuridad −30,0,,Canto,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Doblebofetón,1,80,
 40,Wigglytuff,290,120,Incoloro,Lucha,Oscuridad −30,1,,Doblebofetón,1,100,,Hipervoz,3,140,
 41,Zubat,100,60,Oscuridad,Rayo,Planta −30,0,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Mordisco,2,80,
-42,Golbat,280,100,Oscuridad,Rayo,Planta −30,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Chupavidas,4,130,Cura a este Pokémon la mitad del daño hecho.
-43,Oddish,150,60,Planta,Fuego,—,1,,Absorber,2,60,Cura a este Pokémon la mitad del daño hecho.,Polvo Veneno,2,,El Pokémon Defensor pasa a estar Envenenado.
+42,Golbat,280,100,Oscuridad,Rayo,Planta −30,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Chupavidas,4,130,Cura 60 puntos de daño de este Pokémon.
+43,Oddish,150,60,Planta,Fuego,—,1,,Absorber,2,60,Cura 30 puntos de daño de este Pokémon.,Polvo Veneno,2,,El Pokémon Defensor pasa a estar Envenenado.
 44,Gloom,180,90,Planta,Fuego,—,1,,Somnífero,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Ácido,1,90,
-45,Vileplume,300,130,Planta,Fuego,—,2,Clorofila,Megaagotar,2,100,Cura a este Pokémon la mitad del daño hecho.,,,,
-46,Paras,130,50,Planta,Fuego,—,0,,Absorber,2,60,Cura a este Pokémon la mitad del daño hecho.,Paralizador,2,,"Lanza una moneda. Si sale cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos."
-47,Parasect,280,100,Planta,Fuego,—,1,,Espora,2,,El Pokémon Defensor pasa a estar Dormido.,Chupavidas,4,130,Cura a este Pokémon la mitad del daño hecho.
+45,Vileplume,300,130,Planta,Fuego,—,2,Clorofila,Megaagotar,2,100,Cura 50 puntos de daño de este Pokémon.,,,,
+46,Paras,130,50,Planta,Fuego,—,0,,Absorber,2,60,Cura 30 puntos de daño de este Pokémon.,Paralizador,2,,"Lanza una moneda. Si sale cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos."
+47,Parasect,280,100,Planta,Fuego,—,1,,Espora,2,,El Pokémon Defensor pasa a estar Dormido.,Chupavidas,4,130,Cura 60 puntos de daño de este Pokémon.
 48,Venonat,150,70,Planta,Fuego,—,1,,Placaje,1,70,,Confusión,2,80,
 49,Venomoth,260,100,Planta,Fuego,Lucha −30,1,,Danza Aleteo,2,,"Mientras este Pokémon siga activo, hace 10 puntos de daño más y recibe 10 menos. Se acumula hasta un máximo de 40.",Tajo Aéreo,3,130,
 50,Diglett,70,50,Lucha,Planta,Rayo −30,0,,Arañazo,1,70,,Bofetón Lodo,2,50,"En el próximo ataque del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla."
@@ -105,7 +105,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 104,Cubone,170,60,Lucha,Planta,Rayo −30,1,,Hueso Palo,2,90,,,,,
 105,Marowak,300,110,Lucha,Planta,Rayo −30,3,,Hueso Palo,2,110,,Huesomerang,4,140,
 106,Hitmonlee,270,90,Lucha,Psíquico,—,1,,Patada Giro,2,120,,Patada Salto Alta,3,170,"Lanza una moneda. Si sale cruz, el ataque falla y este Pokémon recibe 50 puntos de daño."
-107,Hitmonchan,290,90,Lucha,Psíquico,—,1,,Megapuño,3,130,,Puño Drenaje,4,120,Cura a este Pokémon la mitad del daño hecho.
+107,Hitmonchan,290,90,Lucha,Psíquico,—,1,,Megapuño,3,130,,Puño Drenaje,4,120,Cura 60 puntos de daño de este Pokémon.
 108,Lickitung,290,110,Incoloro,Lucha,—,3,,Rizo Defensa,1,,"Mientras este Pokémon siga activo, recibe 10 puntos de daño menos. Se acumula hasta un máximo de 40.",Lenguetazo,1,70,
 109,Koffing,160,70,Oscuridad,Lucha,—,1,,Polución,2,70,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",,,,
 110,Weezing,310,120,Oscuridad,Lucha,—,2,,Doble Golpe,3,130,,Bomba Lodo,4,150,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado."
@@ -115,7 +115,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 114,Tangela,280,100,Planta,Fuego,—,2,,Látigo Cepa,1,100,,Constricción,2,60,El Pokémon Defensor no puede retirarse durante el próximo turno de tu rival.
 115,Kangaskhan,320,120,Incoloro,Lucha,—,2,,Látigo,1,,"Mientras el Pokémon Defensor siga activo, recibe 10 puntos de daño más. Se acumula hasta un máximo de 40.",Puño Cometa,2,100,
 116,Horsea,110,50,Agua,Rayo,—,0,,Pistola Agua,1,80,,Pantallahumo,2,,"En los 2 próximos ataques del Pokémon Defensor, tu rival lanza una moneda. Si sale cruz, el ataque falla."
-117,Seadra,250,90,Agua,Rayo,—,1,,Ciclón,1,100,,Salmuera,3,120,"Si al Pokémon Defensor le queda la mitad de PS o menos, este ataque hace el doble de daño."
+117,Seadra,250,90,Agua,Rayo,—,1,,Ciclón,1,100,,Salmuera,3,120,"Si al Pokémon Defensor le quedan 100 PS o menos, este ataque hace el doble de daño."
 118,Goldeen,140,60,Agua,Rayo,—,0,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Picotazo,1,70,
 119,Seaking,280,100,Agua,Rayo,—,1,,Acua Aro,2,,"Mientras este Pokémon siga activo, cúrale 20 puntos de daño en cada chequeo Pokémon.",Cornada,2,120,
 120,Staryu,120,60,Agua,Rayo,—,0,,Pistola Agua,1,80,,,,,

@@ -102,7 +102,7 @@ Bajan 1 energía respecto a su baremo (2 si el Pokémon se debilita).
 
 ## Ataques de daño que curan
 
-Curan la mitad del daño hecho y suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado, Chupavidas y Puño Drenaje 4.
+Curan una cantidad fija (en este TCG no se usa «la mitad»): Absorber 30, Megaagotar 50, Gigadrenado 70, Chupavidas y Puño Drenaje 60. Suben 1 energía respecto a su baremo: Absorber y Megaagotar 2; Gigadrenado, Chupavidas y Puño Drenaje 4.
 
 ## Ataques de daño que causan estados
 
@@ -119,6 +119,11 @@ Según la probabilidad del juego:
 - Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
 
 Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.
+
+## Umbrales de PS
+
+- Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.
+- Salmuera: doble daño si al Defensor le quedan 100 PS o menos.
 
 ## Tablas
 
