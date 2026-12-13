@@ -20,7 +20,7 @@ Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,1,90,Daño fijo de 20 PS,"
 Bombardeo,Barrage,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,Exeggcute,
 Bostezo,Yawn,Normal,Incoloro,Estado,—,1,—,El rival se duerme al final del turno siguiente,Slowbro,"En Incursiones: con moneda, Dormido."
 Brillo Mágico,Dazzling Gleam,Hada,Psíquico,Especial,80,3,100,—,Clefable,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
-Bucle Arena,Sand Tomb,Tierra,Lucha,Físico,35,1,85,Atrapa y daña varios turnos,"Sandslash, Dugtrio",En Incursiones: el rival no puede retirarse en su próximo turno.
+Bucle Arena,Sand Tomb,Tierra,Lucha,Físico,35,1,85,Atrapa y daña varios turnos,"Sandslash, Dugtrio",En Incursiones: el rival queda Apresado (ver DANO-Kanto.md).
 Burbuja,Bubble,Agua,Agua,Especial,40,1,100,10 %: Velocidad rival −1,"Squirtle, Poliwag",En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
 Cabezazo Zen,Zen Headbutt,Psíquico,Psíquico,Físico,80,3,90,20 %: retroceso del rival (pierde el turno),Slowbro,"En Incursiones: retroceso = el Defensor no puede atacar en el próximo turno del rival (2 monedas, todas cara)."
 Canto,Sing,Normal,Incoloro,Estado,—,1,55,Duerme al rival,Jigglypuff,"En Incursiones: con moneda, Dormido."
@@ -32,7 +32,7 @@ Chispa,Spark,Eléctrico,Rayo,Físico,65,2,100,30 %: paraliza,Magneton,"En Incurs
 Chupavidas,Leech Life,Bicho,Planta,Físico,80,3,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura 60 PS.
 Ciclón,Twister,Dragón,Dragón,Especial,40,1,100,20 %: retroceso,Seadra,"En Incursiones: retroceso = el Defensor no puede atacar en el próximo turno del rival (2 monedas, todas cara)."
 Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",En Incursiones: solo hace daño.
-Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Ekans, Weepinbell, Tentacool, Tangela",En Incursiones: el rival no puede retirarse en su próximo turno.
+Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Ekans, Weepinbell, Tentacool, Tangela",En Incursiones: el rival queda Apresado (ver DANO-Kanto.md).
 Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhydon, Seaking",
 Cuchillada,Slash,Normal,Incoloro,Físico,70,2,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",En Incursiones: solo hace daño.
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
@@ -55,7 +55,7 @@ Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Go
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
 Garra Metal,Metal Claw,Acero,Incoloro,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,2,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura 70 PS.
-Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival no puede retirarse en su próximo turno.
+Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival queda Apresado (ver DANO-Kanto.md).
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",En Incursiones: solo hace daño.
 Gruñido,Growl,Normal,Incoloro,Estado,—,1,100,Ataque rival −1,"Bulbasaur, Charmander",En Incursiones: el Defensor hace 10 menos.
 Hidrobomba,Hydro Pump,Agua,Agua,Especial,110,4,80,—,Blastoise,
