@@ -13,7 +13,7 @@ Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se d
 Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos.
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Diglett, Grimer, Muk","En Incursiones: en su próximo ataque, el rival lanza moneda; con cruz, falla."
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,En Incursiones: solo hace daño.
-Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,1,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 1.",Electrode,
+Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,1,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 1.",Electrode,"En Incursiones: coste 1, base 80, +20 por cada Energía en el coste de Retirada del rival."
 Bomba Huevo,Egg Bomb,Normal,Incoloro,Físico,100,4,75,—,Exeggutor,
 Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,3,100,30 %: envenena,"Victreebel, Muk, Weezing","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,1,90,Daño fijo de 20 PS,"Magnemite, Voltorb",

@@ -98,8 +98,8 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 97,Hypno,320,100,Psíquico,Oscuridad,—,2,,Hipnosis,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Pesadilla,2,,"Mientras el Pokémon Defensor siga Dormido, recibe 50 puntos de daño en cada chequeo Pokémon."
 98,Krabby,130,70,Agua,Rayo,—,1,,Agarre,2,90,,,,,
 99,Kingler,280,120,Agua,Rayo,—,2,,Vasta Guardia,3,,"Evita el próximo ataque de tu rival, contra tu Pokémon Activo y tu Banca. No puedes usarlo dos turnos seguidos.",Martillazo,4,150+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 80 puntos de daño más."
-100,Voltorb,130,60,Rayo,Lucha,—,0,,Bomba Sónica,1,30,,Onda Anómala,2,,"Mientras el Pokémon Defensor siga activo, sus ataques hacen 20 puntos de daño menos. Se acumula hasta un máximo de 40."
-101,Electrode,270,100,Rayo,Lucha,—,0,,Bola Voltio,1,80,"Hace 100, 110 o 130 puntos de daño si la retirada del Pokémon Defensor supera a la de este en 1, 2 o 3.",Pantalla Luz,3,,"Durante 3 turnos, tus Pokémon reciben 20 puntos de daño menos."
+100,Voltorb,130,60,Rayo,Lucha,—,0,,Bomba Sónica,1,30,"Este ataque siempre hace 30 puntos de daño: no le afectan la Debilidad, la Resistencia ni otros efectos que aumenten o reduzcan el daño.",Onda Anómala,2,,"Mientras el Pokémon Defensor siga activo, sus ataques hacen 20 puntos de daño menos. Se acumula hasta un máximo de 40."
+101,Electrode,270,100,Rayo,Lucha,—,0,,Bola Voltio,1,80+,Este ataque hace 20 puntos de daño más por cada Energía en el coste de Retirada del Pokémon Activo de tu rival.,Pantalla Luz,3,,"Durante 3 turnos, tus Pokémon reciben 20 puntos de daño menos."
 102,Exeggcute,160,60,Planta,Fuego,—,1,,Bombardeo,1,70,,,,,
 103,Exeggutor,310,120,Planta,Fuego,—,3,,Pisotón,2,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",Bomba Huevo,4,160,
 104,Cubone,170,60,Lucha,Planta,Rayo −30,1,,Hueso Palo,2,80,"Lanza 3 monedas. Si las 3 salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",,,,
