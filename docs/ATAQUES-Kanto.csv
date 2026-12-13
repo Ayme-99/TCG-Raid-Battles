@@ -32,7 +32,7 @@ Chispa,Spark,Eléctrico,Rayo,Físico,65,2,100,30 %: paraliza,Magneton,"En Incurs
 Chupavidas,Leech Life,Bicho,Planta,Físico,80,3,100,Cura la mitad del daño hecho,"Golbat, Parasect",En Incursiones: cura 60 PS.
 Ciclón,Twister,Dragón,Dragón,Especial,40,1,100,20 %: retroceso,Seadra,"En Incursiones: retroceso = el Defensor no puede atacar en el próximo turno del rival (2 monedas, todas cara)."
 Confusión,Confusion,Psíquico,Psíquico,Especial,50,2,100,10 %: confunde,"Butterfree, Venonat, Kadabra",En Incursiones: solo hace daño.
-Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Weepinbell, Tentacool, Tangela",En Incursiones: el rival no puede retirarse en su próximo turno.
+Constricción,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,"Ekans, Weepinbell, Tentacool, Tangela",En Incursiones: el rival no puede retirarse en su próximo turno.
 Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhydon, Seaking",
 Cuchillada,Slash,Normal,Incoloro,Físico,70,2,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",En Incursiones: solo hace daño.
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
@@ -117,7 +117,6 @@ Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
 Remolino,Whirlwind,Normal,Incoloro,Estado,—,2,—,Obliga a cambiar al rival,—,En Incursiones: el rival cambia de Pokémon y elige cuál entra.
 Rencor,Spite,Fantasma,Oscuridad,Estado,—,1,100,Quita PP al último movimiento del rival,Haunter,En Incursiones: el rival pierde 1 energía.
-Repetición,Wrap,Normal,Incoloro,Físico,15,1,90,Atrapa y daña varios turnos,Ekans,En los juegos en castellano es Constricción (mismo movimiento Wrap). En Incursiones: el rival no puede retirarse en su próximo turno.
 Rizo Defensa,Defense Curl,Normal,Incoloro,Estado,—,1,—,Defensa propia +1 y dobla Desenrollar,"Sandshrew, Clefairy, Lickitung",En Incursiones: recibe 10 menos.
 Rompecoraza,Shell Smash,Normal,Incoloro,Estado,—,1,—,"Ataque, At. Esp. y Velocidad +2; Defensa y Def. Esp. −1",Cloyster,En Incursiones: +20 de daño y recibe 10 más. No recupera energía.
 Rueda Fuego,Flame Wheel,Fuego,Fuego,Físico,60,2,100,10 %: quema,Rapidash,En Incursiones: solo hace daño.
