@@ -10,7 +10,7 @@ Nº,Carta,Ataque,Ofensiva,Golpes,Potencia,Daño,Manual
 5,Charmeleon,Pantallahumo,144,1,—,0,
 5,Charmeleon,Lanzallamas,144,1,90,130,
 6,Charizard,Cuchillada,193,1,70,130,
-6,Charizard,Onda Ígnea,193,1,95,150,
+6,Charizard,Onda Ígnea,193,1,95,110,sí
 7,Squirtle,Látigo,98,1,—,0,
 7,Squirtle,Burbuja,98,1,40,70,
 8,Wartortle,Refugio,128,1,—,0,
