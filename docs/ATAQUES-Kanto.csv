@@ -137,3 +137,4 @@ Tumba Rocas,Rock Tomb,Roca,Lucha,Físico,60,2,95,Velocidad rival −1,Onix,En In
 Vasta Guardia,Wide Guard,Roca,Lucha,Estado,—,3,—,Protege al equipo de ataques múltiples,Kingler,"En Incursiones: anula el próximo ataque del rival, sobre el Activo y la Banca. No se puede usar dos turnos seguidos."
 Velocidad Extrema,Extreme Speed,Normal,Incoloro,Físico,80,3,100,Actúa antes (prioridad),Arcanine,En Incursiones: solo hace daño.
 Ácido,Acid,Veneno,Oscuridad,Especial,40,1,100,10 %: Def. Especial rival −1,Gloom,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
+Aullido,Howl,Normal,Incoloro,Estado,—,1,—,Ataque propio +1,Arcanine,En Incursiones: +10 de daño.
