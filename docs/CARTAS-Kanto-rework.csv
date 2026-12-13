@@ -124,3 +124,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 123,Scyther,180,90,Planta,Fuego,Lucha −30,1,,Danza Espada,2,,"Mientras este Pokémon siga activo, sus ataques hacen 20 puntos de daño más. Se acumula hasta un máximo de 40.",Cuchillada,2,120+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más."
 124,Jynx,170,,Psíquico,Oscuridad,—,1,,Beso Amoroso,1,,"Lanza 2 monedas. Si al menos una sale cara, el Pokémon Defensor pasa a estar Dormido.",Beso Drenaje,2,100,Cura 50 puntos de daño de este Pokémon.
 125,Electabuzz,180,,Rayo,Lucha,—,1,,Impactrueno,1,90,,Trueno,4,150,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado."
+126,Magmar,180,,Fuego,Agua,—,1,,Ascuas,1,100,,Llamarada,4,160,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Quemado."
