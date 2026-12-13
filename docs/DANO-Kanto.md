@@ -77,7 +77,7 @@ Ataque Arena, Kinético y Pantallahumo: coste 2. En sus **2 próximos ataques**,
 
 Cantidades fijas, no la mitad de los PS máximos.
 
-- Luz Lunar: cura 150 PS, coste 3. Amortiguador: cura 100 PS, coste 3.
+- Luz Lunar: cura 150 PS, coste 3. Amortiguador: cura 150 PS, coste 3.
 - Acua Aro: cura 20 PS por turno mientras siga activo, coste 2.
 
 ## Protección y cambio
