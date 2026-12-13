@@ -43,7 +43,8 @@ Columna «Coste» de `ATAQUES-Kanto.csv`. Los ataques de daño cuestan **1 como 
 Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos recibido). Cada nivel del juego vale 10; Ataque y Ataque Esp. cuentan como un único daño. Se acumulan sobre el Pokémon Activo con un **tope de 40 puntos**.
 
 - Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).
-- Coste 2: Danza Espada, Barrera, Danza Aleteo.
+- Coste 2: Danza Espada, Danza Aleteo.
+- Barrera (Mr. Mime): coste 3, recibe 40 menos mientras siga activo, no se acumula.
 - Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
 
 ## Coste de los estados

@@ -113,7 +113,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <p><b>Coste 0</b> solo para los movimientos que suben la velocidad, que aquí recuperan energía (Agilidad, Pulimento). Excepción: Bomba Sónica 1. Los ataques que hacen daño <b>no suman energía por su efecto</b> (13-12-2026): el efecto ya va descontado en su potencia y el coste sale solo de la tabla.</p>
 <h3>Movimientos que mejoran al propio Pokémon</h3>
 <p>Cuestan <b>1 energía por cada 10 puntos</b> que mejoran (más daño hecho o menos recibido). Cada nivel del juego vale 10; Ataque y Ataque Esp. cuentan como un único daño. Se acumulan sobre el Pokémon Activo con un <b>tope de 40 puntos</b>.</p>
-<ul><li>Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).</li><li>Coste 2: Danza Espada, Barrera, Danza Aleteo.</li><li>Coste 0: Agilidad y Pulimento <b>recuperan 2 energías</b>.</li></ul>
+<ul><li>Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).</li><li>Coste 2: Danza Espada, Danza Aleteo.</li><li>Coste 0: Agilidad y Pulimento <b>recuperan 2 energías</b>.</li></ul>
 <h3>Coste de los estados</h3>
 <div class="scroll"><table><thead><tr><th>Efecto</th><th>Con moneda</th><th>Asegurado</th></tr></thead><tbody><tr><td>Dormido</td><td>1</td><td>2</td></tr><tr><td>Paralizado (2 turnos)</td><td>2</td><td>3</td></tr><tr><td>Confundido</td><td>1</td><td>2</td></tr><tr><td>Envenenado</td><td>1</td><td>2</td></tr><tr><td>Quemado</td><td>1</td><td>2</td></tr></tbody></table></div>
 <p>Pesadilla 2 (50 por chequeo mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados <b>no cambia</b> respecto al CORE.</p>
@@ -895,7 +895,7 @@ $("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span cla
 // ---------- Apartados a programar ----------
 const MOT={
 "Ciclón":["N","—","como Hipercolmillo: 2 monedas, el Defensor no puede atacar el próximo turno; el 20 % de amedrentar del juego se aproxima con 25 %"],
-"Barrera":["V","reduceDanoPropio","valor 20, igual que Pantalla Luz; comprobar que el esquema lo admite"],
+"Barrera":["V","reduceDanoPropio","valor 40, mientras siga activo, sin acumular; comprobar que el esquema lo admite"],
 "Rapidez":["N","—","ataque inmune a los efectos que hacen fallar a tus ataques (como Pantallahumo); revisar con Programación"],
 "Salmuera":["N","—","daño extra si el Defensor ya tiene algún contador de daño (+30); condición nueva"],
 "Polución":["N","envenenaDefensor + moneda","veneno con 1 moneda"],
