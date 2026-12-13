@@ -91,7 +91,7 @@ Paralizador,Stun Spore,Planta,Planta,Estado,—,2,75,Paraliza,Paras,"En Incursio
 Patada Giro,Rolling Kick,Lucha,Lucha,Físico,60,2,85,30 %: retroceso,Hitmonlee,"En Incursiones: retroceso = el Defensor no puede atacar en el próximo turno del rival (2 monedas, todas cara)."
 Patada Salto Alta,High Jump Kick,Lucha,Lucha,Físico,130,3,90,"Si falla, el usuario se hace daño",Hitmonlee,"En Incursiones: lanza moneda; con cruz, falla y el usuario recibe 50."
 Persecución,Pursuit,Siniestro,Oscuridad,Físico,40,1,100,Doble potencia si el rival se retira,Raticate,"En Incursiones: si el rival cambió de Pokémon Activo en su último turno, el doble de daño contra el que entró."
-Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 20 de daño por turno mientras el rival esté Dormido.
+Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 50 de daño por turno mientras el rival esté Dormido.
 Pico Taladro,Drill Peck,Volador,Incoloro,Físico,80,3,100,—,Fearow,
 Picotazo,Peck,Volador,Incoloro,Físico,35,1,100,—,"Spearow, Doduo, Goldeen",
 Picotazo Veneno,Poison Sting,Veneno,Oscuridad,Físico,15,1,100,30 %: envenena,"Weedle, Kakuna, Nidoran ♂, Nidorino, Tentacool, Tentacruel","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
