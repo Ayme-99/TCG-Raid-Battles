@@ -34,7 +34,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 33,Nidorino,150,100,Oscuridad,Lucha,—,1,,Picotazo Veneno,1,50,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",Cornada,2,100,
 34,Nidoking,290,130,Oscuridad,Lucha,Rayo −30,2,Rivalidad,Megacuerno,4,160,,,,,
 35,Clefairy,160,60,Psíquico,Oscuridad,—,0,,Rizo Defensa,1,,"Mientras este Pokémon siga en el Puesto Activo, recibe 10 puntos menos de daño de los ataques (antes de aplicar debilidad y resistencia). Se acumula hasta un máximo de 40.",Doblebofetón,1,40×,"Lanza 3 monedas. Este ataque golpea una vez por cada cara y hace 40 puntos de daño con cada golpe. Si no sale ninguna cara, golpea 5 veces."
-36,Clefable,310,130,Psíquico,Oscuridad,—,2,,Luz Lunar,3,,Cura 150 puntos de daño a este Pokémon.,Brillo Mágico,3,90,"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 50 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca."
+36,Clefable,310,130,Psíquico,Oscuridad,—,2,,Luz Lunar,3,,Cura 150 puntos de daño de este Pokémon.,Brillo Mágico,3,90,"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 50 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca."
 37,Vulpix,130,60,Fuego,Agua,—,0,,Rayo Confuso,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Ascuas,1,70,
 38,Ninetales,300,100,Fuego,Agua,—,1,,Giro Fuego,1,80,El Pokémon Defensor no puede retirarse durante el próximo turno de tu rival.,Lanzallamas,3,130,
 39,Jigglypuff,140,70,Incoloro,Lucha,Oscuridad −30,0,,Canto,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Doblebofetón,1,70,
