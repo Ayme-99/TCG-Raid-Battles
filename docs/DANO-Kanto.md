@@ -56,7 +56,7 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 | Envenenado | 1 | 2 |
 | Quemado | 1 | 2 |
 
-Pesadilla 2 (20 por turno mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
+Pesadilla 2 (50 por chequeo mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
 
 Los costes de estado son de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto.
 
