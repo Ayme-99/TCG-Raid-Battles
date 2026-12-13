@@ -129,7 +129,7 @@ Según la probabilidad del juego:
 - Monedas y porcentajes (13-12-2026): las monedas se acercan al porcentaje del juego. Solo en Envenenado y Quemado se redondea hacia arriba (30 %: una moneda).
 - Retroceso (13-12-2026): el Defensor no puede atacar durante el próximo turno del rival, como una parálisis de un turno. Las monedas se acercan al porcentaje del juego, todas tienen que salir cara: 10 %, tres monedas (Hipercolmillo, Hueso Palo); 20–30 %, dos monedas (Ciclón, Cabezazo Zen, Mordisco, Tajo Aéreo, Pisotón, Patada Giro).
 - Persecución (13-12-2026): si el rival cambió su Pokémon Activo en su último turno, el ataque dobla el daño contra el que acaba de entrar.
-- Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
+- Desenrollar, mismo coste: empieza en 60 y hace 60 más por cada vez consecutiva que se use.
 
 Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.
 
