@@ -9,6 +9,7 @@ Documento vigente del daño de las cartas normales (001–123). Decisiones de Ay
 - **Ofensiva:** Ataque + Ataque Esp. base de la especie (columna «Stats ofensivas» de `CARTAS-Kanto-tipos-PS.csv`).
 - **Potencia:** la del juego en Ultrasol/Ultraluna (7.ª generación), no la de Rojo Fuego/Verde Hoja.
 - **Golpes:** 2 en Doble Ataque, Doble Golpe, Doble Patada y Huesomerang; 3 (media de 2 a 5) en Ataque Furia, Bombardeo, Doblebofetón, Carámbano y Puño Cometa; 1 en el resto.
+- **Ataque Furia (13-12-2026):** tres monedas; cada cara es un golpe (daño de la carta = un golpe × caras). Con cero caras, daño máximo: 5 golpes.
 - **Ataques de estado:** 0 de daño, solo efecto.
 - **Daño fijo:** Bomba Sónica hace 30 (Magnemite y Voltorb). En el juego son 20 PS; se propuso además no aplicarle debilidad ni resistencia (por confirmar).
 - **Bola Voltio:** potencia base 40 (80 de daño en Electrode); +20 de potencia por cada punto de retirada que el rival supere a la del usuario (con Electrode, retirada 0: 80 / 100 / 110 / 130 de daño contra retirada 0 / 1 / 2 / 3). Coste 1.
