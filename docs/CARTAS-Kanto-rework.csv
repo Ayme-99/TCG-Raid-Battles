@@ -54,8 +54,8 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 53,Persian,250,90,Incoloro,Lucha,—,1,,Día de Pago,1,80,"Si ganas este combate, recibes 50 🪙 extra. Este efecto solo se aplica una vez por combate.",Cuchillada,2,110+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más."
 54,Psyduck,130,80,Agua,Rayo,—,1,,Látigo,1,,"Mientras el Pokémon Defensor siga en el Puesto Activo, recibe 10 puntos más de daño de los ataques (antes de aplicar Debilidad y Resistencia). Se acumula hasta un máximo de 40.",Hidropulso,2,90,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido."
 55,Golduck,290,110,Agua,Rayo,—,1,,Hidropulso,2,110,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",Acua Cola,3,140,
-56,Mankey,110,70,Lucha,Psíquico,—,0,,Golpe Kárate,2,80,,,,,
-57,Primeape,250,110,Lucha,Psíquico,—,1,,Golpe Kárate,2,100,,Tajo Cruzado,4,140,
+56,Mankey,110,70,Lucha,Psíquico,—,0,,Golpe Kárate,2,80+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 40 puntos de daño más.",,,,
+57,Primeape,250,110,Lucha,Psíquico,—,1,,Golpe Kárate,2,100+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 50 puntos de daño más.",Tajo Cruzado,4,140+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 70 puntos de daño más."
 58,Growlithe,130,70,Fuego,Agua,—,1,,Rugido,2,,Tu rival cambia su Pokémon Activo por el de su Banca que elija.,Mordisco,2,100,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 59,Arcanine,300,120,Fuego,Agua,—,2,,Velocidad Extrema,3,140,,Lanzallamas,3,150,
 60,Poliwag,110,60,Agua,Rayo,—,0,,Hipnosis,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Burbuja,1,50,"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 30 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca."
