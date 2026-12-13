@@ -6,7 +6,7 @@ Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
 Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,En Incursiones: recupera 2 energías.
 Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,3,—,Cura la mitad de los PS máximos,Chansey,En Incursiones: cura 150 PS.
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
-Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",En Incursiones: solo hace daño.
+Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix",En Incursiones: solo hace daño.
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se debilita,Graveler,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
