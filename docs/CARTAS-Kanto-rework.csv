@@ -27,9 +27,9 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 26,Raichu,250,100,Rayo,Lucha,—,0,,Onda Trueno,2,,"Lanza una moneda. Si sale cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos.",Rayo,3,140,
 27,Sandshrew,150,70,Lucha,Planta,Rayo −30,0,,Rizo Defensa,1,,"Mientras este Pokémon siga en el Puesto Activo, recibe 10 puntos menos de daño de los ataques (antes de aplicar debilidad y resistencia). Se acumula hasta un máximo de 40.",Desenrollar,1,60×,"Este ataque empieza haciendo 60 puntos de daño y hace 60 más por cada vez consecutiva que se use."
 28,Sandslash,290,120,Lucha,Planta,Rayo −30,1,,Bucle Arena,1,80,El Pokémon Defensor no puede retirarse durante el próximo turno de tu rival.,Cuchillada,2,110+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más."
-29,Nidoran ♀,130,60,Oscuridad,Lucha,—,0,,Arañazo,1,60,,Doble Patada,2,80,
-30,Nidorina,170,110,Oscuridad,Lucha,—,1,,Cargatóxica,2,100,"Si el Pokémon Defensor está Envenenado, este ataque hace el doble de daño.",Púas Tóxicas,3,,Cada Pokémon rival que entre en el Puesto Activo pasa a estar Envenenado.
-31,Nidoqueen,310,150,Oscuridad,Lucha,Rayo −30,2,Punto Tóxico,Cargatóxica,2,110,"Si el Pokémon Defensor está Envenenado, este ataque hace el doble de daño.",,,,
+29,Nidoran ♀,130,60,Oscuridad,Lucha,—,0,,Arañazo,1,60,,Doble Patada,2,40×,"Este ataque golpea 2 veces y hace 40 puntos de daño con cada golpe. Si el primer golpe deja Fuera de Combate al Pokémon Defensor, el nuevo Pokémon Defensor recibe el segundo."
+30,Nidorina,170,110,Oscuridad,Lucha,—,1,,Cargatóxica,2,100+,"Si el Pokémon Defensor está Envenenado, este ataque hace 100 puntos de daño más.",Púas Tóxicas,3,,"Cada vez que un Pokémon rival pase al Puesto Activo, pasa a estar Envenenado. Si un Pokémon D del rival pasa al Puesto Activo, retira las púas sin quedar Envenenado por ellas. No se acumula."
+31,Nidoqueen,310,150,Oscuridad,Lucha,Rayo −30,2,Punto Tóxico,Cargatóxica,2,110+,"Si el Pokémon Defensor está Envenenado, este ataque hace 110 puntos de daño más.",,,,
 32,Nidoran ♂,110,60,Oscuridad,Lucha,—,0,,Picotazo Veneno,1,40,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",Ataque Furia,1,70,
 33,Nidorino,150,100,Oscuridad,Lucha,—,1,,Picotazo Veneno,1,50,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",Cornada,2,100,
 34,Nidoking,290,130,Oscuridad,Lucha,Rayo −30,2,Rivalidad,Megacuerno,4,160,,,,,

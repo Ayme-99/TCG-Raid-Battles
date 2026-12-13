@@ -10,6 +10,7 @@ Documento vigente del daño de las cartas normales (001–123). Decisiones de Ay
 - **Potencia:** la del juego en Ultrasol/Ultraluna (7.ª generación), no la de Rojo Fuego/Verde Hoja.
 - **Golpes:** 2 en Doble Ataque, Doble Golpe, Doble Patada y Huesomerang; 3 (media de 2 a 5) en Ataque Furia, Bombardeo, Doblebofetón, Carámbano y Puño Cometa; 1 en el resto.
 - **Sin «doblar» ni «la mitad» en el texto de las cartas (13-12-2026):** se escriben cantidades fijas («X puntos de daño más»). Desenrollar hace 60 más por cada uso consecutivo. Cuchillada de Sandslash: 110+, +60.
+- **Varios golpes (13-12-2026):** cada golpe cuenta como un daño aparte, así que activa cada vez los efectos al recibir daño (p. ej. Punto Tóxico). Doble Patada: 40 + 40.
 - **Ataque Furia (13-12-2026):** tres monedas; cada cara es un golpe (daño de la carta = un golpe × caras). Con cero caras, daño máximo: 5 golpes.
 - **Ataques de estado:** 0 de daño, solo efecto.
 - **Daño fijo:** Bomba Sónica hace 30 (Magnemite y Voltorb). En el juego son 20 PS; se propuso además no aplicarle debilidad ni resistencia (por confirmar).
