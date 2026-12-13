@@ -77,7 +77,7 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 76,Golem,320,150,Lucha,Planta,Rayo −30,3,Robustez,Explosión,3,170,"Este Pokémon queda Fuera de Combate. Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 90 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca.",,,,
 77,Ponyta,150,60,Fuego,Agua,—,0,,Giro Fuego,1,80,El Pokémon Defensor pasa a estar Apresado.,,,,
 78,Rapidash,270,110,Fuego,Agua,—,1,,Rueda Fuego,2,110,,Infierno,4,150,"Lanza una moneda. Si sale cruz, este ataque no hace nada. Si sale cara, el Pokémon Defensor pasa a estar Quemado."
-79,Slowpoke,170,80,Agua,Rayo,—,1,,Hidropulso,2,90,,,,,
+79,Slowpoke,170,80,Agua,Rayo,—,1,,Hidropulso,2,90,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",,,,
 80,Slowbro,330,120,Agua,Rayo,—,2,,Bostezo,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Cabezazo Zen,3,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 81,Magnemite,130,60,Rayo,Lucha,—,1,,Supersónico,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",Bomba Sónica,1,30,
 82,Magneton,270,100,Rayo,Lucha,—,1,,Chispa,2,120,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor queda Paralizado durante sus próximos 2 turnos.",Triataque,3,130,"Lanza 3 monedas. Si las tres salen cara, el Pokémon Defensor pasa a estar Paralizado. Si las tres salen cruz, pasa a estar Quemado."
