@@ -114,11 +114,19 @@ Según la probabilidad del juego:
 
 ## Resto de ataques de daño con efecto
 
-- Solo daño, mismo coste: retroceso, críticos, los que no fallan, bajadas de estadísticas del 10–20 %, Persecución, Tornado, Velocidad Extrema y Día de Pago.
+- Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (140+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.
+- Onda Ígnea (Charizard): además, 40 a un Pokémon de la Banca (13-12-2026).
+- Solo daño, mismo coste: retroceso, los que no fallan, bajadas de estadísticas del 10–20 %, Persecución, Tornado, Velocidad Extrema y Día de Pago.
 - +1 energía: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
 - Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.
 
 Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.
+
+## Cómo se revisan las cartas (13-12-2026)
+
+- Propuesta por línea evolutiva; no se guarda nada hasta que Ayme la apruebe.
+- Ningún efecto se quita sin avisar antes.
+- Se pueden proponer ataques nuevos, con la redacción de las plantillas de texto.
 
 ## Umbrales de PS
 
