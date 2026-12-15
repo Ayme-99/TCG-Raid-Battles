@@ -127,3 +127,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 126,Magmar,180,,Fuego,Agua,—,1,,Ascuas,1,100,,Llamarada,4,160,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Quemado."
 127,Pinsir,210,,Planta,Fuego,—,2,,Agarre,2,110,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado.",Tijera X,3,130,
 128,Tauros,210,,Incoloro,Lucha,—,2,,Furia,1,60,"Mientras este Pokémon siga activo, cada vez que reciba daño de un ataque, sus ataques hacen 10 puntos de daño más (antes de aplicar Debilidad y Resistencia). Se acumula hasta un máximo de 40.",Cornada,2,100,
+129,Magikarp,80,,Agua,Rayo,—,1,,Salpicadura,1,,No hace nada.,Placaje,1,30,
