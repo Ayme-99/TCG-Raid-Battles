@@ -125,7 +125,7 @@ Según la probabilidad del juego:
 - Día de Pago (Meowth, Persian): 50 de dinero (antes 10), una vez por combate. En la carta, la moneda se escribe 🪙 (icono de la app: `app/assets/campana/ui/icono_dinero.svg`).
 - Triataque (Dugtrio, Magneton, Dodrio): conserva los estados (13-12-2026). Tres monedas: tres caras, Paralizado; tres cruces, Quemado.
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
-- Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el umbral de las habilidades de los iniciales: 100 PS o menos, +40.
+- Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el mismo criterio que las habilidades de los iniciales (umbral: un tercio de los PS de la carta, redondeado a la decena): 50 PS o menos, +40.
 - Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.
 - Solo daño, mismo coste: los que no fallan, bajadas de estadísticas del 10–20 %, Tornado, Velocidad Extrema y Día de Pago.
 - Sin energía extra: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Giro Fuego y Bucle Arena (dejan Apresado), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
@@ -148,7 +148,7 @@ Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; 
 
 - Absorbe Agua (Poliwrath): cura 60, 1/4 de sus PS máximos como en el juego (13-12-2026).
 
-- Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.
+- Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): +40 de daño cuando a los PS les queda un tercio o menos, redondeado a la decena (decidido el 15-12-2026): Espesura 80 PS (Venusaur, 230), Mar Llamas 70 PS (Charizard, 210), Torrente 80 PS (Blastoise, 250) y Enjambre 50 PS (Beedrill, 160).
 - Rivalidad (Nidoking): +50 contra Pokémon de Fase 2 y Pokémon ex (antes: +20 solo contra Fase 2).
 - Salmuera: doble daño si al Defensor le quedan 100 PS o menos.
 
