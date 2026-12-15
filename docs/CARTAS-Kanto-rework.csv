@@ -130,3 +130,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 129,Magikarp,80,,Agua,Rayo,—,1,,Salpicadura,1,,No hace nada.,Placaje,1,30,
 130,Gyarados,240,,Agua,Rayo,—,3,,Mordisco,2,120,,Golpe,3,160,Este Pokémon pasa a estar Confundido.
 131,Lapras,270,,Agua,Rayo,—,3,,Neblina,1,,"Mientras este Pokémon siga activo, los efectos de los ataques del rival no pueden reducir el daño de sus ataques.",Canto Helado,1,90,
+132,Ditto,130,,Incoloro,Lucha,—,1,,Transformación,0,,"Elige 1 ataque del Pokémon Activo de tu rival. Si este Pokémon tiene la energía necesaria para ese ataque, lo usa como si fuera suyo.",,,,
