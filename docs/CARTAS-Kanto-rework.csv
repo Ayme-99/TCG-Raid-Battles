@@ -151,3 +151,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 150,Mewtwo,250,,Psíquico,Oscuridad,—,2,,Psicoonda,2,60+,Lanza 2 monedas. Este ataque hace 60 puntos de daño más por cada cara.,Recuperación,3,,Cura 130 puntos de daño de este Pokémon.
 151,Mew,260,,Psíquico,Oscuridad,—,0,,Transformación,0,,"Elige 1 ataque del Pokémon Activo de tu rival. Si este Pokémon tiene la energía necesaria para ese ataque, lo usa como si fuera suyo.",Clonatipo,1,,"Elige 1 Pokémon en juego (tuyo o de tu rival). Mientras este Pokémon siga activo, su tipo, Debilidad y Resistencia pasan a ser los del Pokémon elegido."
 3,Venusaur ex,310,,Planta,Fuego,—,3,,Síntesis,3,,"Cura 160 puntos de daño de este Pokémon.",Danza Pétalo,3,190,"Este Pokémon pasa a estar Confundido."
+6,Charizard ex,290,,Fuego,Agua,Planta −30,3,,Ataque Ala,2,140,,Envite Ígneo,3,190,"Este Pokémon también se hace 60 puntos de daño a sí mismo."
