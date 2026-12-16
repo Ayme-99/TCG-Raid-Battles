@@ -146,3 +146,6 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 144,Articuno,280,,Agua,Rayo,—,2,,Viento Afín,1,,Durante 4 turnos, contando este, tus Pokémon no pagan coste de Retirada.,Nieve Polvo,1,90,"Lanza 3 monedas. Si las 3 salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival."
 145,Zapdos,230,,Rayo,Rayo,—,2,,Impactrueno,1,100,,Pico Taladro,3,140,
 146,Moltres,230,,Fuego,Agua,Planta −30,2,,Ascuas,1,100,,Ataque Aéreo,4,200,Carga durante un turno y ataca en el siguiente.
+147,Dratini,120,,Dragón,—,—,1,,Ciclón,1,70,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",Constricción,1,50,El Pokémon Defensor pasa a estar Apresado.
+148,Dragonair,170,,Dragón,—,—,1,,Furia Dragón,1,40,"Este ataque siempre hace 40 puntos de daño: no le afectan la Debilidad, la Resistencia ni otros efectos que aumenten o reduzcan el daño.",Cola Dragón,2,110,"El rival cambia a su Pokémon Activo por un Pokémon de su Banca que él elija. Si no tiene Pokémon en la Banca, no ocurre nada."
+149,Dragonite,250,,Dragón,—,—,3,Fuerza Mental,Carga Dragón,4,170,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",,,,
