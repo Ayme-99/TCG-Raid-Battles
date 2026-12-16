@@ -135,3 +135,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 134,Vaporeon,250,,Agua,Rayo,—,1,,Pistola Agua,1,90,,Acua Aro,2,,"Mientras este Pokémon siga activo, cura 20 puntos de daño de este Pokémon en cada chequeo Pokémon. No se acumula."
 135,Jolteon,190,,Rayo,Lucha,—,1,,Impactrueno,1,90,,Colmillo Rayo,2,120,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado."
 136,Flareon,210,,Fuego,Agua,—,1,,Pantalla Humo,1,,"En su próximo turno, si el Pokémon Defensor ataca, lanza una moneda. Si sale cruz, ese ataque no hace nada.",Ascuas,1,100,
+137,Porygon,210,,Incoloro,Lucha,—,1,,Conversión,1,,"Elige 1 Pokémon en juego (tuyo o de tu rival). Mientras este Pokémon siga activo, su tipo, Debilidad y Resistencia pasan a ser los del Pokémon elegido.",Placaje,1,80,
