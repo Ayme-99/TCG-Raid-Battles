@@ -160,3 +160,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 22,Fearow ex,250,,Incoloro,Rayo,Lucha −30,1,Vista Lince,Pico Taladro,3,140,,,,,
 24,Arbok ex,270,,Oscuridad,Lucha,—,2,Intimidación,Lanzamugre,4,180,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Envenenado. Si ambas salen cruz, este ataque no hace nada.",,,,
 25,Pikachu ex,190,,Rayo,Lucha,—,1,,Doble Equipo,2,,"Durante los 2 próximos turnos de tu rival, si el Pokémon Defensor intenta atacar, tu rival lanza una moneda. Si sale cruz, ese ataque no hace nada.",Rayo,3,130,"Lanza 3 monedas. Si las 3 salen cara, el Pokémon Defensor pasa a estar Paralizado."
+26,Raichu ex,250,,Rayo,Lucha,—,1,Pararrayos,Puño Trueno,2,150,"Lanza 3 monedas. Si las 3 salen cara, el Pokémon Defensor pasa a estar Paralizado.",,,,
