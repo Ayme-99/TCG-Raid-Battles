@@ -21,3 +21,4 @@ Decidido por Ayme el 12-12-2026. Los datos por carta (235: 151 normales y 84 ex)
 
 - Implementar las resistencias en el motor y en `catalog/campana/`.
 - Daño de los ataques y costes de energía con la nueva escala de PS.
+- Revisar dar resistencia a Agua −30 a algunas cartas de tipo Planta, como en el TCG (propuesto por Ayme el 2026-12-18). Hoy ninguna carta resiste Agua, y las 14 cartas débiles a Agua son todas de tipo Fuego. Afecta a Anegar de Psyduck ex y a Piel Seca de Parasect ex.
