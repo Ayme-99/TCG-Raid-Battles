@@ -183,3 +183,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 68,Machamp ex,310,,Lucha,Psíquico,—,3,,Golpe Kárate,2,120+,"Lanza 2 monedas. Si ambas salen cara, este ataque hace 60 puntos de daño más.",Fuerza,3,160,
 71,Victreebel ex,270,,Planta,Fuego,—,2,,Somnífero,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Ciclón de Hojas,2,140,"Lanza una moneda. Si sale cara, durante los 2 próximos turnos de tu rival, si el Pokémon Defensor intenta atacar, tu rival lanza una moneda. Si sale cruz, ese ataque no hace nada."
 73,Tentacruel ex,320,,Agua,Rayo,—,2,Lodo Líquido,Bomba Lodo,3,150,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",,,,
+76,Golem ex,320,,Lucha,Planta,Rayo −30,4,,Lanzarrocas,2,120,,Terremoto,4,130,"Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 60 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca."
