@@ -200,3 +200,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 101,Electrode ex,270,,Rayo,Lucha,—,1,Detonación,Bola Voltio,2,140+,"Este ataque hace 20 puntos de daño más por cada Energía en el coste de Retirada del Pokémon Activo de tu rival.",,,,
 103,Exeggutor ex,310,,Planta,Fuego,—,4,Cosecha,Bomba Huevo,4,190,,,,,
 105,Marowak ex,300,,Lucha,Planta,Rayo −30,4,Cabeza Roca,Doble Filo,3,170,"Este Pokémon también se hace 60 puntos de daño a sí mismo.",,,,
+106,Hitmonlee ex,270,,Lucha,Psíquico,—,2,,Megapatada,3,180,"Lanza una moneda. Si sale cruz, este ataque no hace nada.",Doble Patada,4,90×,"Este ataque golpea 2 veces y hace 90 puntos de daño con cada golpe. Si el primer golpe deja Fuera de Combate al Pokémon Defensor, el nuevo Pokémon Defensor recibe el segundo."
