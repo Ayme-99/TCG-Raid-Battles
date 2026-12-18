@@ -57,11 +57,11 @@ Leyenda de las tablas: **ANULADO** (deja de valer), **CAMBIA** (se reescribe en 
 
 ## 4. Choques y avisos (sin resolver aquí)
 
-- **Mapa y salvajes (Programación y Arte).** Hay nodos pensados para salvajes: bifurcaciones Pidgey/Rattata, Weedle/Caterpie y Spearow/Nidoran♂, salvajes opcionales de las Rutas 2 norte, 3 y 4, la galería del Monte Moon (Paras) y el nodo opcional de Zubat/Geodude. Hay que decidir qué los sustituye. No lo toco.
-- **PS entre combates.** D-20 se contradice: §4 «Reglas del recorrido» y §10.2 dicen que los PS **se restauran** entre combates; §4 «Partida de campaña» dice que el daño **se arrastra** (22-11). Es la duda (d) de Ayme.
+- **Mapa y salvajes (Programación y Arte).** Hay nodos pensados para salvajes: bifurcaciones Pidgey/Rattata, Weedle/Caterpie y Spearow/Nidoran♂, salvajes opcionales de las Rutas 2 norte, 3 y 4, la galería del Monte Moon (Paras) y el nodo opcional de Zubat/Geodude. Hay que decidir qué los sustituye. No lo toco. **Dirección de Ayme (18-12):** serán combates contra entrenadores, y la recompensa podrá ser dinero o sobres; falta definir cuántos, dónde y qué paga cada uno.
+- **PS entre combates.** D-20 se contradice: §4 «Reglas del recorrido» y §10.2 dicen que los PS **se restauran** entre combates; §4 «Partida de campaña» dice que el daño **se arrastra** (22-11). Es la duda (d) de Ayme. **18-12:** no queda definido y se volverá a valorar.
 - **Conservar el % de vida al evolucionar (§2.1, §10.6).** Con fusión, la carta nueva nace de otras copias. Mi propuesta es que nazca con PS completos, lo que anula esa regla; queda **por decidir** (ver 5).
-- **Piedra Luna.** D-20 dice una sola, que se coge sola en el Monte Moon y no se repone. La evolución por fusión pide una piedra por evolución, y una sola no basta (Ayme ya lo dijo el 28-11). Propuesta de la economía: una gratis en Monte Moon y comprable en Azulona.
-- **Escala de PS.** Con la escala de 400 (Bulbasaur 140, Venusaur ex 310), la Poción de 20 PS y los −10 de Gruñido de D-20 se quedan cortos. Lo de las cartas es de Diseño de cartas; la Poción y los objetos, de Campaña.
+- **Piedra Luna.** D-20 dice una sola, que se coge sola en el Monte Moon y no se repone. La evolución por fusión pide una piedra por evolución, y una sola no basta (Ayme ya lo dijo el 28-11). **CERRADO (Ayme, 18-12):** la Piedra Luna se podrá comprar en la tienda u obtener en sobres. Falta el precio y en qué sobres.
+- **Escala de PS.** Con la escala de 400 (Bulbasaur 140, Venusaur ex 310), la Poción de 20 PS y los −10 de Gruñido de D-20 se quedan cortos. Lo de las cartas es de Diseño de cartas; la Poción y los objetos, de Campaña. **Ayme (18-12):** hay que definir valores nuevos para las pociones (punto 5).
 - **Puntos (aviso a Negocio, sin tocar).** Los topes por hito incluyen «salvaje 100» y la tienda de puntos sigue; ninguna idea de la campaña de sobres roza la monetización por ahora.
 - **Fuente de verdad.** `flujo-de-trabajo.md` y `contexto-para-nuevos.md` dicen que «D-20 §10 es la fuente de verdad del modo campaña». Con la serie nueva eso deja de ser cierto para economía, sobres y evolución. Lo cambia Dirección.
 
@@ -85,11 +85,11 @@ Un documento por tema. Cada uno lleva su registro de decisiones al final (CERRAD
 
 ## 6. Cerrado / Por decidir
 
-**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
+**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; la Piedra Luna se compra en la tienda o sale de sobres; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
 
 **Por decidir (Ayme):**
 
 1. Si este orden es correcto, y quién pasa a Dirección el cambio de «fuente de verdad».
-2. Qué sustituye a los nodos de salvaje (§4).
+2. Detalle de los combates contra entrenadores que sustituyen a los salvajes (§4): cuántos, dónde y qué pagan.
 3. Las dudas (a) combate, (b) inicio, (c) qué reciben los jefes, (d) arrastre de vida y (e) combates por ruta.
 4. La propuesta de punto 1 (copias) y la de punto 2 (economía), pendientes de confirmar.
