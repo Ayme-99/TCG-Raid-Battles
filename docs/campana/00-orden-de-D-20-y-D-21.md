@@ -86,7 +86,7 @@ Un documento por tema. Cada uno lleva su registro de decisiones al final (CERRAD
 
 ## 6. Cerrado / Por decidir
 
-**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; se mantiene la evolución anterior (XP, medallas, piedras) y la XP se consigue con cartas, no con dinero; la XP de combate desaparece; los salvajes se sustituyen por entrenadores; completar la Pokédex es haber tenido una carta de cada Pokémon; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; la Piedra Luna se compra en la tienda o sale de sobres; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
+**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; se mantiene la evolución anterior (XP, medallas, piedras) y la XP se consigue con cartas, no con dinero; la XP de combate desaparece; se puede canjear la última copia de una carta, con un aviso de que ya no queda ninguna; los salvajes se sustituyen por entrenadores; completar la Pokédex es haber tenido una carta de cada Pokémon; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; la Piedra Luna se compra en la tienda o sale de sobres; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
 
 **Por decidir (Ayme):**
 
@@ -95,4 +95,3 @@ Un documento por tema. Cada uno lleva su registro de decisiones al final (CERRAD
 3. Las dudas (a) combate, (b) inicio, (c) qué reciben los jefes y (e) combates por ruta.
 4. Los PS entre combates (arrastrar o restaurar).
 5. Los valores de XP de cada carta al canjearla, los precios (sobres, copia suelta, piedras, Piedra Lunar), los valores de las pociones y las revanchas.
-6. Si se puede canjear la única copia que se tiene de una carta (propuesta: sí, con aviso).
