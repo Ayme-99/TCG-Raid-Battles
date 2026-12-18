@@ -8,7 +8,8 @@ Estado: **borrador del departamento de Campaña (producto y economía), 2026-12-
 2. Se combate en **rutas y contra entrenadores, líderes y jefes**. No hay hierba alta, salvajes ni captura.
 3. Ganar combates da **dinero**; con dinero se compran **sobres**; los sobres dan **cartas de Pokémon y objetos**.
 4. Se mantiene la **evolución anterior** (XP, medallas mínimas y piedras), pero **la XP se consigue con cartas**: se canjean las repetidas. El dinero compra sobres, no XP. (Ayme, 18-12; sustituye a la «fusión de copias», propuesta del mismo día que no se cerró.)
-5. Meta: **completar la Pokédex** (151 + ex; 235 cartas en `CARTAS-Kanto-tipos-PS.csv`).
+5. Meta: **completar la Pokédex** (151 + ex; 235 cartas en `CARTAS-Kanto-tipos-PS.csv`). **Completar significa haber tenido una carta de cada Pokémon a lo largo de la partida** (Ayme, 18-12): una carta ya registrada no se pierde aunque luego se canjee.
+6. La **XP de combate desaparece**; los nodos de salvaje se sustituyen por **combates contra entrenadores**; cada carta tendrá su valor de XP al canjearla (valores por definir) (Ayme, 18-12).
 
 Leyenda de las tablas: **ANULADO** (deja de valer), **CAMBIA** (se reescribe en la serie nueva), **SE MANTIENE** (sigue en D-20 o D-21 tal cual).
 
@@ -19,13 +20,13 @@ Leyenda de las tablas: **ANULADO** (deja de valer), **CAMBIA** (se reescribe en 
 | Cabecera y notas | Notas de Negocio, tabla de piezas | CAMBIA | La tabla de piezas se queda como histórico de lo construido; el estado de la campaña pasa a la serie nueva. |
 | 1 | Idea | CAMBIA | «Eliges inicial, capturas Pokémon…» se reescribe: campaña de sobres, aparte de las incursiones. Lo de «comparte el catálogo de jefes y la moneda (los puntos)» sigue (los puntos no se tocan). |
 | 2 | Pokémon de campaña (campos, equipo de 6) | SE MANTIENE | Equipo de 6 (1 activo + 5 banca) y ficha de carta siguen. El campo `categoriaCaptura` queda **ANULADO**. «PC» CAMBIA: pasa a ser la **colección** (con copias). |
-| 2.1 | Progresión: XP y evolución | **SE MANTIENE / CAMBIA** | **SE MANTIENE:** reserva común de XP, `xpEvolucion`, evolución desde el menú del equipo, conservar el % de vida, medallas mínimas, piedras, piedra ex (con dinero) y medallas de los ex (2/3/4). **CAMBIA:** de dónde sale la XP: de **canjear cartas**, no de combatir (la XP de combate 10/20/30 queda **ANULADA**, por confirmar). |
+| 2.1 | Progresión: XP y evolución | **SE MANTIENE / CAMBIA** | **SE MANTIENE:** reserva común de XP, `xpEvolucion`, evolución desde el menú del equipo, conservar el % de vida, medallas mínimas, piedras, piedra ex (con dinero) y medallas de los ex (2/3/4). **CAMBIA:** de dónde sale la XP: de **canjear cartas**, no de combatir (la XP de combate 10/20/30 queda **ANULADA**, CERRADO). |
 | 3.1–3.4 | Energía, turno, tipos, IA | SE MANTIENE | Sin cambios hasta que Ayme conteste si el combate es el 1 contra 1 de D-20 §3 (duda a). |
 | 3.5 | Baremo de PS y daños | **ANULADO** | Sustituido por la escala de 400 PS y k = 1,1 (`CARTAS-Kanto-tipos-PS.csv`, `DANO-Kanto.md`). Lo lleva Diseño de cartas. |
 | 3.6 | Efectos de ataque | SE MANTIENE (con aviso) | Es de Diseño de cartas y Programación. Aviso: `DANO-Kanto.md` ya describe Apresado distinto (se libera siempre al tercer turno). |
 | 4 · tabla de nodos | Combate contra salvaje o entrenador | CAMBIA | «Salvaje» desaparece: el nodo de combate es contra entrenador, líder o jefe. «Bifurcación» pierde el sentido de «elegir qué salvaje» (ver §4). |
 | 4 · Modelo, tramos 1 y 2, Liga, líderes, rivales | Mapa | SE MANTIENE | Se queda en D-20. Hay que revisar los nodos de salvaje (ver §4). |
-| 4 · Reglas del recorrido | Reglas | CAMBIA | Quedan sin efecto «capturar es opcional» y «derrotar Pokémon da XP» (por confirmar). Dinero y puntos siguen. |
+| 4 · Reglas del recorrido | Reglas | CAMBIA | Quedan sin efecto «capturar es opcional» y «derrotar Pokémon da XP». Dinero y puntos siguen. |
 | 4 · Partida de campaña | Guardado, captura, XP, tienda | CAMBIA | **ANULADO:** captura, Pokéball con moneda, categorías, XP de combate, repetir salvajes. **SE MANTIENE:** derrota, dinero por entrenador, guardado, puntos (topes), piedras evolutivas, reserva común de XP y evolución desde el menú. |
 | 4 · Jefes | Serie NN/20, llamada de aliado | SE MANTIENE / CAMBIA | Serie, lista A y llamada de aliado siguen. «Capturable la primera vez» **ANULADO**: qué reciben los jefes está por decidir (duda c). |
 | 5 | Puntos y tienda | SE MANTIENE | La tienda de puntos no se toca. Las compras con dinero se reescriben en la serie nueva (sobres, objetos, piedras). |
@@ -51,13 +52,13 @@ Leyenda de las tablas: **ANULADO** (deja de valer), **CAMBIA** (se reescribe en 
 | 1.2, 1.3, 2.1–2.3 | Puntos, topes, tienda de puntos | SE MANTIENE | No se tocan. Aviso a Negocio: el hito «salvaje 100» de los topes ya no tiene combate al que aplicarse. |
 | 2.4 | Sobres (de la tienda de puntos) | SE MANTIENE | Es otro producto (formato digital, 1.000 puntos). Riesgo de confusión de nombre con el sobre de campaña. |
 | 2.5 | Piedra ex y cuenta de dinero | CAMBIA | Piedra ex a 2.000 y medallas de los ex siguen. «12 ex» y «cuello de botella de capturas y XP» **ANULADOS**; la cuenta de dinero se rehace con sobres, y la XP sale del canje. |
-| 3 | «Mis cartas» (Pokédex) | CAMBIA | Una carta se registra al **obtenerla** (sobre o compra), no al capturar; la Pokédex pasa a ser la meta del juego. «Un jefe capturado registra la carta normal» queda por decidir con (c). |
+| 3 | «Mis cartas» (Pokédex) | CAMBIA | Una carta se registra al **obtenerla** (sobre o compra), no al capturar, y **sigue registrada aunque luego se canjee** (Ayme, 18-12); la Pokédex pasa a ser la meta del juego. «Un jefe capturado registra la carta normal» queda por decidir con (c). |
 | 4 | Tutorial y comunicación | CAMBIA | El primer combate ya no es un salvaje con captura y la mochila ya no gira en torno a Pokéballs. Se reescribe cuando se cierren inicio y primeros sobres (duda b). |
 | 5, 6 | Cambios en otros documentos y preguntas | CAMBIA | Quedan desfasados; se sustituyen por las listas de la serie nueva. |
 
 ## 4. Choques y avisos (sin resolver aquí)
 
-- **Mapa y salvajes (Programación y Arte).** Hay nodos pensados para salvajes: bifurcaciones Pidgey/Rattata, Weedle/Caterpie y Spearow/Nidoran♂, salvajes opcionales de las Rutas 2 norte, 3 y 4, la galería del Monte Moon (Paras) y el nodo opcional de Zubat/Geodude. Hay que decidir qué los sustituye. No lo toco. **Dirección de Ayme (18-12):** serán combates contra entrenadores, y la recompensa podrá ser dinero o sobres; falta definir cuántos, dónde y qué paga cada uno.
+- **Mapa y salvajes (Programación y Arte).** Hay nodos pensados para salvajes: bifurcaciones Pidgey/Rattata, Weedle/Caterpie y Spearow/Nidoran♂, salvajes opcionales de las Rutas 2 norte, 3 y 4, la galería del Monte Moon (Paras) y el nodo opcional de Zubat/Geodude. Hay que decidir qué los sustituye. No lo toco. **CERRADO (Ayme, 18-12):** los nodos de salvaje se sustituyen por combates contra entrenadores; la recompensa podrá ser dinero o sobres. Falta definir cuántos, dónde y qué paga cada uno, cuando estén hechas las cartas.
 - **PS entre combates.** D-20 se contradice: §4 «Reglas del recorrido» y §10.2 dicen que los PS **se restauran** entre combates; §4 «Partida de campaña» dice que el daño **se arrastra** (22-11). Es la duda (d) de Ayme. **18-12:** no queda definido y se volverá a valorar.
 - **Conservar el % de vida al evolucionar.** Con la XP se evoluciona la misma carta, así que la regla se mantiene y no hay choque.
 - **Piedra Luna.** D-20 dice una sola, que se coge sola en el Monte Moon y no se repone. Una piedra se gasta por evolución, y una sola no basta (Ayme ya lo dijo el 28-11). **CERRADO (Ayme, 18-12):** la Piedra Luna se podrá comprar en la tienda u obtener en sobres. Falta el precio y en qué sobres.
@@ -85,12 +86,13 @@ Un documento por tema. Cada uno lleva su registro de decisiones al final (CERRAD
 
 ## 6. Cerrado / Por decidir
 
-**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; se mantiene la evolución anterior (XP, medallas, piedras) y la XP se consigue con cartas, no con dinero; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; la Piedra Luna se compra en la tienda o sale de sobres; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
+**Cerrado (Ayme, 18-12-2026):** el giro de §1 completo; se mantiene la evolución anterior (XP, medallas, piedras) y la XP se consigue con cartas, no con dinero; la XP de combate desaparece; los salvajes se sustituyen por entrenadores; completar la Pokédex es haber tenido una carta de cada Pokémon; la curva de dinero (1.000 de salida, 2.060 en el tramo 1, +150 por tramo, 21.680); la piedra ex se compra con dinero; la Piedra Luna se compra en la tienda o sale de sobres; se mantienen las medallas mínimas; la monetización no se toca; cantidades fijas, sin «doblar» ni «la mitad».
 
 **Por decidir (Ayme):**
 
 1. Si este orden es correcto, y quién pasa a Dirección el cambio de «fuente de verdad».
-2. Detalle de los combates contra entrenadores que sustituyen a los salvajes (§4): cuántos, dónde y qué pagan.
-3. Las dudas (a) combate, (b) inicio, (c) qué reciben los jefes, (d) arrastre de vida y (e) combates por ruta.
-4. Cuánta XP vale cada carta canjeada, si la XP de combate desaparece del todo y si se puede canjear la última copia (propuesta: no).
-5. La propuesta de economía (precios, revanchas, qué entra en «completar»).
+2. Cuántos entrenadores hay por ruta, qué pagan y cuándo el premio es un sobre (tras crear las cartas).
+3. Las dudas (a) combate, (b) inicio, (c) qué reciben los jefes y (e) combates por ruta.
+4. Los PS entre combates (arrastrar o restaurar).
+5. Los valores de XP de cada carta al canjearla, los precios (sobres, copia suelta, piedras, Piedra Lunar), los valores de las pociones y las revanchas.
+6. Si se puede canjear la única copia que se tiene de una carta (propuesta: sí, con aviso).
