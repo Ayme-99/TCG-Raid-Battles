@@ -193,4 +193,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 87,Dewgong ex,320,,Agua,Rayo,—,3,Sebo,Rayo Aurora,2,130,"Mientras el Pokémon Defensor siga activo, sus ataques hacen 10 puntos de daño menos. Se acumula hasta un máximo de 40.",,,,
 89,Muk ex,330,,Oscuridad,Lucha,—,3,Toque Tóxico,Bofetón Lodo,1,70,"En su próximo turno, si el Pokémon Defensor ataca, lanza una moneda. Si sale cruz, ese ataque no hace nada.",,,,
 91,Cloyster ex,320,,Agua,Rayo,—,3,Caparazón,Chuzos,3,160,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",,,,
-94,Gengar ex,250,,Oscuridad,Lucha,Incoloro −30,1,,Puño Sombra,2,140,"Este ataque no se ve afectado por los efectos que hacen fallar a tus ataques.",Bola Sombra,3,160,
+94,Gengar ex,250,,Oscuridad,Lucha,Incoloro −30,1,,Mismodestino,2,,"Durante el próximo turno de tu rival, si este Pokémon queda Fuera de Combate por el daño de un ataque, el Pokémon Atacante también queda Fuera de Combate.",Bola Sombra,3,160,
