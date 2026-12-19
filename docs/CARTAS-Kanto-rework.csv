@@ -211,3 +211,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 117,Seadra ex,250,,Agua,Rayo,—,2,Punto Tóxico,Pulso Dragón,3,170,,,,,
 119,Seaking ex,280,,Agua,Rayo,—,2,Velo Agua,Cascada,3,160,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",,,,
 121,Starmie ex,290,,Agua,Rayo,—,2,Cura Natural,Hidrobomba,3,200,"Lanza una moneda. Si sale cruz, este ataque no hace nada.",,,,
+122,Mr. Mime ex,280,,Psíquico,Oscuridad,Lucha −30,2,,Imitación,2,,"Este Pokémon gana la habilidad del Pokémon Activo del rival mientras siga activo. Si el rival no tiene ninguna habilidad, este ataque no hace nada.",Mimético,2,,"Este Pokémon sustituye este ataque por el último ataque del Pokémon Defensor mientras siga activo, y se paga su coste normal. Si el Pokémon Defensor aún no ha atacado, este ataque no hace nada."
