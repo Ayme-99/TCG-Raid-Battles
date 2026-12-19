@@ -225,3 +225,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 134,Vaporeon ex,330,,Agua,Rayo,—,2,Absorbe Agua,Hidropulso,2,130,Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.
 135,Jolteon ex,280,,Rayo,Lucha,—,2,Absorbe Electricidad,Colmillo Rayo,2,140,Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.
 136,Flareon ex,290,,Fuego,Agua,—,2,Absorbe Fuego,Envite Ígneo,3,200,Este Pokémon también se hace 70 puntos de daño a sí mismo.
+137,Porygon ex,270,,Incoloro,Lucha,—,2,,Levitón,1,,Durante 3 turnos, este Pokémon no recibe daño de los ataques [F] del rival. No se acumula.,Doble Rayo,2,140,
