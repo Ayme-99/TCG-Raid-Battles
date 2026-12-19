@@ -217,3 +217,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 125,Electabuzz ex,260,,Rayo,Lucha,—,2,,Pantalla Luz,3,,"Durante 3 turnos, todos tus Pokémon, en el Puesto Activo y en Banca, reciben 20 puntos de daño menos. No se acumula.",Puño Trueno,3,160,
 126,Magmar ex,260,,Fuego,Agua,—,2,,Humareda,3,130,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Quemado. Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 70 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca.",Puño Fuego,3,170,
 127,Pinsir ex,290,,Planta,Fuego,—,3,,Danza Espada,2,,"Mientras este Pokémon siga activo, sus ataques hacen 20 puntos de daño más. Se acumula hasta un máximo de 40.",Tijera X,3,170,
+128,Tauros ex,290,,Incoloro,Lucha,—,3,,Golpe,3,200,Este Pokémon pasa a estar Confundido.,Gigaimpacto,4,220,"Durante tu próximo turno, este Pokémon no puede atacar ni retirarse."
