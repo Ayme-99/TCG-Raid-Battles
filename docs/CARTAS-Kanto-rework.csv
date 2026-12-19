@@ -228,3 +228,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 137,Porygon ex,270,,Incoloro,Lucha,—,2,,Levitón,1,,"Mientras este Pokémon siga activo, pierde su Debilidad y su Resistencia pasa a ser [F] −30.",Doble Rayo,2,140,
 139,Omastar ex,320,,Agua,Planta,Fuego −30,3,Caparazón,Pedrada,3,80×,"Lanza 3 monedas. Este ataque golpea una vez por cada cara y hace 80 puntos de daño con cada golpe. Si no sale ninguna cara, golpea 5 veces.",,,,
 141,Kabutops ex,290,,Lucha,Planta,Fuego −30,3,Armadura Batalla,Acua Jet,1,110,,,,,
+142,Aerodactyl ex,280,,Lucha,Rayo,—,2,,Avalancha,2,140,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",Caída Libre,3,130,"Carga durante un turno, evita el daño y los efectos mientras tanto y ataca en el siguiente. Durante ese turno, el Pokémon Defensor no puede atacar."
