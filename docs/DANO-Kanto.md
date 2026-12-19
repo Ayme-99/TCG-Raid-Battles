@@ -44,6 +44,7 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 
 - Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).
 - Coste 2: Danza Espada, Barrera, Danza Aleteo.
+- Barrera (Mr. Mime): coste 2, recibe 20 menos mientras siga activo, se acumula hasta 40.
 - Coste 0: Agilidad y Pulimento **recuperan 2 energías**.
 
 ## Coste de los estados
@@ -56,7 +57,7 @@ Cuestan **1 energía por cada 10 puntos** que mejoran (más daño hecho o menos 
 | Envenenado | 1 | 2 |
 | Quemado | 1 | 2 |
 
-Pesadilla 2 (20 por turno mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
+Pesadilla 2 (50 por chequeo mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados **no cambia** respecto al CORE.
 
 Los costes de estado son de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto.
 
@@ -77,7 +78,7 @@ Ataque Arena, Kinético y Pantallahumo: coste 2. En sus **2 próximos ataques**,
 
 Cantidades fijas, no la mitad de los PS máximos.
 
-- Luz Lunar: cura 150 PS, coste 3. Amortiguador: cura 100 PS, coste 3.
+- Luz Lunar: cura 150 PS, coste 3. Amortiguador: cura 150 PS, coste 3.
 - Acua Aro: cura 20 PS por turno mientras siga activo, coste 2.
 
 ## Protección y cambio
@@ -124,7 +125,7 @@ Según la probabilidad del juego:
 - Día de Pago (Meowth, Persian): 50 de dinero (antes 10), una vez por combate. En la carta, la moneda se escribe 🪙 (icono de la app: `app/assets/campana/ui/icono_dinero.svg`).
 - Triataque (Dugtrio, Magneton, Dodrio): conserva los estados (13-12-2026). Tres monedas: tres caras, Paralizado; tres cruces, Quemado.
 - Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).
-- Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el umbral de las habilidades de los iniciales: 100 PS o menos, +40.
+- Doble Ataque (Beedrill): conserva el veneno con dos monedas (13-12-2026). Enjambre usa el mismo criterio que las habilidades de los iniciales (umbral: un tercio de los PS de la carta, redondeado a la decena): 60 PS o menos, +40.
 - Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.
 - Solo daño, mismo coste: los que no fallan, bajadas de estadísticas del 10–20 %, Tornado, Velocidad Extrema y Día de Pago.
 - Sin energía extra: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Giro Fuego y Bucle Arena (dejan Apresado), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).
@@ -143,7 +144,11 @@ Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; 
 
 ## Umbrales de PS
 
-- Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.
+- Agallas (Machamp): +70 con una condición especial (en el juego, Ataque +50 %) (13-12-2026).
+
+- Absorbe Agua (Poliwrath): cura 60, 1/4 de sus PS máximos como en el juego (13-12-2026).
+
+- Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): +40 de daño cuando a los PS les queda un tercio o menos, redondeado a la decena (decidido el 15-12-2026): Espesura 80 PS (Venusaur, 230), Mar Llamas 70 PS (Charizard, 210), Torrente 80 PS (Blastoise, 250) y Enjambre 60 PS (Beedrill, 160).
 - Rivalidad (Nidoking): +50 contra Pokémon de Fase 2 y Pokémon ex (antes: +20 solo contra Fase 2).
 - Salmuera: doble daño si al Defensor le quedan 100 PS o menos.
 

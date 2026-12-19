@@ -6,14 +6,14 @@ Agarre,Vice Grip,Normal,Incoloro,Físico,55,2,100,—,Krabby,
 Agilidad,Agility,Psíquico,Psíquico,Estado,—,0,—,Velocidad propia +2,Dodrio,En Incursiones: recupera 2 energías.
 Amortiguador,Soft Boiled,Normal,Incoloro,Estado,—,3,—,Cura la mitad de los PS máximos,Chansey,En Incursiones: cura 150 PS.
 Arañazo,Scratch,Normal,Incoloro,Físico,40,1,100,—,"Nidoran ♀, Diglett, Meowth",
-Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix, Ponyta",En Incursiones: solo hace daño.
+Ascuas,Ember,Fuego,Fuego,Especial,40,1,100,10 %: quema,"Charmander, Vulpix",En Incursiones: solo hace daño.
 Ataque Arena,Sand Attack,Tierra,Lucha,Estado,—,2,100,Precisión rival −1,Pidgey,"En Incursiones: en sus 2 próximos ataques, el rival lanza moneda; con cruz, falla."
 Ataque Furia,Fury Attack,Normal,Incoloro,Físico,15,1,85,Golpea de 2 a 5 veces,"Spearow, Fearow, Nidoran ♂",
 Autodestrucción,Self Destruct,Normal,Incoloro,Físico,200,3,100,El usuario se debilita,Graveler,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
-Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos.
+Barrera,Barrier,Psíquico,Psíquico,Estado,—,2,—,Defensa propia +2,Mr. Mime,En Incursiones: recibe 20 menos mientras siga activo. Se acumula hasta 40.
 Bofetón Lodo,Mud Slap,Tierra,Lucha,Especial,20,1,100,Precisión rival −1,"Diglett, Grimer, Muk","En Incursiones: en su próximo ataque, el rival lanza moneda; con cruz, falla."
 Bola Sombra,Shadow Ball,Fantasma,Oscuridad,Especial,80,3,100,20 %: Def. Especial rival −1,Gengar,En Incursiones: solo hace daño.
-Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,1,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 1.",Electrode,
+Bola Voltio,Electro Ball,Eléctrico,Rayo,Especial,40,1,100,"Base 40, +20 por cada punto de retirada que el rival supere a la del usuario. Coste 1.",Electrode,"En Incursiones: coste 1, base 80, +20 por cada Energía en el coste de Retirada del rival."
 Bomba Huevo,Egg Bomb,Normal,Incoloro,Físico,100,4,75,—,Exeggutor,
 Bomba Lodo,Sludge Bomb,Veneno,Oscuridad,Especial,90,3,100,30 %: envenena,"Victreebel, Muk, Weezing","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
 Bomba Sónica,Sonic Boom,Normal,Incoloro,Especial,—,1,90,Daño fijo de 20 PS,"Magnemite, Voltorb",
@@ -37,7 +37,7 @@ Cornada,Horn Attack,Normal,Incoloro,Físico,65,2,100,—,"Nidorino, Rhyhorn, Rhy
 Cuchillada,Slash,Normal,Incoloro,Físico,70,2,100,Crítico más probable,"Charizard, Sandslash, Persian, Scyther",En Incursiones: solo hace daño.
 Danza Aleteo,Quiver Dance,Bicho,Planta,Estado,—,2,—,"At. Esp., Def. Esp. y Velocidad propias +1",Venomoth,En Incursiones: +10 de daño y recibe 10 menos. No recupera energía.
 Danza Espada,Swords Dance,Normal,Incoloro,Estado,—,2,—,Ataque propio +2,"Farfetch’d, Scyther",En Incursiones: +20 de daño.
-Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
+Danza Lluvia,Rain Dance,Agua,Agua,Estado,—,2,—,Lluvia 5 turnos: sube Agua y baja Fuego,Poliwhirl,"En Incursiones: durante 3 turnos, contando este, los ataques de Agua hacen 20 más y los de Fuego 20 menos (ambos equipos)."
 Danza Pluma,Feather Dance,Volador,Incoloro,Estado,—,2,100,Ataque rival −2,Pidgeotto,En Incursiones: el Defensor hace 20 menos.
 Desarrollo,Growth,Normal,Incoloro,Estado,—,1,—,Ataque y At. Esp. propios +1,Bellsprout,En Incursiones: +10 de daño.
 Desenrollar,Rollout,Roca,Lucha,Físico,30,1,90,Se repite 5 turnos y dobla su potencia cada vez,Sandshrew,"En Incursiones: hace 60 más por cada vez consecutiva que se use."
@@ -53,7 +53,7 @@ Día de Pago,Pay Day,Normal,Incoloro,Físico,40,1,100,Da dinero al terminar el c
 Espora,Spore,Planta,Planta,Estado,—,2,100,Duerme al rival,Parasect,En Incursiones: Dormido asegurado.
 Explosión,Explosion,Normal,Incoloro,Físico,250,3,100,El usuario se debilita,Golem,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
 Fortaleza,Harden,Normal,Incoloro,Estado,—,1,—,Defensa propia +1,"Metapod, Kakuna",En Incursiones: recibe 10 menos.
-Garra Metal,Metal Claw,Acero,Incoloro,Físico,50,2,95,10 %: Ataque propio +1,Kingler,En Incursiones: solo hace daño.
+Martillazo,Crabhammer,Agua,Agua,Físico,100,4,90,Crítico más probable,Kingler,"En Incursiones: 2 monedas, si ambas salen cara hace 80 más."
 Gigadrenado,Giga Drain,Planta,Planta,Especial,75,2,100,Cura la mitad del daño hecho,Venusaur,En Incursiones: cura 70 PS.
 Giro Fuego,Fire Spin,Fuego,Fuego,Especial,35,1,85,Atrapa y daña varios turnos,"Ninetales, Ponyta",En Incursiones: el rival queda Apresado (ver DANO-Kanto.md).
 Golpe Kárate,Karate Chop,Lucha,Lucha,Físico,50,2,100,Crítico más probable,"Mankey, Primeape, Machop, Machoke",En Incursiones: solo hace daño.
@@ -77,7 +77,7 @@ Lodo Tóxico,No existe,—,—,—,—,2,—,—,Grimer,"En Incursiones: Envenen
 Luz Lunar,Moonlight,Hada,Psíquico,Estado,—,3,—,Cura la mitad de los PS máximos (varía con el clima),Clefable,En Incursiones: cura 100 PS.
 Látigo,Tail Whip,Normal,Incoloro,Estado,—,1,100,Defensa rival −1,"Squirtle, Rattata, Pikachu, Psyduck, Kangaskhan",En Incursiones: el Defensor recibe 10 más.
 Látigo Cepa,Vine Whip,Planta,Planta,Físico,45,1,100,—,"Bulbasaur, Bellsprout, Tangela",
-Machada,Hammer Arm,Lucha,Lucha,Físico,100,3,90,Velocidad propia −1,Rhydon,En Incursiones: después pierdes 1 energía.
+Machada,Hammer Arm,Lucha,Lucha,Físico,100,4,90,Velocidad propia −1,Rhydon,
 Megaagotar,Mega Drain,Planta,Planta,Especial,40,1,100,Cura la mitad del daño hecho,Vileplume,En Incursiones: cura 50 PS.
 Megacuerno,Megahorn,Bicho,Planta,Físico,120,4,85,—,Nidoking,
 Megapuño,Mega Punch,Normal,Incoloro,Físico,80,3,85,—,Hitmonchan,
@@ -91,7 +91,7 @@ Paralizador,Stun Spore,Planta,Planta,Estado,—,2,75,Paraliza,Paras,"En Incursio
 Patada Giro,Rolling Kick,Lucha,Lucha,Físico,60,2,85,30 %: retroceso,Hitmonlee,"En Incursiones: retroceso = el Defensor no puede atacar en el próximo turno del rival (2 monedas, todas cara)."
 Patada Salto Alta,High Jump Kick,Lucha,Lucha,Físico,130,3,90,"Si falla, el usuario se hace daño",Hitmonlee,"En Incursiones: lanza moneda; con cruz, falla y el usuario recibe 50."
 Persecución,Pursuit,Siniestro,Oscuridad,Físico,40,1,100,Doble potencia si el rival se retira,Raticate,"En Incursiones: si el rival cambió de Pokémon Activo en su último turno, el doble de daño contra el que entró."
-Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 20 de daño por turno mientras el rival esté Dormido.
+Pesadilla,Nightmare,Fantasma,Oscuridad,Estado,—,2,100,Un rival dormido pierde PS cada turno,Hypno,En Incursiones: 50 de daño por turno mientras el rival esté Dormido.
 Pico Taladro,Drill Peck,Volador,Incoloro,Físico,80,3,100,—,Fearow,
 Picotazo,Peck,Volador,Incoloro,Físico,35,1,100,—,"Spearow, Doduo, Goldeen",
 Picotazo Veneno,Poison Sting,Veneno,Oscuridad,Físico,15,1,100,30 %: envenena,"Weedle, Kakuna, Nidoran ♂, Nidorino, Tentacool, Tentacruel","En Incursiones: moneda; con cara, el Defensor queda Envenenado."
@@ -111,7 +111,7 @@ Puño Sombra,Shadow Punch,Fantasma,Oscuridad,Físico,60,2,—,No falla,Haunter,E
 Púas Tóxicas,Toxic Spikes,Veneno,Oscuridad,Estado,—,3,—,Envenena a los rivales que entren,Nidorina,En Incursiones: envenena al rival que entra en combate.
 Rapidez,Swift,Normal,Incoloro,Especial,60,2,—,No falla,Starmie,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
 Rayo,Thunderbolt,Eléctrico,Rayo,Especial,90,3,100,10 %: paraliza,Raichu,En Incursiones: solo hace daño.
-Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,En Incursiones: solo hace daño.
+Rayo Burbuja,Bubble Beam,Agua,Agua,Especial,65,2,100,10 %: Velocidad rival −1,Poliwhirl,"En Incursiones: 3 monedas; si las tres salen cara, el rival pierde 1 de energía."
 Rayo Confuso,Confuse Ray,Fantasma,Oscuridad,Estado,—,1,100,Confunde,"Vulpix, Starmie","En Incursiones: con moneda, Confundido."
 Rayo Solar,Solar Beam,Planta,Planta,Especial,120,3,100,Carga un turno y ataca en el siguiente,Venusaur,En Incursiones: carga un turno y ataca en el siguiente.
 Refugio,Withdraw,Agua,Agua,Estado,—,1,—,Defensa propia +1,"Wartortle, Shellder",En Incursiones: recibe 10 menos.
@@ -137,3 +137,4 @@ Tumba Rocas,Rock Tomb,Roca,Lucha,Físico,60,2,95,Velocidad rival −1,Onix,En In
 Vasta Guardia,Wide Guard,Roca,Lucha,Estado,—,3,—,Protege al equipo de ataques múltiples,Kingler,"En Incursiones: anula el próximo ataque del rival, sobre el Activo y la Banca. No se puede usar dos turnos seguidos."
 Velocidad Extrema,Extreme Speed,Normal,Incoloro,Físico,80,3,100,Actúa antes (prioridad),Arcanine,En Incursiones: solo hace daño.
 Ácido,Acid,Veneno,Oscuridad,Especial,40,1,100,10 %: Def. Especial rival −1,Gloom,En Incursiones: ataque en área. 75 % del daño al Activo y la mitad de eso a 1 Pokémon de la Banca.
+Aullido,Howl,Normal,Incoloro,Estado,—,1,—,Ataque propio +1,Arcanine,En Incursiones: +10 de daño.

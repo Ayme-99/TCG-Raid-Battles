@@ -116,7 +116,7 @@ td.ej{font-size:.88em;color:var(--mute)}
 <ul><li>Coste 1: Desarrollo, Fortaleza, Refugio, Rizo Defensa y Rompecoraza (+20 de daño, recibe 10 más: mejora neta de 10).</li><li>Coste 2: Danza Espada, Barrera, Danza Aleteo.</li><li>Coste 0: Agilidad y Pulimento <b>recuperan 2 energías</b>.</li></ul>
 <h3>Coste de los estados</h3>
 <div class="scroll"><table><thead><tr><th>Efecto</th><th>Con moneda</th><th>Asegurado</th></tr></thead><tbody><tr><td>Dormido</td><td>1</td><td>2</td></tr><tr><td>Paralizado (2 turnos)</td><td>2</td><td>3</td></tr><tr><td>Confundido</td><td>1</td><td>2</td></tr><tr><td>Envenenado</td><td>1</td><td>2</td></tr><tr><td>Quemado</td><td>1</td><td>2</td></tr></tbody></table></div>
-<p>Pesadilla 2 (20 por turno mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados <b>no cambia</b> respecto al CORE.</p>
+<p>Pesadilla 2 (50 por chequeo mientras esté Dormido), Drenadoras 2 (drena 10 por turno), Púas Tóxicas 3 (envenena al entrar en combate). El daño de los estados <b>no cambia</b> respecto al CORE.</p>
 <p>Los costes de estado son de ataques que solo aplican el estado; los que además hacen daño se valoran en conjunto.</p>
 <h3>Movimientos que bajan estadísticas al rival</h3>
 <p>Misma regla que las mejoras propias: <b>1 energía por cada 10 puntos</b>, con tope de 40.</p>
@@ -142,10 +142,13 @@ td.ej{font-size:.88em;color:var(--mute)}
 <h3>Resto de ataques de daño con efecto</h3>
 <ul><li>Críticos altos: conservan el efecto. «Lanza 2 monedas. Si ambas salen cara, este ataque hace X puntos de daño más», con X = la mitad del daño base, redondeada a decenas (×1,5). Aprobado en Cuchillada (130+, +70) el 13-12-2026; en Hoja Afilada, Golpe Kárate, Tajo Cruzado y Tajo Umbrío, por confirmar carta a carta.</li><li>Hidropulso (Wartortle): conserva la confusión con dos monedas (13-12-2026).</li><li>Ataques en área (13-12-2026): en los juegos, si alcanzan a varios rivales hacen el 75 % del daño. En Incursiones el Activo recibe ese 75 % y un Pokémon de la Banca, la mitad de esa cifra (redondeado a decenas; no se aplica Debilidad ni Resistencia en Banca). Son ataques en área: Hoja Afilada, Burbuja, Onda Ígnea, Ácido, Ciclón, Rapidez, Brillo Mágico, Hipervoz, Explosión, Autodestrucción. En Explosión y Autodestrucción no se daña al equipo propio.</li><li>Solo daño, mismo coste: los que no fallan, bajadas de estadísticas del 10–20 %, Tornado, Velocidad Extrema y Día de Pago.</li><li>Sin energía extra: Bofetón Lodo (el rival lanza moneda en su próximo ataque), Tumba Rocas (el rival pierde 1 energía), Constricción, Repetición, Giro Fuego y Bucle Arena (el rival no puede retirarse en su próximo turno), Cargatóxica, Infortunio y Salmuera (doble daño si se cumple su condición).</li><li>Monedas y porcentajes (13-12-2026): las monedas se acercan al porcentaje del juego. Solo en Envenenado y Quemado se redondea hacia arriba (30 %: una moneda).</li><li>Retroceso (13-12-2026): el Defensor no puede atacar durante el próximo turno del rival, como una parálisis de un turno. Las monedas se acercan al porcentaje del juego, todas tienen que salir cara: 10 %, tres monedas (Hipercolmillo, Hueso Palo); 20–30 %, dos monedas (Ciclón, Cabezazo Zen, Mordisco, Tajo Aéreo, Pisotón, Patada Giro).</li><li>Persecución (13-12-2026): si el rival cambió su Pokémon Activo en su último turno, el ataque dobla el daño contra el que acaba de entrar.</li><li>Desenrollar, mismo coste: el daño se dobla cada turno seguido, máximo 3 veces.</li></ul>
 <p>Tipos de los ataques de Hada y Acero: Brillo Mágico y Luz Lunar son Psíquico; Garra Metal es Incoloro.</p>
-<h3>Cómo se revisan las cartas (13-12-2026)</h3>
+<h3>Mecánicas por incorporar (19-12-2026)</h3>
+<p>Ideas de Ayme para el motor, apuntadas según van saliendo. Todavía no están programadas ni equilibradas.</p>
+<ul><li><b>Reserva de energía del combate:</b> un combate empieza con <b>10 energías de equipo</b> (la reserva común de D-20 §3.1). Habrá <b>objetos que aumenten esa capacidad máxima</b>. Por decidir: si el objeto sube solo el tope o también la reserva inicial, y si se acumulan varios.</li><li><b>Fósiles:</b> propuesta de Ayme (19-12-2026) para añadir Fósiles que permitan evolucionar a Kabuto y Omanyte, de modo que <b>Kabutops y Omastar pasarían a ser Fase 2</b>. Por decidir: qué es el Fósil (carta, objeto, otra cosa), cómo se obtiene, qué fase pasan a tener Kabuto y Omanyte, si Aerodactyl entra en el mismo sistema, y cómo se rehacen las cartas ya publicadas (Omastar ex y Kabutops ex salieron como Fase 1).</li></ul>
+<h3>Revisión exhaustiva pendiente (19-12-2026)</h3><p>Decidida por Ayme: cuando estén hechas todas las cartas, se revisan <b>una a una, todas</b>. Hasta entonces no se corrigen las cartas ya publicadas. Puntos ya detectados para esa revisión:</p><ul><li>Cartas ex corregidas solo en el repositorio, no en PokeCardMaker: Tauros ex (Golpe 170 y Gigaimpacto 190, por ofensiva 202), Lapras ex (Canto Helado 1 energía y 110), Omastar ex (Pedrada 2 energías) y Aerodactyl ex (Caída Libre 2 energías).</li><li>Colmillo Rayo (Jolteon ex): el efecto de parálisis por moneda no encaja con la regla del 10 % (solo daño). Por decidir.</li><li>Levitón (Porygon ex): coste sin definir en el CORE (hoy 1 energía).</li><li>Fósiles: si se aprueban, Omastar ex y Kabutops ex pasan a Fase 2 y se rehacen.</li><li>Desenrollar: el CORE dice que dobla el daño, y la regla fija que «doblar» no es mecánica.</li></ul><h3>Cómo se revisan las cartas (13-12-2026)</h3>
 <ul><li>Propuesta por línea evolutiva; no se guarda nada hasta que Ayme la apruebe.</li><li>Ningún efecto se quita sin avisar antes.</li><li>Se pueden proponer ataques nuevos, con la redacción de las plantillas de texto.</li></ul>
 <h3>Umbrales de PS</h3>
-<ul><li>Habilidades de los iniciales (Espesura, Mar Llamas, Torrente): con 100 PS o menos, +40 de daño.</li><li>Rivalidad (Nidoking): +50 contra Pokémon de Fase 2 y Pokémon ex (antes: +20 solo contra Fase 2).</li><li>Salmuera: doble daño si al Defensor le quedan 100 PS o menos.</li></ul>
+<ul><li>Habilidades de los iniciales (Espesura, Mar Llamas, Torrente, y también Enjambre): +40 de daño cuando a los PS les queda un tercio o menos, redondeado a la decena (decidido el 15-12-2026): Espesura 80 PS, Mar Llamas 70 PS, Torrente 80 PS y Enjambre 60 PS.</li><li>Rivalidad (Nidoking): +50 contra Pokémon de Fase 2 y Pokémon ex (antes: +20 solo contra Fase 2).</li><li>Salmuera: doble daño si al Defensor le quedan 100 PS o menos.</li></ul>
 
 <h2 id="s4">Baremos observados</h2>
 <p>Calculados sobre las cartas publicadas (no son decisiones: sirven para detectar valores fuera de patrón). El icono de rareza de la plantilla es común (1) para Básicos que evolucionan, poco común (2) para Básicos sin evolución en la campaña de Kanto y para Fase 1, y raro (3) para Fase 2.</p>
@@ -395,13 +398,13 @@ const T=["",
 "El rival cambia a su Pokémon Activo por un Pokémon de su Banca que él elija. Si no tiene Pokémon en la Banca, este ataque no tiene efecto.",
 "Durante 5 turnos, contando este, los ataques [W] de ambos bandos hacen 20 puntos de daño más (antes de aplicar debilidad y resistencia).",
 "Lanza 3 monedas. Si las tres salen cara, el rival pierde 1 de energía, si le queda alguna.",
-"Los ataques de tipo Agua no hacen daño a este Pokémon. En su lugar, se cura 30 puntos de daño.",
+"Los ataques de tipo Agua no hacen daño a este Pokémon. En su lugar, se cura 80 puntos de daño.",
 "Este Pokémon también se hace 30 puntos de daño a sí mismo.",
 "Cambia a Abra por uno de tus Pokémon en Banca.",
 "Durante el próximo turno de tu rival, si el Pokémon Defensor intenta atacar, tu rival lanza una moneda. Si sale cruz, ese ataque no hace nada.",
 "Si el Pokémon Activo del rival provoca a Alakazam una condición especial (Envenenado, Quemado, Paralizado, Dormido o Confundido), ese Pokémon también lo sufre.",
 "Este ataque no se ve afectado por los efectos que hacen fallar a tus ataques.",
-"Mientras este Pokémon esté Envenenado, Quemado, Paralizado, Dormido o Confundido, sus ataques hacen 30 puntos de daño más (antes de aplicar debilidad y resistencia).",
+"Mientras este Pokémon esté Envenenado, Quemado, Paralizado, Dormido o Confundido, sus ataques hacen 70 puntos de daño más (antes de aplicar debilidad y resistencia).",
 "Lanza una moneda. Si sale cruz, este ataque no hace nada. Si sale cara, el Pokémon Defensor pasa a estar Confundido.",
 "Mientras este Pokémon siga en el Puesto Activo, sus ataques hacen 10 puntos de daño más (antes de aplicar debilidad y resistencia). No se acumula.",
 "El Pokémon Defensor pasa a estar Apresado. Mientras siga Apresado, no puede usar «Cambiar». En cada chequeo Pokémon recibe 10 puntos de daño. Después de recibir ese daño, lanza una moneda. Si sale cara, se libera.",
@@ -895,12 +898,12 @@ $("#dexex").innerHTML=EXN.map((n,i)=>`<li>${152+i}/150 · ${esc(n)} ex <span cla
 // ---------- Apartados a programar ----------
 const MOT={
 "Ciclón":["N","—","como Hipercolmillo: 2 monedas, el Defensor no puede atacar el próximo turno; el 20 % de amedrentar del juego se aproxima con 25 %"],
-"Barrera":["V","reduceDanoPropio","valor 20, igual que Pantalla Luz; comprobar que el esquema lo admite"],
+"Barrera":["V","reduceDanoPropio","valor 20, mientras siga activo, acumulable hasta 40; comprobar que el esquema lo admite"],
 "Rapidez":["N","—","ataque inmune a los efectos que hacen fallar a tus ataques (como Pantallahumo); revisar con Programación"],
 "Salmuera":["N","—","daño extra si el Defensor ya tiene algún contador de daño (+30); condición nueva"],
 "Polución":["N","envenenaDefensor + moneda","veneno con 1 moneda"],
 "Tumba Rocas":["S","quitaEnergiaRival","valor 1"],
-"Pesadilla":["N","—","20 de daño por chequeo mientras el Defensor siga Dormido, sin acumular; falta su orden en el chequeo"],
+"Pesadilla":["N","—","50 de daño por chequeo mientras el Defensor siga Dormido, sin acumular; falta su orden en el chequeo"],
 "Pantalla Luz":["V","reduceDanoPropio","valor 20; comprobar que el esquema lo admite"],
 "Onda Anómala":["V","reduceDanoRival","valor 20"],
 "Puño Drenaje":["V","curaAlAtacar","valor 20"],
@@ -1004,7 +1007,7 @@ const MOH={
 "Torrente":["P","danoExtraPocaVida","ídem"],
 "Enjambre":["P","danoExtraPocaVida","mismo texto; no figura en D-20"],
 "Ojocompuesto":["N","ignoraFallo como habilidad","hoy es un indicador del ataque, no una habilidad"],
-"Absorbe Agua":["N","—","inmunidad a los ataques de Agua con cura de 30"],
+"Absorbe Agua":["N","—","inmunidad a los ataques de Agua con cura de 60"],
 "Agallas":["N","—","daño extra mientras tenga un estado; Quemado por programar"],
 "Clorofila":["N","—","+2 de energía al final de tu turno (en vez de 1)"],
 "Punto Tóxico":["N","—","reacción al recibir daño, con 2 monedas: veneno al atacante"],
