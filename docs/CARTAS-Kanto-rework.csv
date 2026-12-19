@@ -207,3 +207,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 112,Rhydon ex,320,,Lucha,Planta,Rayo −30,4,Audaz,Derribo,3,160,"Este Pokémon también se hace 40 puntos de daño a sí mismo.",,,,
 113,Chansey ex,400,,Incoloro,Lucha,—,2,,Amortiguador,3,,Cura 200 puntos de daño a este Pokémon.,Bomba Huevo,3,110,
 114,Tangela ex,280,,Planta,Fuego,—,3,,Arraigo,1,,"Mientras este Pokémon siga activo, durante el chequeo Pokémon, cura 20 puntos de daño de este Pokémon. Este Pokémon no puede retirarse ni ser cambiado por efectos del rival.",Latigazo,3,180,
+115,Kangaskhan ex,320,,Incoloro,Lucha,—,3,,Puño Mareo,2,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",Guardia Baja,2,130,"Este ataque no se ve afectado por los efectos que reducen el daño del Pokémon Defensor."
