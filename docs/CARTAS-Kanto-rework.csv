@@ -206,4 +206,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 110,Weezing ex,310,,Oscuridad,Lucha,—,3,Gas Reactivo,Bomba Lodo,3,170,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Envenenado.",,,,
 112,Rhydon ex,320,,Lucha,Planta,Rayo −30,4,Audaz,Derribo,3,160,"Este Pokémon también se hace 40 puntos de daño a sí mismo.",,,,
 113,Chansey ex,400,,Incoloro,Lucha,—,2,,Amortiguador,3,,Cura 200 puntos de daño a este Pokémon.,Bomba Huevo,3,110,
-114,Tangela ex,280,,Planta,Fuego,—,3,,Arraigo,1,,"Mientras este Pokémon siga activo, al final de cada uno de tus turnos cura 20 puntos de daño de este Pokémon. Este Pokémon no puede retirarse ni ser cambiado por efectos del rival.",Latigazo,3,180,
+114,Tangela ex,280,,Planta,Fuego,—,3,,Arraigo,1,,"Mientras este Pokémon siga activo, durante el chequeo Pokémon, cura 20 puntos de daño de este Pokémon. Este Pokémon no puede retirarse ni ser cambiado por efectos del rival.",Latigazo,3,180,
