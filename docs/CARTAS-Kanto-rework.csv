@@ -232,3 +232,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 143,Snorlax ex,380,,Incoloro,Lucha,—,4,,Amnesia,2,,"Mientras este Pokémon siga activo, recibe 20 puntos de daño menos. Se acumula hasta un máximo de 40.",Golpe Cuerpo,3,160,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado."
 144,Articuno ex,360,,Agua,Rayo,—,3,,Respiro,3,,Cura 180 puntos de daño de este Pokémon.,Rayo Hielo,3,160,
 145,Zapdos ex,320,,Rayo,Rayo,—,3,,Agilidad,0,,Tu bando recupera 2 de energía (hasta el máximo de 10).,Trueno,4,190,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado."
+146,Moltres ex,320,,Fuego,Agua,Planta −30,3,,Día Soleado,2,,"Durante 3 turnos, contando este, los ataques [R] de ambos bandos hacen 20 puntos de daño más y los ataques [W] 20 menos (antes de aplicar Debilidad y Resistencia).",Lanzallamas,3,180,
