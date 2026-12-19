@@ -217,16 +217,16 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 125,Electabuzz ex,260,,Rayo,Lucha,—,2,,Pantalla Luz,3,,"Durante 3 turnos, todos tus Pokémon, en el Puesto Activo y en Banca, reciben 20 puntos de daño menos. No se acumula.",Puño Trueno,3,160,
 126,Magmar ex,260,,Fuego,Agua,—,2,,Humareda,3,130,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Quemado. Si tu rival tiene algún Pokémon en la Banca, elige 1 de ellos. Este ataque también le hace 70 puntos de daño. No apliques Debilidad ni Resistencia a los Pokémon en Banca.",Puño Fuego,3,170,
 127,Pinsir ex,290,,Planta,Fuego,—,3,,Danza Espada,2,,"Mientras este Pokémon siga activo, sus ataques hacen 20 puntos de daño más. Se acumula hasta un máximo de 40.",Tijera X,3,170,
-128,Tauros ex,290,,Incoloro,Lucha,—,3,,Golpe,3,200,Este Pokémon pasa a estar Confundido.,Gigaimpacto,4,220,"Durante tu próximo turno, este Pokémon no puede atacar ni retirarse."
+128,Tauros ex,290,,Incoloro,Lucha,—,3,,Golpe,3,170,Este Pokémon pasa a estar Confundido.,Gigaimpacto,4,190,"Durante tu próximo turno, este Pokémon no puede atacar ni retirarse."
 130,Gyarados ex,320,,Agua,Rayo,Lucha −30,4,Intimidación,Hiperrayo,4,210,"Durante tu próximo turno, este Pokémon no puede atacar ni retirarse.",,,,
-131,Lapras ex,350,,Agua,Rayo,—,4,,Canto,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Canto Helado,2,120,
+131,Lapras ex,350,,Agua,Rayo,—,4,,Canto,1,,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Dormido.",Canto Helado,1,110,
 132,Ditto ex,210,,Incoloro,Lucha,—,1,,Transformación,0,,"Elige 1 ataque del Pokémon Activo de tu rival. Si este Pokémon tiene la energía necesaria para ese ataque, lo usa como si fuera suyo.",,,,
 133,Eevee ex,230,,Incoloro,Lucha,—,2,,Ataque Rápido,1,90,,Derribo,2,130,Este Pokémon también se hace 30 puntos de daño a sí mismo.
 134,Vaporeon ex,330,,Agua,Rayo,—,2,Absorbe Agua,Hidropulso,2,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",,,,
 135,Jolteon ex,280,,Rayo,Lucha,—,2,Absorbe Electricidad,Colmillo Rayo,2,140,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.",,,,
 136,Flareon ex,290,,Fuego,Agua,—,2,Absorbe Fuego,Envite Ígneo,3,200,Este Pokémon también se hace 70 puntos de daño a sí mismo.,,,,
 137,Porygon ex,270,,Incoloro,Lucha,—,2,,Levitón,1,,"Mientras este Pokémon siga activo, pierde su Debilidad y su Resistencia pasa a ser [F] −30.",Doble Rayo,2,140,
-139,Omastar ex,320,,Agua,Planta,Fuego −30,3,Caparazón,Pedrada,3,80×,"Lanza 3 monedas. Este ataque golpea una vez por cada cara y hace 80 puntos de daño con cada golpe. Si no sale ninguna cara, golpea 5 veces.",,,,
+139,Omastar ex,320,,Agua,Planta,Fuego −30,3,Caparazón,Pedrada,2,80×,"Lanza 3 monedas. Este ataque golpea una vez por cada cara y hace 80 puntos de daño con cada golpe. Si no sale ninguna cara, golpea 5 veces.",,,,
 141,Kabutops ex,290,,Lucha,Planta,Fuego −30,3,Armadura Batalla,Acua Jet,1,110,,,,,
-142,Aerodactyl ex,280,,Lucha,Rayo,—,2,,Avalancha,2,140,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",Caída Libre,3,130,"Carga durante un turno, evita el daño y los efectos mientras tanto y ataca en el siguiente. Durante ese turno, el Pokémon Defensor no puede atacar."
+142,Aerodactyl ex,280,,Lucha,Rayo,—,2,,Avalancha,2,140,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",Caída Libre,2,130,"Carga durante un turno, evita el daño y los efectos mientras tanto y ataca en el siguiente. Durante ese turno, el Pokémon Defensor no puede atacar."
 143,Snorlax ex,380,,Incoloro,Lucha,—,4,,Amnesia,2,,"Mientras este Pokémon siga activo, recibe 20 puntos de daño menos. Se acumula hasta un máximo de 40.",Golpe Cuerpo,3,160,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Paralizado."
