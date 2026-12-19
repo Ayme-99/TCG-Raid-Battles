@@ -209,3 +209,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 114,Tangela ex,280,,Planta,Fuego,—,3,,Arraigo,1,,"Mientras este Pokémon siga activo, durante el chequeo Pokémon, cura 20 puntos de daño de este Pokémon. Este Pokémon no puede retirarse ni ser cambiado por efectos del rival.",Latigazo,3,180,
 115,Kangaskhan ex,320,,Incoloro,Lucha,—,3,,Puño Mareo,2,130,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor pasa a estar Confundido.",Guardia Baja,2,130,"Este ataque no se ve afectado por los efectos que reducen el daño del Pokémon Defensor."
 117,Seadra ex,250,,Agua,Rayo,—,2,Punto Tóxico,Pulso Dragón,3,170,,,,,
+119,Seaking ex,280,,Agua,Rayo,—,2,Velo Agua,Cascada,3,160,"Lanza 2 monedas. Si ambas salen cara, el Pokémon Defensor no puede atacar durante el próximo turno de tu rival.",,,,
