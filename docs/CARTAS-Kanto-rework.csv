@@ -226,3 +226,4 @@ Nº,Carta,PS,PS antes,Tipo,Debilidad,Resistencia,Retirada,Habilidad,Ataque 1,Cos
 135,Jolteon ex,280,,Rayo,Lucha,—,2,Absorbe Electricidad,Colmillo Rayo,2,140,"Lanza una moneda. Si sale cara, el Pokémon Defensor pasa a estar Paralizado.",,,,
 136,Flareon ex,290,,Fuego,Agua,—,2,Absorbe Fuego,Envite Ígneo,3,200,Este Pokémon también se hace 70 puntos de daño a sí mismo.,,,,
 137,Porygon ex,270,,Incoloro,Lucha,—,2,,Levitón,1,,"Mientras este Pokémon siga activo, pierde su Debilidad y su Resistencia pasa a ser [F] −30.",Doble Rayo,2,140,
+139,Omastar ex,320,,Agua,Planta,Fuego −30,3,Caparazón,Pedrada,3,80×,"Lanza 3 monedas. Este ataque golpea una vez por cada cara y hace 80 puntos de daño con cada golpe. Si no sale ninguna cara, golpea 5 veces.",,,,
